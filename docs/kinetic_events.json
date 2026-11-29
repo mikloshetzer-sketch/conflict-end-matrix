@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:18:16.039968Z",
+  "generated_at": "2026-11-29T17:35:46.478494Z",
   "source_generated_at": "2026-11-29T11:01:14Z",
   "source_url": "https://raw.githubusercontent.com/mikloshetzer-sketch/me-security-monitor/main/data/iranstrike.json",
   "source_repository": "mikloshetzer-sketch/me-security-monitor",
@@ -7,39 +7,39 @@
   "window_days": 90,
   "cleaning_mode": "strict_kinetic_v2",
   "freshness": {
-    "required_today_utc": true,
+    "required_today_utc": false,
     "max_age_hours": 8.0
   },
   "source_event_count": 2150,
-  "event_count": 429,
-  "rejected_count": 1721,
+  "event_count": 426,
+  "rejected_count": 1724,
   "rejection_counts": {
     "category_not_kinetic": 826,
-    "outside_window": 579,
+    "outside_window": 582,
     "no_confirmed_action_language": 266,
     "context_or_hypothetical": 32,
     "retrospective_or_aftermath": 14,
     "alert_only": 4
   },
   "category_counts": {
-    "missile": 188,
+    "missile": 187,
     "strike": 77,
-    "drone": 57,
+    "drone": 56,
     "airstrike": 46,
     "ground": 37,
-    "explosion": 23,
+    "explosion": 22,
     "intercept": 1
   },
   "severity_counts": {
-    "medium": 240,
-    "high": 162,
+    "medium": 238,
+    "high": 161,
     "low": 25,
     "critical": 2
   },
   "actor_counts": {
     "Yemen": 126,
-    "Iran": 86,
-    "Israel": 83,
+    "Iran": 84,
+    "Israel": 82,
     "Unknown actor": 53,
     "United States": 47,
     "Saudi Arabia": 23,
@@ -11121,84 +11121,6 @@
       "validation": {
         "accepted": true,
         "reason": "general_action_match",
-        "mode": "strict_kinetic_v2"
-      }
-    },
-    {
-      "event_id": "iranstrike-g8prcmgcusw0",
-      "timestamp": "2026-08-31T16:47:12Z",
-      "event_type": "kinetic",
-      "subtype": "missile",
-      "category": "missile",
-      "severity": "high",
-      "actor": "irn",
-      "actor_label": "Iran",
-      "actor_method": "raw_source.origin",
-      "target_country": "Jordan",
-      "location": "Jordan",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "description": "IRGC launches combined ballistic missile and drone attack against King Hussein and Muwaffaq Salti air bases in Jordan in retaliation for Larak Island strike",
-      "source_name": "CIG_telegram",
-      "source_url": "https://t.me/CIG_telegram/83036",
-      "source_repository": "mikloshetzer-sketch/me-security-monitor",
-      "source_collection": "events",
-      "validation": {
-        "accepted": true,
-        "reason": "category_action_match",
-        "mode": "strict_kinetic_v2"
-      }
-    },
-    {
-      "event_id": "iranstrike-3ml9ure1gnc00",
-      "timestamp": "2026-08-31T16:37:05Z",
-      "event_type": "kinetic",
-      "subtype": "explosion",
-      "category": "explosion",
-      "severity": "medium",
-      "actor": "isr",
-      "actor_label": "Israel",
-      "actor_method": "raw_source.origin",
-      "target_country": "Lebanon",
-      "location": "Lebanon",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "description": "IDF strike on Khiyam village in southern Lebanon, large-scale explosions reported",
-      "source_name": "abualiexpress",
-      "source_url": "https://t.me/abualiexpress/129454",
-      "source_repository": "mikloshetzer-sketch/me-security-monitor",
-      "source_collection": "events",
-      "validation": {
-        "accepted": true,
-        "reason": "category_action_match",
-        "mode": "strict_kinetic_v2"
-      }
-    },
-    {
-      "event_id": "iranstrike-2yiny3l2p6s00",
-      "timestamp": "2026-08-31T14:24:25Z",
-      "event_type": "kinetic",
-      "subtype": "drone",
-      "category": "drone",
-      "severity": "medium",
-      "actor": "irn",
-      "actor_label": "Iran",
-      "actor_method": "raw_source.origin",
-      "target_country": "Persian Gulf",
-      "location": "Persian Gulf",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "description": "IRGC claims large oil tanker hit two naval mines in Strait of Hormuz and disabled; also claims downing of U.S. MQ-9 drone",
-      "source_name": "abualiexpress",
-      "source_url": "https://t.me/abualiexpress/129448",
-      "source_repository": "mikloshetzer-sketch/me-security-monitor",
-      "source_collection": "events",
-      "validation": {
-        "accepted": true,
-        "reason": "category_action_match",
         "mode": "strict_kinetic_v2"
       }
     }

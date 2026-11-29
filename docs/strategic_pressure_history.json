@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:27:30.272498+00:00",
+  "generated_at": "2026-11-29T17:35:47.244310+00:00",
   "model": "strategic_pressure_v1_2",
   "description": "Explainable strategic pressure layer for the United States-Iran conflict.",
   "scoring_formula": "final_event_score = existing_operational_component + strategic_modifier",
@@ -19,31 +19,31 @@
   },
   "statistics": {
     "non_kinetic_events_loaded": 747,
-    "kinetic_events_loaded": 443,
-    "unique_events_scanned": 1166,
-    "strategic_evidence_contributions": 399,
+    "kinetic_events_loaded": 426,
+    "unique_events_scanned": 1152,
+    "strategic_evidence_contributions": 395,
     "evidence_contributions_by_actor": {
       "usa": 135,
-      "iran": 264
+      "iran": 260
     },
     "scored_contributions_by_actor": {
       "usa": 98,
-      "iran": 144
+      "iran": 142
     },
     "suppressed_duplicates_by_actor": {
       "usa": 37,
-      "iran": 120
+      "iran": 118
     },
     "contributions_by_source_layer": {
       "non_kinetic": 377,
-      "kinetic": 22
+      "kinetic": 18
     },
     "evidence_indicator_counts": {
       "iran:negotiation": 239,
       "usa:negotiation": 110,
       "usa:presidential_warning": 15,
-      "iran:missile_test": 13,
       "iran:hormuz_threat": 9,
+      "iran:missile_test": 9,
       "usa:ceasefire_support": 9,
       "iran:missile_preparation": 4,
       "iran:nuclear_activity": 2,
@@ -56,7 +56,7 @@
       "usa:negotiation": 77,
       "usa:presidential_warning": 15,
       "iran:hormuz_threat": 9,
-      "iran:missile_test": 7,
+      "iran:missile_test": 5,
       "usa:ceasefire_support": 5,
       "iran:missile_preparation": 4,
       "iran:nuclear_activity": 2,
@@ -65,7 +65,7 @@
       "usa:carrier_deployment": 1
     },
     "skipped_without_timestamp": 0,
-    "skipped_current_utc_day": 0,
+    "skipped_current_utc_day": 1,
     "history_day_count": 263
   },
   "configuration_warnings": [],
@@ -20320,155 +20320,25 @@
         "trend": "increase"
       },
       "iran": {
-        "raw_score": 7.0,
-        "positive_score": 7.0,
+        "raw_score": 0.0,
+        "positive_score": 0.0,
         "negative_score": 0.0,
-        "event_count": 3,
-        "scored_event_count": 1,
-        "evidence_event_count": 3,
-        "suppressed_duplicate_count": 2,
-        "increase_event_count": 1,
+        "event_count": 0,
+        "scored_event_count": 0,
+        "evidence_event_count": 0,
+        "suppressed_duplicate_count": 0,
+        "increase_event_count": 0,
         "decrease_event_count": 0,
-        "contributors": [
-          {
-            "event_id": "iranstrike-vczxczz2bls0",
-            "timestamp": "2026-08-30T21:44:40+00:00",
-            "date": "2026-08-30",
-            "actor": "iran",
-            "bilateral_event": false,
-            "title": "Iranian missile launches from East Azerbaijan Province targeting Jordan, Jordanian air defenses activated",
-            "source_layer": "kinetic",
-            "event_type": "kinetic",
-            "event_direction": "escalation",
-            "operational_component": 1.0,
-            "strategic_modifier": 6.0,
-            "context_multiplier": 1.0,
-            "original_final_score": 7.0,
-            "final_score": 7.0,
-            "duplicate_indicator_evidence": false,
-            "daily_score_suppressed": false,
-            "suppression_reason": null,
-            "primary_daily_indicator": "missile_test",
-            "indicators": [
-              {
-                "id": "missile_test",
-                "name": "Missile test",
-                "score": 6.0,
-                "direction": "increase",
-                "interest": {
-                  "id": "missile_capability",
-                  "name": "Missile capability",
-                  "weight": 9.0
-                },
-                "recognition_rule_count": 1
-              }
-            ],
-            "reason": "Iran: Missile test. Operational component: +1.00; strategic modifier: +6.00; final contribution before daily deduplication: +7.00. Event: Iranian missile launches from East Azerbaijan Province targeting Jordan, Jordanian air defenses activated",
-            "source": "",
-            "link": "https://t.me/CIG_telegram/82994",
-            "existing_event_score": 0.0,
-            "existing_direction_score": 0.0,
-            "winning_daily_indicators": [
-              "missile_test"
-            ],
-            "duplicate_daily_indicators": []
-          },
-          {
-            "event_id": "iranstrike-8nxo31t4jkk0",
-            "timestamp": "2026-08-30T21:25:07+00:00",
-            "date": "2026-08-30",
-            "actor": "iran",
-            "bilateral_event": false,
-            "title": "Iranian media reports missile launches targeting U.S. military vessels in the Strait of Hormuz",
-            "source_layer": "kinetic",
-            "event_type": "kinetic",
-            "event_direction": "escalation",
-            "operational_component": 1.0,
-            "strategic_modifier": 6.0,
-            "context_multiplier": 1.0,
-            "original_final_score": 7.0,
-            "final_score": 0.0,
-            "duplicate_indicator_evidence": true,
-            "daily_score_suppressed": true,
-            "suppression_reason": "Another event was selected as the strongest evidence for the same actor, UTC date and strategic indicator.",
-            "primary_daily_indicator": null,
-            "indicators": [
-              {
-                "id": "missile_test",
-                "name": "Missile test",
-                "score": 6.0,
-                "direction": "increase",
-                "interest": {
-                  "id": "missile_capability",
-                  "name": "Missile capability",
-                  "weight": 9.0
-                },
-                "recognition_rule_count": 1
-              }
-            ],
-            "reason": "Iran: Missile test. Operational component: +1.00; strategic modifier: +6.00; final contribution before daily deduplication: +7.00. Event: Iranian media reports missile launches targeting U.S. military vessels in the Strait of Hormuz",
-            "source": "",
-            "link": "https://t.me/idkunim_il/62994",
-            "existing_event_score": 0.0,
-            "existing_direction_score": 0.0,
-            "winning_daily_indicators": [],
-            "duplicate_daily_indicators": [
-              "missile_test"
-            ]
-          },
-          {
-            "event_id": "iranstrike-mn049xyu6dc0",
-            "timestamp": "2026-08-30T21:42:38+00:00",
-            "date": "2026-08-30",
-            "actor": "iran",
-            "bilateral_event": false,
-            "title": "Iranian missile launches from Zanjan targeting Jordan",
-            "source_layer": "kinetic",
-            "event_type": "kinetic",
-            "event_direction": "escalation",
-            "operational_component": 1.0,
-            "strategic_modifier": 6.0,
-            "context_multiplier": 1.0,
-            "original_final_score": 7.0,
-            "final_score": 0.0,
-            "duplicate_indicator_evidence": true,
-            "daily_score_suppressed": true,
-            "suppression_reason": "Another event was selected as the strongest evidence for the same actor, UTC date and strategic indicator.",
-            "primary_daily_indicator": null,
-            "indicators": [
-              {
-                "id": "missile_test",
-                "name": "Missile test",
-                "score": 6.0,
-                "direction": "increase",
-                "interest": {
-                  "id": "missile_capability",
-                  "name": "Missile capability",
-                  "weight": 9.0
-                },
-                "recognition_rule_count": 1
-              }
-            ],
-            "reason": "Iran: Missile test. Operational component: +1.00; strategic modifier: +6.00; final contribution before daily deduplication: +7.00. Event: Iranian missile launches from Zanjan targeting Jordan",
-            "source": "",
-            "link": "https://t.me/CIG_telegram/82993",
-            "existing_event_score": 0.0,
-            "existing_direction_score": 0.0,
-            "winning_daily_indicators": [],
-            "duplicate_daily_indicators": [
-              "missile_test"
-            ]
-          }
-        ],
-        "weighted_score_7d": -2.9,
-        "pressure_index_7d": 44.2,
+        "contributors": [],
+        "weighted_score_7d": -9.9,
+        "pressure_index_7d": 30.2,
         "pressure_level": "reduced",
         "trend": "strong_increase"
       },
       "overall": {
-        "pressure_index_7d": 44.7,
+        "pressure_index_7d": 37.7,
         "pressure_level": "reduced",
-        "trend": "strong_increase",
+        "trend": "increase",
         "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
       }
     },
@@ -20492,14 +20362,14 @@
         "trend": "increase"
       },
       "iran": {
-        "raw_score": 18.0,
-        "positive_score": 18.0,
+        "raw_score": 11.0,
+        "positive_score": 11.0,
         "negative_score": 0.0,
-        "event_count": 2,
-        "scored_event_count": 2,
-        "evidence_event_count": 2,
+        "event_count": 1,
+        "scored_event_count": 1,
+        "evidence_event_count": 1,
         "suppressed_duplicate_count": 0,
-        "increase_event_count": 2,
+        "increase_event_count": 1,
         "decrease_event_count": 0,
         "contributors": [
           {
@@ -20544,59 +20414,16 @@
               "strike_preparation"
             ],
             "duplicate_daily_indicators": []
-          },
-          {
-            "event_id": "iranstrike-5489dchz7qs0",
-            "timestamp": "2026-08-31T05:20:44+00:00",
-            "date": "2026-08-31",
-            "actor": "iran",
-            "bilateral_event": false,
-            "title": "Iran launches ballistic missiles and drones at U.S. military bases in Jordan (King Hussein Air Base and Al-Zarak), official IRGC and Iranian military announcements",
-            "source_layer": "kinetic",
-            "event_type": "kinetic",
-            "event_direction": "escalation",
-            "operational_component": 1.0,
-            "strategic_modifier": 6.0,
-            "context_multiplier": 1.0,
-            "original_final_score": 7.0,
-            "final_score": 7.0,
-            "duplicate_indicator_evidence": false,
-            "daily_score_suppressed": false,
-            "suppression_reason": null,
-            "primary_daily_indicator": "missile_test",
-            "indicators": [
-              {
-                "id": "missile_test",
-                "name": "Missile test",
-                "score": 6.0,
-                "direction": "increase",
-                "interest": {
-                  "id": "missile_capability",
-                  "name": "Missile capability",
-                  "weight": 9.0
-                },
-                "recognition_rule_count": 1
-              }
-            ],
-            "reason": "Iran: Missile test. Operational component: +1.00; strategic modifier: +6.00; final contribution before daily deduplication: +7.00. Event: Iran launches ballistic missiles and drones at U.S. military bases in Jordan (King Hussein Air Base and Al-Zarak), official IRGC and Iranian military announcements",
-            "source": "",
-            "link": "https://t.me/abualiexpress/129408",
-            "existing_event_score": 0.0,
-            "existing_direction_score": 0.0,
-            "winning_daily_indicators": [
-              "missile_test"
-            ],
-            "duplicate_daily_indicators": []
           }
         ],
-        "weighted_score_7d": 17.25,
-        "pressure_index_7d": 84.5,
-        "pressure_level": "critical",
+        "weighted_score_7d": 4.3,
+        "pressure_index_7d": 58.6,
+        "pressure_level": "elevated",
         "trend": "strong_increase"
       },
       "overall": {
-        "pressure_index_7d": 65.75,
-        "pressure_level": "high",
+        "pressure_index_7d": 52.8,
+        "pressure_level": "balanced",
         "trend": "strong_increase",
         "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
       }
@@ -20848,13 +20675,13 @@
             ]
           }
         ],
-        "weighted_score_7d": 23.8,
-        "pressure_index_7d": 97.6,
-        "pressure_level": "critical",
+        "weighted_score_7d": 12.95,
+        "pressure_index_7d": 75.9,
+        "pressure_level": "high",
         "trend": "strong_increase"
       },
       "overall": {
-        "pressure_index_7d": 78.9,
+        "pressure_index_7d": 68.05,
         "pressure_level": "high",
         "trend": "strong_increase",
         "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
@@ -21021,15 +20848,15 @@
             "duplicate_daily_indicators": []
           }
         ],
-        "weighted_score_7d": 28.9,
-        "pressure_index_7d": 100.0,
+        "weighted_score_7d": 20.15,
+        "pressure_index_7d": 90.3,
         "pressure_level": "critical",
-        "trend": "increase"
+        "trend": "strong_increase"
       },
       "overall": {
-        "pressure_index_7d": 78.1,
+        "pressure_index_7d": 73.25,
         "pressure_level": "high",
-        "trend": "stable",
+        "trend": "strong_increase",
         "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
       }
     },
@@ -21107,15 +20934,15 @@
             "duplicate_daily_indicators": []
           }
         ],
-        "weighted_score_7d": 31.4,
-        "pressure_index_7d": 100.0,
+        "weighted_score_7d": 24.75,
+        "pressure_index_7d": 99.5,
         "pressure_level": "critical",
-        "trend": "stable"
+        "trend": "strong_increase"
       },
       "overall": {
-        "pressure_index_7d": 77.5,
+        "pressure_index_7d": 77.25,
         "pressure_level": "high",
-        "trend": "stable",
+        "trend": "increase",
         "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
       }
     },
@@ -21149,15 +20976,15 @@
         "increase_event_count": 0,
         "decrease_event_count": 0,
         "contributors": [],
-        "weighted_score_7d": 24.35,
-        "pressure_index_7d": 98.7,
+        "weighted_score_7d": 19.8,
+        "pressure_index_7d": 89.6,
         "pressure_level": "critical",
-        "trend": "decrease"
+        "trend": "strong_decrease"
       },
       "overall": {
-        "pressure_index_7d": 76.25,
+        "pressure_index_7d": 71.7,
         "pressure_level": "high",
-        "trend": "decrease",
+        "trend": "strong_decrease",
         "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
       }
     },
@@ -21279,13 +21106,13 @@
             "duplicate_daily_indicators": []
           }
         ],
-        "weighted_score_7d": 24.65,
-        "pressure_index_7d": 99.3,
+        "weighted_score_7d": 21.85,
+        "pressure_index_7d": 93.7,
         "pressure_level": "critical",
-        "trend": "stable"
+        "trend": "increase"
       },
       "overall": {
-        "pressure_index_7d": 84.95,
+        "pressure_index_7d": 82.15,
         "pressure_level": "critical",
         "trend": "strong_increase",
         "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
@@ -21321,13 +21148,13 @@
         "increase_event_count": 0,
         "decrease_event_count": 0,
         "contributors": [],
-        "weighted_score_7d": 17.45,
-        "pressure_index_7d": 84.9,
+        "weighted_score_7d": 16.4,
+        "pressure_index_7d": 82.8,
         "pressure_level": "critical",
         "trend": "strong_decrease"
       },
       "overall": {
-        "pressure_index_7d": 75.8,
+        "pressure_index_7d": 74.75,
         "pressure_level": "high",
         "trend": "strong_decrease",
         "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
