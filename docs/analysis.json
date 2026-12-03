@@ -1,34 +1,34 @@
 {
-  "report_date": "2026-11-30",
-  "created_at": "2026-11-30T19:01:06.709271",
+  "report_date": "2026-12-02",
+  "created_at": "2026-12-02T02:09:31.561210",
   "article_count": 50,
-  "total_score": -50,
-  "conflict_index": -1.0,
+  "total_score": -53,
+  "conflict_index": -1.06,
   "assessment": "moderate escalation",
-  "escalation_pressure": -56,
-  "diplomatic_pressure": 6,
-  "net_signal": -50,
+  "escalation_pressure": -58,
+  "diplomatic_pressure": 5,
+  "net_signal": -53,
   "top_drivers": [
-    {
-      "driver": "war",
-      "category": "Military escalation",
-      "count": 26,
-      "weight": -1,
-      "impact": -26
-    },
     {
       "driver": "attack",
       "category": "Military escalation",
-      "count": 6,
+      "count": 9,
       "weight": -2,
-      "impact": -12
+      "impact": -18
+    },
+    {
+      "driver": "war",
+      "category": "Military escalation",
+      "count": 17,
+      "weight": -1,
+      "impact": -17
     },
     {
       "driver": "attacks",
       "category": "Military escalation",
-      "count": 4,
+      "count": 5,
       "weight": -2,
-      "impact": -8
+      "impact": -10
     },
     {
       "driver": "threat",
@@ -38,11 +38,11 @@
       "impact": -2
     },
     {
-      "driver": "deal",
-      "category": "Ceasefire / settlement",
+      "driver": "drone",
+      "category": "Military escalation",
       "count": 2,
-      "weight": 1,
-      "impact": 2
+      "weight": -1,
+      "impact": -2
     },
     {
       "driver": "strikes",
@@ -73,7 +73,7 @@
       "impact": 2
     },
     {
-      "driver": "killed",
+      "driver": "dead",
       "category": "Casualties",
       "count": 1,
       "weight": -2,
@@ -87,25 +87,50 @@
       "impact": -1
     },
     {
-      "driver": "drone",
+      "driver": "retaliation",
+      "category": "Threats / retaliation",
+      "count": 1,
+      "weight": -1,
+      "impact": -1
+    },
+    {
+      "driver": "drones",
       "category": "Military escalation",
       "count": 1,
       "weight": -1,
       "impact": -1
+    },
+    {
+      "driver": "deal",
+      "category": "Ceasefire / settlement",
+      "count": 1,
+      "weight": 1,
+      "impact": 1
     }
   ],
   "categories": [
     {
       "category": "Military escalation",
-      "score": -51,
-      "count": 39,
+      "score": -52,
+      "count": 36,
       "keywords": [
         "attack",
         "attacks",
         "drone",
+        "drones",
         "strike",
         "strikes",
         "war"
+      ]
+    },
+    {
+      "category": "Threats / retaliation",
+      "score": -4,
+      "count": 4,
+      "keywords": [
+        "retaliation",
+        "threat",
+        "threatens"
       ]
     },
     {
@@ -118,54 +143,59 @@
       ]
     },
     {
-      "category": "Threats / retaliation",
-      "score": -3,
-      "count": 3,
-      "keywords": [
-        "threat",
-        "threatens"
-      ]
-    },
-    {
-      "category": "Ceasefire / settlement",
-      "score": 2,
-      "count": 2,
-      "keywords": [
-        "deal"
-      ]
-    },
-    {
       "category": "Casualties",
       "score": -2,
       "count": 1,
       "keywords": [
-        "killed"
+        "dead"
+      ]
+    },
+    {
+      "category": "Ceasefire / settlement",
+      "score": 1,
+      "count": 1,
+      "keywords": [
+        "deal"
       ]
     }
   ],
   "key_signals": [
     {
-      "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’ - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXdZWk9aY1VrSmlEbExnWV93RnFxTDFwV3RLdjhtYW1SaXU0aXJCbGJBRUVOS0FramRyaVdva0VwUWRLQlBZdHcwYktUWVlwaEp4MTNEeUN3Y2Q1bi1RUG5TRTZoWlY0S2lFUVpqSVF3NzJQZ2hiUGFjU19LTW93cERfYzNNY3VKalHSAY8BQVVfeXFMTXlQSEhkZ20xOFJXTzlvczJPelo5S294dENlYTBpMzAxVHVxeHhFNUk3eHZVYVQzY0t6cWZ5T1hEYUdjbkc1SmROUVVTVWc4Mjdza3FYNXplRTE0Qk5NY1NyTTNwdEN6Z2JyWEJhOVRVd3RVOVRoTVlubGNUYTBsWS1zTkZ3czV6WThYWkk4RVU?oc=5",
+      "title": "FBI warns Iran aspired to attack California with drones in retaliation for war: Alert - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ2hlRlY5RFh4YWgtOFBHaFNnc1dKRXh6Q243VXU0bUFUWk5TeThyVFM2Yk1jWUpnYWRUQkV6eGhZM3YzNzBzY296NXNwRlRXbWl1eFFVb0dvckZ4aUhsVHctOERRMkJJRTNZbVo1ZjVqejViYWxuaDRIY2Q0STZ2al9EVHlXVlgtbE9lSVhQbjZCSzZwTmtpM01uUWdxS2tPLWRj0gGoAUFVX3lxTE1wUUM0QkFNelExVzUzcVBxdnM2c1l4bklTdndFT3pzcEZVQXZkOVA0VHFRYXREZjAtcVhXcktBVi12VEZ6dVFRcEpVSEJZb0thLUs3NGY1d2pBV3BJOXdBS2NkWnJ1T0RrTWpzNm8yS2R5Q3ZnaDYyYmRMejdKYm5kd2RNZmhZOE9BdHRrU1NfdmlicXJUR3hZMDVTQldmN3lCWUFFYWIxdw?oc=5",
       "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Fri, 27 Nov 2026 03:30:00 GMT",
+      "published": "Sun, 29 Nov 2026 20:33:06 GMT",
       "score": -6,
       "tags": [
         "attack",
         "drone",
-        "war",
-        "killed"
+        "drones",
+        "retaliation",
+        "war"
       ]
     },
     {
-      "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S. - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5",
+      "title": "Iran accused of deadly drone attack in Kuwait that sparks EU call to step up pressure on Tehran - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05bmJOWEtxU1hnYmlGcXV2cHM2SzlfUnBhVUk3QklXMzFEd3Eyd1BhRmhORDBNM21BZmhfMnZObENxQTB4QWFDWnJwX0xhdnFUQmVkT1FSYnlBWUNsc0dtc1hVZTk5eDBMbEJDV2hNcl9qN2tEX2Q0RUl6N3pFdw?oc=5",
       "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Sun, 29 Nov 2026 05:00:01 GMT",
-      "score": -4,
+      "published": "Fri, 27 Nov 2026 10:07:00 GMT",
+      "score": -5,
       "tags": [
         "attack",
-        "attacks"
+        "drone",
+        "dead"
+      ]
+    },
+    {
+      "title": "US eyes a swift end to war as fresh attacks hit Gulf states and Iran - DD News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOG9JQVBIeDZfcDlReG5wLXBSTHJ3OUlYTnVHNDlkLTEzcjFySzhwd2xQbGNwLUlpeVpXYkNfcGhjdldRV1dnZEdMRzJGSFZBTFpWZFNLX2VPeHE2Q1U1ZXFjVENqRi1NSTdjRnV2b1RuM0NWZXFRbTAxT2RsQkhweE5yODFsN2MzdUN0UnR4Y2U2UDhpV0ZPRmZn?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Mon, 30 Nov 2026 18:49:41 GMT",
+      "score": -5,
+      "tags": [
+        "attack",
+        "attacks",
+        "war"
       ]
     },
     {
@@ -202,10 +232,21 @@
       ]
     },
     {
-      "title": "SpaceX denies report that Iran used Starlink in attacks against U.S. - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
-      "source": "\"middle east conflict when:7d\" - Google News",
-      "published": "Mon, 30 Nov 2026 02:30:00 GMT",
+      "title": "Did Iran use Musk’s Starlink in attacks against US forces? - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWhYVDFRMDUtN1Z1eTJNZzRReHJhdjFwa3BRbE02dkNxM2RMZ0tmNEhmMDFQamJUaS02S2NBRFhHSGY2bmNtaFBaMHRUbzFoT0N5TEF4ODB3NGpEdmt2VGlEQTNsajBHaTVObE9BMWVjTTZIRHd3THdsX1JrdmpNNmdseWtxcjlRZ1NTM010Zmd2REFJOFFLeEFiOUpvN3fSAaQBQVVfeXFMTTh2dmp2UXFHbHNHejlwU3hmME9LcXVlb3V5ZGlkLU0teVEwSnRld1F5OTdoeHFiOXNtWU04LWRWaHhSbkZGN0lmaHhuRXR3b2otTjNtMXdHSnFHWm9ISTJ2eUZEbGFsRDdzRk4yalR1ekwtMlN6OVd0ajR2N1ZtZjJkWkVBY0I4aEZUQmViZDNPQUFWZ1p4OGRhcTUzak5obWduUUQ?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Mon, 30 Nov 2026 08:02:26 GMT",
+      "score": -4,
+      "tags": [
+        "attack",
+        "attacks"
+      ]
+    },
+    {
+      "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz? - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3I4MGp5b2Mzb1VkTlZrMWFCRnRiUzdGNHNjZmxOSWNSWWo4RUNjODVlZnZXbzFmcUc1TGtfbnhOMm1pZnpNRXFfUUs2Q0phdy1heW9RZHVUU09sX0hxeWptU2NlZFktekRTc1J6ZkJKd0paMS1ySzF0ek5SVFFHbHVoTkhoaE5udlUtR2JxTWd5aVJyYjF0YjNKbDRkTFZlRjl0UnhNMUdXWGZDTDJNemdWUdIBuAFBVV95cUxOX2k3ZFJveE5QdUM3bzg2dU5VMWV5bnVrSjNPaFVLN3ZkcFNVVENDcThGWEhQTkVzRFdmNjhUV01hY29wZVZWc2Uxc2toTnhsRlBhSnlpWDRYZlpNaXJoWEdsdXEzcC1fckxtc2JmU0JyRjlGdWcwN2J1bWE2Vlhfcmo5ZWxEeTlQbFc2bmRBY2NsblZDZlNLNHZFNkU3ZmZBQkR0eHVXVmU2U01GZFQ0bVlzQ3dxMG93?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Mon, 30 Nov 2026 10:57:34 GMT",
       "score": -4,
       "tags": [
         "attack",
@@ -216,7 +257,7 @@
       "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3pick5FZVhrc1dGYUptUjZWbl84MVJmREJSN3J4Wm9PVmVmR3JmZ2d3VFhwMVE5THlFd0poeTgzT3V3TkF3UlF4Q1N0Z1NNdno4Z19ZXzFtenBBSUJFX0JNRUF1RXdUd1NpMENpSXJ3QV82bDh4bmRtTE9KbDlndlgzVG5oMEJHaEFYVG4zVERQY01pR3U1LW1uc9IBoAFBVV95cUxNdjQ4WUJTYUkyNUZ6ZlNOcFRqMzVSbWpQSVpmOE1vVVczODVseER2Tmg1ejlfdlVuQmh2aDZBUDVHcF9QTnVfbzFjTU1VdlZSSkFhUXhZSVNoTUlDOEtkdXZka2swUkc1eGFLV2Nxd28weVFqZVFTTUR4WjdWNS1UdFlKWUtDeVZqVVVzbzFINlJ6ckw4MzltVEdNRTFxd0Jy?oc=5",
       "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Sat, 28 Nov 2026 12:12:01 GMT",
+      "published": "Sun, 29 Nov 2026 18:25:31 GMT",
       "score": 4,
       "tags": [
         "negotiation",
@@ -236,49 +277,29 @@
       ]
     },
     {
-      "title": "Trump to Axios: Israel shouldn't attack Iran before new government is formed - Axios",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGlpT3ZzTGZ6T0JXd284aElCdkNFb0RzaVBwRUhmZWV0R1M1NWRJdWV0aGtjOGViMjlScnhzU1ZjYW1KRURSVmRSbWRZVGUyeHQ0ekFoaTZ6NEo5RGpjX1pCc0lDRmpPU3RNTm15NzJnbTUwYWM2OFhPSXluMnVuMEV3?oc=5",
+      "title": "Rubio says US struck Iran fearing it would retaliate for Israeli attack - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzJ1MnM3VFIyRWxoVEM5c25DbEVtYXlEajY3XzlqWjZIbVFCOXNlZC1lc1lxVnpxbkY5YmtUWE5jTUJnUjhzV2hyNlhNeU5JaVRFYW01VVZvVmJxNjZjUFQtZW1MRGtJc2lHdEtpOTNYYmM0WFRfWk9XYTA0NDdhR19zWktTT1h4ME91dWx1SFZacmVBMEZCLUdfNHltam5jcVlv0gGoAUFVX3lxTFBxUkduQU9kUjVvSnJ5b0ZlWVVBa0JkTjk5cGF5TTlFSzZaMXh1dEE3c1pvOVdDZU0xYmg1SFZEVU5HckVTUURnRmJKdi1NV29KdTlJSXNpYUVwbk8yMDJkU2RuM1VhUGY3Wi1ZSkI5VVRIcVdzcmtyWDdXYlhURGJJenZfLWdLOTNoZTFzZV9HWEE0cHUydHppM0s5Z05EdkRuUkRNZzFBdA?oc=5",
       "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Mon, 30 Nov 2026 12:58:04 GMT",
+      "published": "Sun, 29 Nov 2026 20:15:02 GMT",
       "score": -2,
       "tags": [
         "attack"
       ]
     },
     {
-      "title": "What U.S. Elections Mean for the War on Iran: 5 Key Questions with Sina Toossi - Democracy for the Arab World Now",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTEp2cWRaTVFfUzVUMHRubF9FeW5OT0F1a1RLN1lvUVdESDV5SVVMRGF1dmhKNzREd2h0QkZSWXZaM2pITm41Q3VaQnhXb1VaMXBTS3ZMZ09CS2FkaGUxeEw4QUFFZ1p2SWlJek0xN2FWR0E4LUhFdG10czhjZUhMQzVKRkFqcUw5NVJGQTBzTC01MU1lSHFTZHRHckpHcG8?oc=5",
+      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjgzTGV5ZzMzOGtGajd1MUlDVHREUko0dTVMbmtoUWNCSjB6ZHFBTnNMZGhDUk5vNjVWY3BPanQtX3VwckZMSHdZN1hsYkpxZklKSFBSUVh4NFg0aXNyOUIwbmhYRmRtSlZKSTMwaVlDZUF5MjU5QXpIck5zRWZra3ZzR0ozZFRGR1g3ZnY2dTVnWGxXZWxqZGdfLXhtNDgwWmRGdG9Oc21KcmdTdlNqOWJ6S1_SAboBQVVfeXFMUFBQckF3WnNZc29lM1FyWnFDYmtFMTlTVHU1LW42cUROSy1HMDF3Y0FIbzJRcE9GTWRDV1ozTlMtcDFsTkVfT0Z4YzdZRlhBREtqUm1KXzhDNkx2eTJfdmI4ZFVWOS15UjNLSWpQUXVtU2txckFpRDhiTW1LZmpWNG5HeDNKYlBJWmk2T1A0UkE5dnk1bGxUMmZQYnBWNzF3c2ZIUHdBZG1jN3A0Y19oT1p3OFYwSndNaVJR?oc=5",
       "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Thu, 26 Nov 2026 04:44:16 GMT",
-      "score": -1,
+      "published": "Sun, 29 Nov 2026 21:21:05 GMT",
+      "score": -2,
       "tags": [
-        "war"
-      ]
-    },
-    {
-      "title": "Trump Warns China, Russia Against Involvement in Iran War - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVZwd3g5MVF5U0Myc2tTamFTOW1mNjBGdm5PZWdsaXc0Ym5IbktKYmlNUlo3WmJiOUVRYlJiYjJSSkFtWk1WTDFDd09MQjZjZEoxVWczelBjQ2NCMkE1NjFUck9pRXYzLWVfa0FrLTM4QmlGek1PNGNQZjZ6RlF0aEdUOC1PaDBGSDlJZ0RiYnM?oc=5",
-      "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Mon, 30 Nov 2026 10:25:52 GMT",
-      "score": -1,
-      "tags": [
-        "war"
-      ]
-    },
-    {
-      "title": "Poll finds US voters want government to end Iran war regardless of terms - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQm1YOEowMHlEOEFfUDVPVFdFTUFxZzlzd2FTLThDN0hLQmNDaThpZEh1b3BHckMyWE9xcFVkQnB6ZmdOa0lyaS00QTNLT3QwMmkzNXJSTU9YR3ZQQko3c19fLUJjN3liOF91aXp5YU9YQWxDM05TRmhZUjJpcDV0WDZBRVRNY0VMMHA4R1lubzAyR3p6ZzU5WmNETmoyZXJTamVrOEc1Uy13X3JhNzYyN1N2VUTSAboBQVVfeXFMUGMwekN3LWRnMU9RSWQxT292VlZvWWlXY0NEWmJGUmExMWg0RmJLc3hXanhKek9Od042RFVIaEMyVHhmcklVQnJ4TWV2ZmtsTmhuaHY2S2NXODNLcGpnM1B0cEh2SjhhbGhOSk5IU0VqYkNIREItczFWaDdibDlNckNWQnc3RExuWk4yZnRway1jMi1Ra2ZHQU11N1hPdVVHQTlzZHpRRF9NcWd1ZVVjR1JXSC1pRkJLOERR?oc=5",
-      "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Wed, 25 Nov 2026 01:21:15 GMT",
-      "score": -1,
-      "tags": [
-        "war"
+        "attack"
       ]
     }
   ],
   "integrity": {
     "driver_net_equals_total_score": true,
-    "driver_net": -50,
-    "source_total_score": -50
+    "driver_net": -53,
+    "source_total_score": -53
   }
 }
