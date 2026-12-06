@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-05T15:53:01.578619+00:00",
+  "generated_at": "2026-12-06T15:54:46.718911+00:00",
   "model_version": "conflict_forecast_live_v1",
-  "forecast_reference_date": "2026-12-03",
+  "forecast_reference_date": "2026-12-04",
   "source_analysis_period": {
-    "raw_common_start": "2026-09-06T16:49:29Z",
-    "daily_analysis_start": "2026-09-07T00:00:00Z",
-    "end": "2026-12-04T20:04:25Z",
-    "raw_common_start_date": "2026-09-06",
-    "daily_analysis_start_date": "2026-09-07",
-    "end_date": "2026-12-04",
+    "raw_common_start": "2026-09-07T14:51:01Z",
+    "daily_analysis_start": "2026-09-08T00:00:00Z",
+    "end": "2026-12-05T17:16:39Z",
+    "raw_common_start_date": "2026-09-07",
+    "daily_analysis_start_date": "2026-09-08",
+    "end_date": "2026-12-05",
     "basis": "Lag analysis starts at the first valid kinetic event. Daily MAI/DDI/Gap starts at the first complete UTC day."
   },
   "day_completeness": {
     "partial_day_excluded": true,
-    "excluded_date": "2026-12-04",
-    "analysis_end_utc": "2026-12-04T20:04:25+00:00",
-    "forecast_anchor_date": "2026-12-03"
+    "excluded_date": "2026-12-05",
+    "analysis_end_utc": "2026-12-05T17:16:39+00:00",
+    "forecast_anchor_date": "2026-12-04"
   },
   "learning": {
     "analogue_library_days": 88,
-    "newly_evaluated_forecasts_this_run": 4,
+    "newly_evaluated_forecasts_this_run": 1,
     "mechanism": "New completed days enter the analogue library automatically. Archived forecasts are scored after maturity. The NO SIGNAL gate can recalibrate only after sufficient live outcomes."
   },
   "horizons": {
     "48h": {
       "horizon": "48h",
-      "target_date": "2026-12-05",
+      "target_date": "2026-12-06",
       "configuration": {
         "feature_set": "full",
         "stable_threshold_pct": 25.0,
@@ -34,71 +34,71 @@
       "raw_prediction": {
         "direction": "decrease",
         "direction_hu": "csökkenő katonai aktivitás",
-        "top_probability": 0.7197,
-        "confidence_score": 0.6404,
+        "top_probability": 0.5858,
+        "confidence_score": 0.5534,
         "probabilities": {
-          "increase": 0.0,
-          "stable": 0.2803,
-          "decrease": 0.7197
+          "increase": 0.216,
+          "stable": 0.1983,
+          "decrease": 0.5858
         },
         "nearest_analogues": [
           {
-            "date": "2026-11-26",
+            "date": "2026-10-06",
+            "distance": 0.362,
+            "observed_direction": "increase",
+            "observed_direction_hu": "növekvő katonai aktivitás"
+          },
+          {
+            "date": "2026-11-28",
+            "distance": 0.412,
+            "observed_direction": "decrease",
+            "observed_direction_hu": "csökkenő katonai aktivitás"
+          },
+          {
+            "date": "2026-11-21",
+            "distance": 0.439,
+            "observed_direction": "decrease",
+            "observed_direction_hu": "csökkenő katonai aktivitás"
+          },
+          {
+            "date": "2026-10-03",
+            "distance": 0.451,
+            "observed_direction": "stable",
+            "observed_direction_hu": "lényegében változatlan katonai aktivitás"
+          },
+          {
+            "date": "2026-10-15",
+            "distance": 0.528,
+            "observed_direction": "decrease",
+            "observed_direction_hu": "csökkenő katonai aktivitás"
+          },
+          {
+            "date": "2026-11-19",
+            "distance": 0.551,
+            "observed_direction": "increase",
+            "observed_direction_hu": "növekvő katonai aktivitás"
+          },
+          {
+            "date": "2026-10-05",
             "distance": 0.554,
             "observed_direction": "decrease",
             "observed_direction_hu": "csökkenő katonai aktivitás"
           },
           {
-            "date": "2026-10-29",
-            "distance": 0.607,
-            "observed_direction": "decrease",
-            "observed_direction_hu": "csökkenő katonai aktivitás"
-          },
-          {
-            "date": "2026-10-08",
-            "distance": 0.618,
-            "observed_direction": "decrease",
-            "observed_direction_hu": "csökkenő katonai aktivitás"
-          },
-          {
-            "date": "2026-10-02",
-            "distance": 0.671,
+            "date": "2026-10-09",
+            "distance": 0.594,
             "observed_direction": "stable",
             "observed_direction_hu": "lényegében változatlan katonai aktivitás"
+          },
+          {
+            "date": "2026-11-20",
+            "distance": 0.637,
+            "observed_direction": "decrease",
+            "observed_direction_hu": "csökkenő katonai aktivitás"
           },
           {
             "date": "2026-10-23",
-            "distance": 0.722,
-            "observed_direction": "decrease",
-            "observed_direction_hu": "csökkenő katonai aktivitás"
-          },
-          {
-            "date": "2026-10-12",
-            "distance": 0.847,
-            "observed_direction": "decrease",
-            "observed_direction_hu": "csökkenő katonai aktivitás"
-          },
-          {
-            "date": "2026-09-19",
-            "distance": 0.868,
-            "observed_direction": "decrease",
-            "observed_direction_hu": "csökkenő katonai aktivitás"
-          },
-          {
-            "date": "2026-11-06",
-            "distance": 0.913,
-            "observed_direction": "stable",
-            "observed_direction_hu": "lényegében változatlan katonai aktivitás"
-          },
-          {
-            "date": "2026-10-03",
-            "distance": 0.939,
-            "observed_direction": "stable",
-            "observed_direction_hu": "lényegében változatlan katonai aktivitás"
-          },
-          {
-            "date": "2026-11-21",
-            "distance": 0.959,
+            "distance": 0.67,
             "observed_direction": "decrease",
             "observed_direction_hu": "csökkenő katonai aktivitás"
           }
@@ -131,7 +131,7 @@
     },
     "72h": {
       "horizon": "72h",
-      "target_date": "2026-12-06",
+      "target_date": "2026-12-07",
       "configuration": {
         "feature_set": "mai_ddi",
         "stable_threshold_pct": 10.0,
@@ -140,50 +140,50 @@
       "raw_prediction": {
         "direction": "decrease",
         "direction_hu": "csökkenő katonai aktivitás",
-        "top_probability": 0.8114,
-        "confidence_score": 0.7363,
+        "top_probability": 0.6033,
+        "confidence_score": 0.536,
         "probabilities": {
-          "increase": 0.1886,
-          "stable": 0.0,
-          "decrease": 0.8114
+          "increase": 0.0,
+          "stable": 0.3967,
+          "decrease": 0.6033
         },
         "nearest_analogues": [
           {
-            "date": "2026-11-26",
-            "distance": 0.616,
+            "date": "2026-11-08",
+            "distance": 0.446,
             "observed_direction": "decrease",
             "observed_direction_hu": "csökkenő katonai aktivitás"
           },
           {
-            "date": "2026-10-08",
-            "distance": 0.718,
+            "date": "2026-11-28",
+            "distance": 0.456,
             "observed_direction": "decrease",
             "observed_direction_hu": "csökkenő katonai aktivitás"
           },
           {
-            "date": "2026-10-29",
-            "distance": 0.754,
-            "observed_direction": "decrease",
-            "observed_direction_hu": "csökkenő katonai aktivitás"
+            "date": "2026-10-06",
+            "distance": 0.469,
+            "observed_direction": "stable",
+            "observed_direction_hu": "lényegében változatlan katonai aktivitás"
           },
           {
-            "date": "2026-10-02",
-            "distance": 0.834,
-            "observed_direction": "increase",
-            "observed_direction_hu": "növekvő katonai aktivitás"
+            "date": "2026-10-03",
+            "distance": 0.471,
+            "observed_direction": "stable",
+            "observed_direction_hu": "lényegében változatlan katonai aktivitás"
           },
           {
-            "date": "2026-10-23",
-            "distance": 0.974,
+            "date": "2026-11-20",
+            "distance": 0.474,
             "observed_direction": "decrease",
             "observed_direction_hu": "csökkenő katonai aktivitás"
           }
         ]
       },
       "public_signal": {
-        "direction": "decrease",
-        "direction_hu": "csökkenő katonai aktivitás",
-        "has_signal": true,
+        "direction": "no_signal",
+        "direction_hu": "nincs egyértelmű jelzés",
+        "has_signal": false,
         "gate_used": {
           "confidence_threshold": 0.45,
           "probability_threshold": 0.79
@@ -192,17 +192,17 @@
       "gate_calibration": {
         "mode": "initial_v31_gate_no_safe_live_recalibration",
         "adaptive": false,
-        "evaluated_live_forecasts": 105
+        "evaluated_live_forecasts": 106
       },
       "historical_v31_validation": {
         "signal_accuracy_pct": 75.0,
         "coverage_pct": 48.3
       },
       "live_out_of_sample_performance": {
-        "evaluated_forecasts": 105,
+        "evaluated_forecasts": 106,
         "issued_signals": 31,
         "issued_signal_accuracy_pct": 67.7,
-        "raw_direction_accuracy_pct": 46.7
+        "raw_direction_accuracy_pct": 47.2
       }
     }
   },
