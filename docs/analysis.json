@@ -1,27 +1,55 @@
 {
-  "report_date": "2026-12-05",
-  "created_at": "2026-12-05T15:31:04.206882",
-  "article_count": 25,
-  "total_score": -15,
-  "conflict_index": -0.6,
+  "report_date": "2026-12-06",
+  "created_at": "2026-12-06T15:34:39.825228",
+  "article_count": 50,
+  "total_score": -29,
+  "conflict_index": -0.58,
   "assessment": "mild escalation",
-  "escalation_pressure": -19,
-  "diplomatic_pressure": 4,
-  "net_signal": -15,
+  "escalation_pressure": -42,
+  "diplomatic_pressure": 13,
+  "net_signal": -29,
   "top_drivers": [
     {
       "driver": "war",
       "category": "Military escalation",
-      "count": 12,
+      "count": 18,
       "weight": -1,
-      "impact": -12
+      "impact": -18
+    },
+    {
+      "driver": "attack",
+      "category": "Military escalation",
+      "count": 3,
+      "weight": -2,
+      "impact": -6
     },
     {
       "driver": "threat",
       "category": "Threats / retaliation",
+      "count": 4,
+      "weight": -1,
+      "impact": -4
+    },
+    {
+      "driver": "escalation",
+      "category": "Threats / retaliation",
+      "count": 2,
+      "weight": -2,
+      "impact": -4
+    },
+    {
+      "driver": "drone",
+      "category": "Military escalation",
       "count": 3,
       "weight": -1,
       "impact": -3
+    },
+    {
+      "driver": "de-escalation",
+      "category": "Ceasefire / settlement",
+      "count": 1,
+      "weight": 3,
+      "impact": 3
     },
     {
       "driver": "threatens",
@@ -31,11 +59,32 @@
       "impact": -2
     },
     {
-      "driver": "killed",
-      "category": "Casualties",
+      "driver": "deal",
+      "category": "Ceasefire / settlement",
+      "count": 2,
+      "weight": 1,
+      "impact": 2
+    },
+    {
+      "driver": "talks",
+      "category": "Diplomacy / negotiation",
+      "count": 1,
+      "weight": 2,
+      "impact": 2
+    },
+    {
+      "driver": "strike",
+      "category": "Military escalation",
       "count": 1,
       "weight": -2,
       "impact": -2
+    },
+    {
+      "driver": "mediator",
+      "category": "Diplomacy / negotiation",
+      "count": 1,
+      "weight": 2,
+      "impact": 2
     },
     {
       "driver": "diplomacy",
@@ -50,33 +99,63 @@
       "count": 1,
       "weight": 2,
       "impact": 2
+    },
+    {
+      "driver": "dead",
+      "category": "Casualties",
+      "count": 1,
+      "weight": -2,
+      "impact": -2
+    },
+    {
+      "driver": "drones",
+      "category": "Military escalation",
+      "count": 1,
+      "weight": -1,
+      "impact": -1
     }
   ],
   "categories": [
     {
       "category": "Military escalation",
-      "score": -12,
-      "count": 12,
+      "score": -30,
+      "count": 26,
       "keywords": [
+        "attack",
+        "drone",
+        "drones",
+        "strike",
         "war"
       ]
     },
     {
       "category": "Threats / retaliation",
-      "score": -5,
-      "count": 5,
+      "score": -10,
+      "count": 8,
       "keywords": [
+        "escalation",
         "threat",
         "threatens"
       ]
     },
     {
       "category": "Diplomacy / negotiation",
-      "score": 4,
-      "count": 2,
+      "score": 8,
+      "count": 4,
       "keywords": [
         "dialogue",
-        "diplomacy"
+        "diplomacy",
+        "mediator",
+        "talks"
+      ]
+    },
+    {
+      "category": "Ceasefire / settlement",
+      "score": 5,
+      "count": 3,
+      "keywords": [
+        "de-escalation",
+        "deal"
       ]
     },
     {
@@ -84,11 +163,47 @@
       "score": -2,
       "count": 1,
       "keywords": [
-        "killed"
+        "dead"
       ]
     }
   ],
   "key_signals": [
+    {
+      "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sMnZJYU85MGlCSTVNRWFmcnpybGY5RUxfcFBHNGllX29hQVp1NFdXNGRTeXlIZlBmV1RNS2xyV0dyMlFnbkZLZm5lSzdORDJvdkpHYTE5LUZKbGs4bjNDcmdUNkEyY2xHVXlMMTdnX2zSAXZBVV95cUxOLTNKX2lncHIxM2R1MFJxWEpxaF9QelpIT01Ka0gycHpQeGNJRTgtSHhnQnpuWDExS0txazYwX0NBT1JMYXFvWE1lQ0VXR0d1aTJxYmRLTmlWaG9oYWwxWFZNWmpMTDRXakxiNVk2UTFUenBod2FB?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Fri, 04 Dec 2026 06:57:20 GMT",
+      "score": -5,
+      "tags": [
+        "strike",
+        "drone",
+        "dead"
+      ]
+    },
+    {
+      "title": "Mediators Set Up De-Escalation Channels Ahead of US-Iran Talks, Source Says - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbW9XY1RIS0dyRHREWmRIQThiVmp4RklrTmJlOXhoMHVPcFhMOUNqVzBWY2NqY24xVjh0TTM0YmZDZXJzNDF1WHFkTTdEZHlzTzVuWlRGUHNRNG4zY3NZcnMwQkQ2MlRQMFhCLUY0eG9UVl9VQ245d3d0LVZGMmFzb29mVWJnU3dCREF6azlmbi1IaldNVHZqTFBXWTRrd2hIbUtfTktORE4?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Fri, 04 Dec 2026 23:24:53 GMT",
+      "score": 5,
+      "tags": [
+        "escalation",
+        "talks",
+        "mediator",
+        "de-escalation"
+      ]
+    },
+    {
+      "title": "Americans will bear the long-term costs of Trump’s escalation in Iran, Houthi official warns - MS NOW",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8ya3BJVnpvRHZ5X0Z2Z1VqVkxtVk1MbXJJaEZheXBFa0NSc2dvdUZYVmZBSnlfRGJETEZFMEc5VXE5UDBxVGZQS1RQczU1ZkNuTUVrdUd0ZkVKM1c0bWlaQzBaT0tHVEZNOUtOaUJMUV9tNHBJ?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Sat, 05 Dec 2026 10:07:24 GMT",
+      "score": -3,
+      "tags": [
+        "escalation",
+        "war"
+      ]
+    },
     {
       "title": "Iran threatens to target US data centers in Middle East if war resumes - Anadolu Ajansı",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMi02RUo4dVdrMzFnd0xwdUJFWDU5ME95eGVUYzU3QUExdnJTX0liY1gxeHFIVHFVeTBUdndZUVE1VGVIQjRNUm9LdzdabXh6czlBMTdGZm0zUkEwUWNyenozNUxPVnlCUENodlIwSENKT2x5STBfYnRJMVBPNC1RVTFYcjd0cERrQTR1dlFTb01QMmNhOWxUbm9zc0RGeEszZS1Qd0txSml6bW1uUUkxa2E5bW02UQ?oc=5",
@@ -102,17 +217,6 @@
       ]
     },
     {
-      "title": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia - NPR",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0syXzlSOGt0WDl1bndCWkdwUkZyNTFUZm55THlXamU3Y1JhTi0xSk10Y1lMVWlSSGJPRmt3ZlRlZzVRVFZBNW5WRWs3TElHazJ0c0xSWkNsUV82NTE5d2FOQzRXRE5mbWF1LV9qVGhPb1YxYl9MdENMUkV4YzlMUGdwcnFRQUIxc3o3RW5Ba3Q5Y05IYjNqTk1WcWhxUEV1dWVkaHhpYmszUWRpeGNqTmNSdXBwUFFMMnd1aU1jd1hEdTZ1QVE?oc=5",
-      "source": "\"middle east conflict when:7d\" - Google News",
-      "published": "Fri, 04 Dec 2026 09:41:05 GMT",
-      "score": -3,
-      "tags": [
-        "war",
-        "killed"
-      ]
-    },
-    {
       "title": "Iran Threatens US-Owned Data Centers in the Middle East if War Resumes - CircleID",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcF9LeDdQeVdhQ1lxeVk2UVZsMVIxV0dFNV96dU5qVzRBdVdjVjFyVElHSXBHVTFseDdFYzVZNEtvcE9UQmVDeTVWZDhTUUl1ZUxXQnU2RlJWa2tMd1VoWC02eEoxRHlpYU95aWpiaEFkOGNkRXBjRGc3SXIxczZrQmlOTnQ0UW1sQ04zZlNxUEwxSHBycV82cXJ0QXEzQQ?oc=5",
       "source": "\"middle east conflict when:7d\" - Google News",
@@ -122,6 +226,47 @@
         "war",
         "threat",
         "threatens"
+      ]
+    },
+    {
+      "title": "Trump to Axios: Israel shouldn't attack Iran before new government is formed - Axios",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGlpT3ZzTGZ6T0JXd284aElCdkNFb0RzaVBwRUhmZWV0R1M1NWRJdWV0aGtjOGViMjlScnhzU1ZjYW1KRURSVmRSbWRZVGUyeHQ0ekFoaTZ6NEo5RGpjX1pCc0lDRmpPU3RNTm15NzJnbTUwYWM2OFhPSXluMnVuMEV3?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Mon, 30 Nov 2026 15:15:47 GMT",
+      "score": -2,
+      "tags": [
+        "attack"
+      ]
+    },
+    {
+      "title": "Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Wed, 02 Dec 2026 20:42:32 GMT",
+      "score": -2,
+      "tags": [
+        "drone",
+        "drones"
+      ]
+    },
+    {
+      "title": "Rubio says US struck Iran fearing it would retaliate for Israeli attack - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzJ1MnM3VFIyRWxoVEM5c25DbEVtYXlEajY3XzlqWjZIbVFCOXNlZC1lc1lxVnpxbkY5YmtUWE5jTUJnUjhzV2hyNlhNeU5JaVRFYW01VVZvVmJxNjZjUFQtZW1MRGtJc2lHdEtpOTNYYmM0WFRfWk9XYTA0NDdhR19zWktTT1h4ME91dWx1SFZacmVBMEZCLUdfNHltam5jcVlv0gGoAUFVX3lxTFBxUkduQU9kUjVvSnJ5b0ZlWVVBa0JkTjk5cGF5TTlFSzZaMXh1dEE3c1pvOVdDZU0xYmg1SFZEVU5HckVTUURnRmJKdi1NV29KdTlJSXNpYUVwbk8yMDJkU2RuM1VhUGY3Wi1ZSkI5VVRIcVdzcmtyWDdXYlhURGJJenZfLWdLOTNoZTFzZV9HWEE0cHUydHppM0s5Z05EdkRuUkRNZzFBdA?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Sat, 05 Dec 2026 14:08:38 GMT",
+      "score": -2,
+      "tags": [
+        "attack"
+      ]
+    },
+    {
+      "title": "US Says it Struck Iranian Military Sites, Tehran Responds with Air Base Attack - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZXBFSTJUZDVqVmk2cllmdWlpUGZ0TGtmZlZYZW1OLWY4c2YzX2ZYSXZIS2hzX1RPZWhXYzh6VXg4UTRuUTB0QjVwdnNoMnhUYmJtZVFsUVRxdFhKYzNISXpXbTF3UjFyVG1FczBrcThVUS1BUnk3cDJvN2J6YnZXNG9kM1k2aFhGZGRxYzVjTWI1MnZWbU85NldTNkdLREVVQnA5ZWpjOG15TG9k?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Sat, 05 Dec 2026 10:34:38 GMT",
+      "score": -2,
+      "tags": [
+        "attack"
       ]
     },
     {
@@ -145,70 +290,10 @@
       ]
     },
     {
-      "title": "Iran Update, December 2, 2026 - Institute for the Study of War",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzB5Ql9oNFRRelp1T0hBY0NJTVZ0MWJlb1pEU3JMM01UckN2T3YwU2Z0czlyb0tJcVdDMC1GZlBva2hHUDRVZWdzZUVRbzB6SDB4bU9WdnZTMEpDckNod0pvUFkzakUwUzh4RDRvc25CVlE2dDVubWdhZnlYckRkUFBScHE?oc=5",
-      "source": "\"middle east conflict when:7d\" - Google News",
-      "published": "Thu, 03 Dec 2026 05:35:41 GMT",
-      "score": -1,
-      "tags": [
-        "war"
-      ]
-    },
-    {
-      "title": "How aviation war risk cover survived the Middle East conflict intact - Insurance Business",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaXJkamFxQ1dNc1kyazY4OXUtc1Q5aVNMMzFadGdFVTFqU3ZsZm9zc2dqNXRxc2JXNmF3MXdSUTJGdVQwVHVGTXpaMGZrYVpRSjlGQTJxUkhHS2JkWUxjb2ZsYXpBdXEwTmNsWnVHTm96WkFxdXpNMVhxUmhqSVFVNFY3TVhiUjZMbEJsTmp0a3NMN25zQmpUamNjX2FCaXM0cDM0OVVYNFBTcnltS2tIRTBRN3ZqUlp6SWZoTnkwWFpaRGZacjhubTQtakY0VkJ2RDd1bF9YRTA?oc=5",
-      "source": "\"middle east conflict when:7d\" - Google News",
-      "published": "Thu, 03 Dec 2026 10:10:50 GMT",
-      "score": -1,
-      "tags": [
-        "war"
-      ]
-    },
-    {
-      "title": "COMMENTARY: Gulf energy giants head overseas to hedge Iran war risks - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQODdURi1GMU9mbmZlMURjQlJCbm1VNUVmV2lsZkVHYVIyUHdNSEdUVHNoUmRPTDJ2dDc2TVpnVDM3NWlxbU05elRjbVNjVmo5WTdqNkpEUV9wX2gtb0dONmdwbmgwY1RlMTZESk9UWWdROGswbWVlV1VuRGxodGhDWlgxc3l5QU1pVGJPSUxtTXNBN1kwQUVEdHlyQkhzWklZQ1JiU0ZpYkhUbmEzeWpKc1U3Vk0zSVRScV9JamIxcw?oc=5",
-      "source": "\"middle east conflict when:7d\" - Google News",
-      "published": "Thu, 03 Dec 2026 11:01:02 GMT",
-      "score": -1,
-      "tags": [
-        "war"
-      ]
-    },
-    {
-      "title": "U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5",
-      "source": "\"middle east conflict when:7d\" - Google News",
-      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "score": -1,
-      "tags": [
-        "war"
-      ]
-    },
-    {
-      "title": "Iran Update, November 30, 2026 - Critical Threats",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPXzFxQTdjejBaV2pyajN4Y3BKT1JGM19wc3RXQnhzLV80QzNrM1JGN29QVGNyXzJ6NGVFbTROaTB0bjk5clVYTVRMdXZncUthRzlxS0l4MVp0U0doYXpQTDZiNTNiRzltenVZVEdnUHd2UnI1Z3pnbzBtVkRuSzZTbG1Kd3d4dzlOcDFN?oc=5",
-      "source": "\"middle east conflict when:7d\" - Google News",
-      "published": "Tue, 01 Dec 2026 00:46:53 GMT",
-      "score": -1,
-      "tags": [
-        "threat"
-      ]
-    },
-    {
-      "title": "The big question in the Middle East will come after the war ends - Defense Priorities",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPblN1OXZudkVpVDF0c0FEd1FEYkdsMU5nMldoYzZBMGhmMVEzVDBKajl1MHd6UnE0ejBCMlo2bW1uNHI5cU5UR3BiTkYyWGdMMmlyTkxaZE43alkyRzRHZ25scHVyaU9yZXdKZUNUWElRcWR0MVQzVVBzNEpCVGRSeUdMZEFtcV9GdUtQZF81R2hCRjVZVVNpb3R4UlRCVUlkT3pjNVF2Rmhza2M?oc=5",
-      "source": "\"middle east conflict when:7d\" - Google News",
-      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "score": -1,
-      "tags": [
-        "war"
-      ]
-    },
-    {
-      "title": "Iran war takes the shine off Middle East luxury market - Iran International",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QVEk5dkwxTFR4emNNN1NxanY1b2xxek5wa2NYbFRRdFQ2R0oyMllnTV8xZU5jNklVbXQ2dU53MkJYakVfcUg2d2J5cEJfRXBST2c?oc=5",
-      "source": "\"middle east conflict when:7d\" - Google News",
-      "published": "Thu, 03 Dec 2026 20:05:47 GMT",
+      "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration - AP News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Sat, 05 Dec 2026 19:22:00 GMT",
       "score": -1,
       "tags": [
         "war"
@@ -217,7 +302,7 @@
   ],
   "integrity": {
     "driver_net_equals_total_score": true,
-    "driver_net": -15,
-    "source_total_score": -15
+    "driver_net": -29,
+    "source_total_score": -29
   }
 }
