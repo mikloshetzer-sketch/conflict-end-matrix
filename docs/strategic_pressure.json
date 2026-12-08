@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:45:18.223503+00:00",
+  "generated_at": "2026-12-08T21:16:24.115510+00:00",
   "model": "strategic_pressure_v1_2",
   "description": "Explainable strategic pressure layer for the United States-Iran conflict.",
   "scoring_formula": "final_event_score = existing_operational_component + strategic_modifier",
@@ -18,25 +18,25 @@
     "strategic_indicators": "data/strategic/strategic_indicators.json"
   },
   "statistics": {
-    "non_kinetic_events_loaded": 754,
-    "kinetic_events_loaded": 366,
-    "unique_events_scanned": 1108,
-    "strategic_evidence_contributions": 386,
+    "non_kinetic_events_loaded": 757,
+    "kinetic_events_loaded": 345,
+    "unique_events_scanned": 1090,
+    "strategic_evidence_contributions": 384,
     "evidence_contributions_by_actor": {
       "usa": 134,
-      "iran": 252
+      "iran": 250
     },
     "scored_contributions_by_actor": {
       "usa": 97,
-      "iran": 137
+      "iran": 136
     },
     "suppressed_duplicates_by_actor": {
       "usa": 37,
-      "iran": 115
+      "iran": 114
     },
     "contributions_by_source_layer": {
       "non_kinetic": 378,
-      "kinetic": 8
+      "kinetic": 6
     },
     "evidence_indicator_counts": {
       "iran:negotiation": 239,
@@ -45,9 +45,9 @@
       "iran:hormuz_threat": 9,
       "usa:ceasefire_support": 9,
       "iran:missile_preparation": 3,
-      "iran:missile_test": 3,
       "iran:nuclear_activity": 2,
       "usa:strike_preparation": 2,
+      "iran:missile_test": 1,
       "iran:strike_preparation": 1
     },
     "scored_indicator_counts": {
@@ -57,20 +57,20 @@
       "iran:hormuz_threat": 9,
       "usa:ceasefire_support": 5,
       "iran:missile_preparation": 3,
-      "iran:missile_test": 2,
       "iran:nuclear_activity": 2,
       "usa:strike_preparation": 2,
+      "iran:missile_test": 1,
       "iran:strike_preparation": 1
     },
     "skipped_without_timestamp": 0,
     "skipped_current_utc_day": 1,
-    "history_day_count": 270
+    "history_day_count": 272
   },
   "configuration_warnings": [],
   "status": "ok",
-  "latest_complete_utc_day": "2026-12-04",
+  "latest_complete_utc_day": "2026-12-06",
   "current": {
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "calculation_mode": "live",
     "usa": {
       "raw_score": -6.0,
@@ -85,13 +85,13 @@
       "contributors": [
         {
           "event_id": "INFO-000003",
-          "timestamp": "2026-12-04T23:24:53+00:00",
-          "date": "2026-12-04",
+          "timestamp": "2026-12-06T18:55:27+00:00",
+          "date": "2026-12-06",
           "actor": "usa",
           "bilateral_event": true,
-          "title": "Mediators Set Up De-Escalation Channels Ahead of US-Iran Talks, Source Says - EnergyNow.com",
+          "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source_layer": "non_kinetic",
-          "event_type": "ceasefire",
+          "event_type": "diplomatic",
           "event_direction": "mixed",
           "operational_component": 0.0,
           "strategic_modifier": -6.0,
@@ -113,34 +113,34 @@
                 "name": "Avoid full-scale regional war",
                 "weight": 10.0
               },
-              "recognition_rule_count": 4
+              "recognition_rule_count": 2
             }
           ],
-          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Mediators Set Up De-Escalation Channels Ahead of US-Iran Talks, Source Says - EnergyNow.com",
+          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbW9XY1RIS0dyRHREWmRIQThiVmp4RklrTmJlOXhoMHVPcFhMOUNqVzBWY2NqY24xVjh0TTM0YmZDZXJzNDF1WHFkTTdEZHlzTzVuWlRGUHNRNG4zY3NZcnMwQkQ2MlRQMFhCLUY0eG9UVl9VQ245d3d0LVZGMmFzb29mVWJnU3dCREF6azlmbi1IaldNVHZqTFBXWTRrd2hIbUtfTktORE4?oc=5",
-          "existing_event_score": 5.0,
-          "existing_direction_score": 4.0,
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3pick5FZVhrc1dGYUptUjZWbl84MVJmREJSN3J4Wm9PVmVmR3JmZ2d3VFhwMVE5THlFd0poeTgzT3V3TkF3UlF4Q1N0Z1NNdno4Z19ZXzFtenBBSUJFX0JNRUF1RXdUd1NpMENpSXJ3QV82bDh4bmRtTE9KbDlndlgzVG5oMEJHaEFYVG4zVERQY01pR3U1LW1uc9IBoAFBVV95cUxNdjQ4WUJTYUkyNUZ6ZlNOcFRqMzVSbWpQSVpmOE1vVVczODVseER2Tmg1ejlfdlVuQmh2aDZBUDVHcF9QTnVfbzFjTU1VdlZSSkFhUXhZSVNoTUlDOEtkdXZka2swUkc1eGFLV2Nxd28weVFqZVFTTUR4WjdWNS1UdFlKWUtDeVZqVVVzbzFINlJ6ckw4MzltVEdNRTFxd0Jy?oc=5",
+          "existing_event_score": 4.0,
+          "existing_direction_score": 1.0,
           "winning_daily_indicators": [
             "negotiation"
           ],
           "duplicate_daily_indicators": []
         }
       ],
-      "weighted_score_7d": -4.6,
-      "pressure_index_7d": 40.8,
+      "weighted_score_7d": -7.0,
+      "pressure_index_7d": 36.0,
       "pressure_level": "reduced",
       "trend": "strong_decrease",
       "strongest_contributors": [
         {
           "event_id": "INFO-000003",
-          "timestamp": "2026-12-04T23:24:53+00:00",
-          "date": "2026-12-04",
+          "timestamp": "2026-12-06T18:55:27+00:00",
+          "date": "2026-12-06",
           "actor": "usa",
           "bilateral_event": true,
-          "title": "Mediators Set Up De-Escalation Channels Ahead of US-Iran Talks, Source Says - EnergyNow.com",
+          "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source_layer": "non_kinetic",
-          "event_type": "ceasefire",
+          "event_type": "diplomatic",
           "event_direction": "mixed",
           "operational_component": 0.0,
           "strategic_modifier": -6.0,
@@ -162,14 +162,14 @@
                 "name": "Avoid full-scale regional war",
                 "weight": 10.0
               },
-              "recognition_rule_count": 4
+              "recognition_rule_count": 2
             }
           ],
-          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Mediators Set Up De-Escalation Channels Ahead of US-Iran Talks, Source Says - EnergyNow.com",
+          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbW9XY1RIS0dyRHREWmRIQThiVmp4RklrTmJlOXhoMHVPcFhMOUNqVzBWY2NqY24xVjh0TTM0YmZDZXJzNDF1WHFkTTdEZHlzTzVuWlRGUHNRNG4zY3NZcnMwQkQ2MlRQMFhCLUY0eG9UVl9VQ245d3d0LVZGMmFzb29mVWJnU3dCREF6azlmbi1IaldNVHZqTFBXWTRrd2hIbUtfTktORE4?oc=5",
-          "existing_event_score": 5.0,
-          "existing_direction_score": 4.0,
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3pick5FZVhrc1dGYUptUjZWbl84MVJmREJSN3J4Wm9PVmVmR3JmZ2d3VFhwMVE5THlFd0poeTgzT3V3TkF3UlF4Q1N0Z1NNdno4Z19ZXzFtenBBSUJFX0JNRUF1RXdUd1NpMENpSXJ3QV82bDh4bmRtTE9KbDlndlgzVG5oMEJHaEFYVG4zVERQY01pR3U1LW1uc9IBoAFBVV95cUxNdjQ4WUJTYUkyNUZ6ZlNOcFRqMzVSbWpQSVpmOE1vVVczODVseER2Tmg1ejlfdlVuQmh2aDZBUDVHcF9QTnVfbzFjTU1VdlZSSkFhUXhZSVNoTUlDOEtkdXZka2swUkc1eGFLV2Nxd28weVFqZVFTTUR4WjdWNS1UdFlKWUtDeVZqVVVzbzFINlJ6ckw4MzltVEdNRTFxd0Jy?oc=5",
+          "existing_event_score": 4.0,
+          "existing_direction_score": 1.0,
           "winning_daily_indicators": [
             "negotiation"
           ],
@@ -190,13 +190,13 @@
       "contributors": [
         {
           "event_id": "INFO-000003",
-          "timestamp": "2026-12-04T23:24:53+00:00",
-          "date": "2026-12-04",
+          "timestamp": "2026-12-06T18:55:27+00:00",
+          "date": "2026-12-06",
           "actor": "iran",
           "bilateral_event": true,
-          "title": "Mediators Set Up De-Escalation Channels Ahead of US-Iran Talks, Source Says - EnergyNow.com",
+          "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source_layer": "non_kinetic",
-          "event_type": "ceasefire",
+          "event_type": "diplomatic",
           "event_direction": "mixed",
           "operational_component": 0.0,
           "strategic_modifier": -6.0,
@@ -218,14 +218,14 @@
                 "name": "Avoid regime-destroying war",
                 "weight": 10.0
               },
-              "recognition_rule_count": 4
+              "recognition_rule_count": 2
             }
           ],
-          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Mediators Set Up De-Escalation Channels Ahead of US-Iran Talks, Source Says - EnergyNow.com",
+          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbW9XY1RIS0dyRHREWmRIQThiVmp4RklrTmJlOXhoMHVPcFhMOUNqVzBWY2NqY24xVjh0TTM0YmZDZXJzNDF1WHFkTTdEZHlzTzVuWlRGUHNRNG4zY3NZcnMwQkQ2MlRQMFhCLUY0eG9UVl9VQ245d3d0LVZGMmFzb29mVWJnU3dCREF6azlmbi1IaldNVHZqTFBXWTRrd2hIbUtfTktORE4?oc=5",
-          "existing_event_score": 5.0,
-          "existing_direction_score": 4.0,
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3pick5FZVhrc1dGYUptUjZWbl84MVJmREJSN3J4Wm9PVmVmR3JmZ2d3VFhwMVE5THlFd0poeTgzT3V3TkF3UlF4Q1N0Z1NNdno4Z19ZXzFtenBBSUJFX0JNRUF1RXdUd1NpMENpSXJ3QV82bDh4bmRtTE9KbDlndlgzVG5oMEJHaEFYVG4zVERQY01pR3U1LW1uc9IBoAFBVV95cUxNdjQ4WUJTYUkyNUZ6ZlNOcFRqMzVSbWpQSVpmOE1vVVczODVseER2Tmg1ejlfdlVuQmh2aDZBUDVHcF9QTnVfbzFjTU1VdlZSSkFhUXhZSVNoTUlDOEtkdXZka2swUkc1eGFLV2Nxd28weVFqZVFTTUR4WjdWNS1UdFlKWUtDeVZqVVVzbzFINlJ6ckw4MzltVEdNRTFxd0Jy?oc=5",
+          "existing_event_score": 4.0,
+          "existing_direction_score": 1.0,
           "winning_daily_indicators": [
             "negotiation"
           ],
@@ -239,13 +239,13 @@
       "strongest_contributors": [
         {
           "event_id": "INFO-000003",
-          "timestamp": "2026-12-04T23:24:53+00:00",
-          "date": "2026-12-04",
+          "timestamp": "2026-12-06T18:55:27+00:00",
+          "date": "2026-12-06",
           "actor": "iran",
           "bilateral_event": true,
-          "title": "Mediators Set Up De-Escalation Channels Ahead of US-Iran Talks, Source Says - EnergyNow.com",
+          "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source_layer": "non_kinetic",
-          "event_type": "ceasefire",
+          "event_type": "diplomatic",
           "event_direction": "mixed",
           "operational_component": 0.0,
           "strategic_modifier": -6.0,
@@ -267,14 +267,14 @@
                 "name": "Avoid regime-destroying war",
                 "weight": 10.0
               },
-              "recognition_rule_count": 4
+              "recognition_rule_count": 2
             }
           ],
-          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Mediators Set Up De-Escalation Channels Ahead of US-Iran Talks, Source Says - EnergyNow.com",
+          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbW9XY1RIS0dyRHREWmRIQThiVmp4RklrTmJlOXhoMHVPcFhMOUNqVzBWY2NqY24xVjh0TTM0YmZDZXJzNDF1WHFkTTdEZHlzTzVuWlRGUHNRNG4zY3NZcnMwQkQ2MlRQMFhCLUY0eG9UVl9VQ245d3d0LVZGMmFzb29mVWJnU3dCREF6azlmbi1IaldNVHZqTFBXWTRrd2hIbUtfTktORE4?oc=5",
-          "existing_event_score": 5.0,
-          "existing_direction_score": 4.0,
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3pick5FZVhrc1dGYUptUjZWbl84MVJmREJSN3J4Wm9PVmVmR3JmZ2d3VFhwMVE5THlFd0poeTgzT3V3TkF3UlF4Q1N0Z1NNdno4Z19ZXzFtenBBSUJFX0JNRUF1RXdUd1NpMENpSXJ3QV82bDh4bmRtTE9KbDlndlgzVG5oMEJHaEFYVG4zVERQY01pR3U1LW1uc9IBoAFBVV95cUxNdjQ4WUJTYUkyNUZ6ZlNOcFRqMzVSbWpQSVpmOE1vVVczODVseER2Tmg1ejlfdlVuQmh2aDZBUDVHcF9QTnVfbzFjTU1VdlZSSkFhUXhZSVNoTUlDOEtkdXZka2swUkc1eGFLV2Nxd28weVFqZVFTTUR4WjdWNS1UdFlKWUtDeVZqVVVzbzFINlJ6ckw4MzltVEdNRTFxd0Jy?oc=5",
+          "existing_event_score": 4.0,
+          "existing_direction_score": 1.0,
           "winning_daily_indicators": [
             "negotiation"
           ],
@@ -283,7 +283,7 @@
       ]
     },
     "overall": {
-      "pressure_index_7d": 35.2,
+      "pressure_index_7d": 32.8,
       "pressure_level": "reduced",
       "trend": "strong_decrease",
       "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
