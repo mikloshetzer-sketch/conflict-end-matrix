@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:16:24.115510+00:00",
+  "generated_at": "2026-12-11T02:28:18.853624+00:00",
   "model": "strategic_pressure_v1_2",
   "description": "Explainable strategic pressure layer for the United States-Iran conflict.",
   "scoring_formula": "final_event_score = existing_operational_component + strategic_modifier",
@@ -18,17 +18,17 @@
     "strategic_indicators": "data/strategic/strategic_indicators.json"
   },
   "statistics": {
-    "non_kinetic_events_loaded": 757,
-    "kinetic_events_loaded": 345,
-    "unique_events_scanned": 1090,
-    "strategic_evidence_contributions": 384,
+    "non_kinetic_events_loaded": 759,
+    "kinetic_events_loaded": 316,
+    "unique_events_scanned": 1063,
+    "strategic_evidence_contributions": 383,
     "evidence_contributions_by_actor": {
       "usa": 134,
-      "iran": 250
+      "iran": 249
     },
     "scored_contributions_by_actor": {
       "usa": 97,
-      "iran": 136
+      "iran": 135
     },
     "suppressed_duplicates_by_actor": {
       "usa": 37,
@@ -36,7 +36,7 @@
     },
     "contributions_by_source_layer": {
       "non_kinetic": 378,
-      "kinetic": 6
+      "kinetic": 5
     },
     "evidence_indicator_counts": {
       "iran:negotiation": 239,
@@ -47,7 +47,6 @@
       "iran:missile_preparation": 3,
       "iran:nuclear_activity": 2,
       "usa:strike_preparation": 2,
-      "iran:missile_test": 1,
       "iran:strike_preparation": 1
     },
     "scored_indicator_counts": {
@@ -59,11 +58,10 @@
       "iran:missile_preparation": 3,
       "iran:nuclear_activity": 2,
       "usa:strike_preparation": 2,
-      "iran:missile_test": 1,
       "iran:strike_preparation": 1
     },
     "skipped_without_timestamp": 0,
-    "skipped_current_utc_day": 1,
+    "skipped_current_utc_day": 0,
     "history_day_count": 272
   },
   "configuration_warnings": [],
@@ -84,7 +82,7 @@
       "decrease_event_count": 1,
       "contributors": [
         {
-          "event_id": "INFO-000003",
+          "event_id": "INFO-000005",
           "timestamp": "2026-12-06T18:55:27+00:00",
           "date": "2026-12-06",
           "actor": "usa",
@@ -133,7 +131,7 @@
       "trend": "strong_decrease",
       "strongest_contributors": [
         {
-          "event_id": "INFO-000003",
+          "event_id": "INFO-000005",
           "timestamp": "2026-12-06T18:55:27+00:00",
           "date": "2026-12-06",
           "actor": "usa",
@@ -189,7 +187,7 @@
       "decrease_event_count": 1,
       "contributors": [
         {
-          "event_id": "INFO-000003",
+          "event_id": "INFO-000005",
           "timestamp": "2026-12-06T18:55:27+00:00",
           "date": "2026-12-06",
           "actor": "iran",
@@ -238,7 +236,7 @@
       "trend": "strong_decrease",
       "strongest_contributors": [
         {
-          "event_id": "INFO-000003",
+          "event_id": "INFO-000005",
           "timestamp": "2026-12-06T18:55:27+00:00",
           "date": "2026-12-06",
           "actor": "iran",
