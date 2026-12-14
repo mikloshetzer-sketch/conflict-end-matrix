@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:01:56.292144+00:00",
+  "generated_at": "2026-12-14T00:42:36.262273+00:00",
   "model": "strategic_pressure_v1_2",
   "description": "Explainable strategic pressure layer for the United States-Iran conflict.",
   "scoring_formula": "final_event_score = existing_operational_component + strategic_modifier",
@@ -18,9 +18,9 @@
     "strategic_indicators": "data/strategic/strategic_indicators.json"
   },
   "statistics": {
-    "non_kinetic_events_loaded": 759,
-    "kinetic_events_loaded": 308,
-    "unique_events_scanned": 1055,
+    "non_kinetic_events_loaded": 760,
+    "kinetic_events_loaded": 296,
+    "unique_events_scanned": 1045,
     "strategic_evidence_contributions": 383,
     "evidence_contributions_by_actor": {
       "usa": 134,
@@ -62,13 +62,13 @@
     },
     "skipped_without_timestamp": 0,
     "skipped_current_utc_day": 0,
-    "history_day_count": 272
+    "history_day_count": 276
   },
   "configuration_warnings": [],
   "status": "ok",
-  "latest_complete_utc_day": "2026-12-06",
+  "latest_complete_utc_day": "2026-12-10",
   "current": {
-    "date": "2026-12-06",
+    "date": "2026-12-10",
     "calculation_mode": "live",
     "usa": {
       "raw_score": -6.0,
@@ -82,9 +82,9 @@
       "decrease_event_count": 1,
       "contributors": [
         {
-          "event_id": "INFO-000005",
-          "timestamp": "2026-12-06T18:55:27+00:00",
-          "date": "2026-12-06",
+          "event_id": "INFO-000002",
+          "timestamp": "2026-12-10T13:42:06+00:00",
+          "date": "2026-12-10",
           "actor": "usa",
           "bilateral_event": true,
           "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
@@ -125,15 +125,15 @@
           "duplicate_daily_indicators": []
         }
       ],
-      "weighted_score_7d": -7.0,
-      "pressure_index_7d": 36.0,
+      "weighted_score_7d": -6.9,
+      "pressure_index_7d": 36.2,
       "pressure_level": "reduced",
       "trend": "strong_decrease",
       "strongest_contributors": [
         {
-          "event_id": "INFO-000005",
-          "timestamp": "2026-12-06T18:55:27+00:00",
-          "date": "2026-12-06",
+          "event_id": "INFO-000002",
+          "timestamp": "2026-12-10T13:42:06+00:00",
+          "date": "2026-12-10",
           "actor": "usa",
           "bilateral_event": true,
           "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
@@ -187,9 +187,9 @@
       "decrease_event_count": 1,
       "contributors": [
         {
-          "event_id": "INFO-000005",
-          "timestamp": "2026-12-06T18:55:27+00:00",
-          "date": "2026-12-06",
+          "event_id": "INFO-000002",
+          "timestamp": "2026-12-10T13:42:06+00:00",
+          "date": "2026-12-10",
           "actor": "iran",
           "bilateral_event": true,
           "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
@@ -230,15 +230,15 @@
           "duplicate_daily_indicators": []
         }
       ],
-      "weighted_score_7d": -10.2,
-      "pressure_index_7d": 29.6,
-      "pressure_level": "low",
+      "weighted_score_7d": -6.9,
+      "pressure_index_7d": 36.2,
+      "pressure_level": "reduced",
       "trend": "strong_decrease",
       "strongest_contributors": [
         {
-          "event_id": "INFO-000005",
-          "timestamp": "2026-12-06T18:55:27+00:00",
-          "date": "2026-12-06",
+          "event_id": "INFO-000002",
+          "timestamp": "2026-12-10T13:42:06+00:00",
+          "date": "2026-12-10",
           "actor": "iran",
           "bilateral_event": true,
           "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
@@ -281,7 +281,7 @@
       ]
     },
     "overall": {
-      "pressure_index_7d": 32.8,
+      "pressure_index_7d": 36.2,
       "pressure_level": "reduced",
       "trend": "strong_decrease",
       "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
