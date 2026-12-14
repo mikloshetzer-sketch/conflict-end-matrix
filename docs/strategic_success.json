@@ -2,14 +2,14 @@
   "metadata": {
     "dataset": "Strategic Success",
     "model_version": "strategic_success_v1_1",
-    "generated_at": "2026-12-13T01:02:59.868965+00:00",
+    "generated_at": "2026-12-14T00:43:40.987707+00:00",
     "source_dataset": "Interest Achievement",
     "input_file": "docs/interest_achievement.json",
     "input_model_version": "unknown",
-    "current_date": "2026-12-06",
+    "current_date": "2026-12-10",
     "history_start_date": "2026-03-10",
-    "history_end_date": "2026-12-06",
-    "history_day_count": 272,
+    "history_end_date": "2026-12-10",
+    "history_day_count": 276,
     "actors": [
       "usa",
       "iran"
@@ -19,12 +19,12 @@
     "warning_count": 0
   },
   "current": {
-    "date": "2026-12-06",
+    "date": "2026-12-10",
     "summary": {
-      "usa_success_index": 54.39,
-      "iran_success_index": 53.95,
-      "success_gap": 0.44,
-      "strategic_balance": 50.22,
+      "usa_success_index": 53.67,
+      "iran_success_index": 53.12,
+      "success_gap": 0.55,
+      "strategic_balance": 50.27,
       "strategic_advantage": "balanced",
       "interpretation_status": "full",
       "is_provisional": false,
@@ -32,7 +32,7 @@
     },
     "data_maturity": {
       "status": "full",
-      "observations": 272,
+      "observations": 276,
       "minimum_observations": 7,
       "full_maturity_observations": 30,
       "confidence": 1.0,
@@ -41,13 +41,13 @@
     },
     "actors": {
       "usa": {
-        "success_index": 54.39,
+        "success_index": 53.67,
         "level": "balanced",
-        "change_from_neutral": 4.39,
+        "change_from_neutral": 3.67,
         "publication_status": "final",
         "data_maturity": {
           "status": "full",
-          "observations": 272,
+          "observations": 276,
           "minimum_observations": 7,
           "full_maturity_observations": 30,
           "confidence": 1.0,
@@ -62,52 +62,52 @@
             "maturity_adjusted": false
           },
           "momentum": {
-            "score": 50.6,
-            "raw_score": 50.6,
+            "score": 50.25,
+            "raw_score": 50.25,
             "direction": "stable",
-            "delta_7_vs_30": 0.12,
-            "average_7_day": 50.62,
-            "average_30_day": 50.5,
+            "delta_7_vs_30": 0.05,
+            "average_7_day": 50.52,
+            "average_30_day": 50.47,
             "observations_7_day": 7,
             "observations_30_day": 30,
             "maturity_adjusted": false,
             "weight": 0.2,
-            "weighted_contribution": 10.12
+            "weighted_contribution": 10.05
           },
           "stability": {
-            "score": 89.05,
-            "raw_score": 89.05,
+            "score": 91.39,
+            "raw_score": 91.39,
             "level": "high",
-            "standard_deviation": 1.09,
+            "standard_deviation": 0.86,
             "window": 30,
             "observations": 30,
             "maturity_adjusted": false,
             "weight": 0.15,
-            "weighted_contribution": 13.36
+            "weighted_contribution": 13.71
           },
           "consistency": {
-            "score": 33.33,
-            "raw_score": 33.33,
+            "score": 26.67,
+            "raw_score": 26.67,
             "level": "low",
-            "positive_days": 10,
-            "neutral_days": 19,
-            "negative_days": 1,
+            "positive_days": 8,
+            "neutral_days": 22,
+            "negative_days": 0,
             "window": 30,
             "observations": 30,
             "maturity_adjusted": false,
             "weight": 0.15,
-            "weighted_contribution": 5.0
+            "weighted_contribution": 4.0
           }
         }
       },
       "iran": {
-        "success_index": 53.95,
+        "success_index": 53.12,
         "level": "balanced",
-        "change_from_neutral": 3.95,
+        "change_from_neutral": 3.12,
         "publication_status": "final",
         "data_maturity": {
           "status": "full",
-          "observations": 272,
+          "observations": 276,
           "minimum_observations": 7,
           "full_maturity_observations": 30,
           "confidence": 1.0,
@@ -122,41 +122,41 @@
             "maturity_adjusted": false
           },
           "momentum": {
-            "score": 48.62,
-            "raw_score": 48.62,
-            "direction": "deteriorating",
-            "delta_7_vs_30": -0.28,
-            "average_7_day": 50.36,
-            "average_30_day": 50.63,
+            "score": 50.29,
+            "raw_score": 50.29,
+            "direction": "stable",
+            "delta_7_vs_30": 0.06,
+            "average_7_day": 50.45,
+            "average_30_day": 50.4,
             "observations_7_day": 7,
             "observations_30_day": 30,
             "maturity_adjusted": false,
             "weight": 0.2,
-            "weighted_contribution": 9.72
+            "weighted_contribution": 10.06
           },
           "stability": {
-            "score": 89.53,
-            "raw_score": 89.53,
+            "score": 91.79,
+            "raw_score": 91.79,
             "level": "high",
-            "standard_deviation": 1.05,
+            "standard_deviation": 0.82,
             "window": 30,
             "observations": 30,
             "maturity_adjusted": false,
             "weight": 0.15,
-            "weighted_contribution": 13.43
+            "weighted_contribution": 13.77
           },
           "consistency": {
-            "score": 33.33,
-            "raw_score": 33.33,
-            "level": "low",
-            "positive_days": 10,
-            "neutral_days": 19,
+            "score": 23.33,
+            "raw_score": 23.33,
+            "level": "very_low",
+            "positive_days": 7,
+            "neutral_days": 22,
             "negative_days": 1,
             "window": 30,
             "observations": 30,
             "maturity_adjusted": false,
             "weight": 0.15,
-            "weighted_contribution": 5.0
+            "weighted_contribution": 3.5
           }
         }
       }
@@ -39190,10 +39190,10 @@
     {
       "date": "2026-12-06",
       "summary": {
-        "usa_success_index": 54.39,
-        "iran_success_index": 53.95,
-        "success_gap": 0.44,
-        "strategic_balance": 50.22,
+        "usa_success_index": 52.81,
+        "iran_success_index": 52.49,
+        "success_gap": 0.32,
+        "strategic_balance": 50.16,
         "strategic_advantage": "balanced",
         "interpretation_status": "full",
         "is_provisional": false,
@@ -39210,13 +39210,589 @@
       },
       "actors": {
         "usa": {
-          "success_index": 54.39,
+          "success_index": 52.81,
           "level": "balanced",
-          "change_from_neutral": 4.39,
+          "change_from_neutral": 2.81,
           "publication_status": "final",
           "data_maturity": {
             "status": "full",
             "observations": 272,
+            "minimum_observations": 7,
+            "full_maturity_observations": 30,
+            "confidence": 1.0,
+            "confidence_percent": 100.0,
+            "is_provisional": false
+          },
+          "components": {
+            "achievement": {
+              "value": 50.0,
+              "weight": 0.5,
+              "weighted_contribution": 25.0,
+              "maturity_adjusted": false
+            },
+            "momentum": {
+              "score": 49.6,
+              "raw_score": 49.6,
+              "direction": "stable",
+              "delta_7_vs_30": -0.08,
+              "average_7_day": 50.36,
+              "average_30_day": 50.44,
+              "observations_7_day": 7,
+              "observations_30_day": 30,
+              "maturity_adjusted": false,
+              "weight": 0.2,
+              "weighted_contribution": 9.92
+            },
+            "stability": {
+              "score": 89.3,
+              "raw_score": 89.3,
+              "level": "high",
+              "standard_deviation": 1.07,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 13.39
+            },
+            "consistency": {
+              "score": 30.0,
+              "raw_score": 30.0,
+              "level": "low",
+              "positive_days": 9,
+              "neutral_days": 20,
+              "negative_days": 1,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 4.5
+            }
+          }
+        },
+        "iran": {
+          "success_index": 52.49,
+          "level": "balanced",
+          "change_from_neutral": 2.49,
+          "publication_status": "final",
+          "data_maturity": {
+            "status": "full",
+            "observations": 272,
+            "minimum_observations": 7,
+            "full_maturity_observations": 30,
+            "confidence": 1.0,
+            "confidence_percent": 100.0,
+            "is_provisional": false
+          },
+          "components": {
+            "achievement": {
+              "value": 50.0,
+              "weight": 0.5,
+              "weighted_contribution": 25.0,
+              "maturity_adjusted": false
+            },
+            "momentum": {
+              "score": 47.75,
+              "raw_score": 47.75,
+              "direction": "deteriorating",
+              "delta_7_vs_30": -0.45,
+              "average_7_day": 50.13,
+              "average_30_day": 50.58,
+              "observations_7_day": 7,
+              "observations_30_day": 30,
+              "maturity_adjusted": false,
+              "weight": 0.2,
+              "weighted_contribution": 9.55
+            },
+            "stability": {
+              "score": 89.63,
+              "raw_score": 89.63,
+              "level": "high",
+              "standard_deviation": 1.04,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 13.44
+            },
+            "consistency": {
+              "score": 30.0,
+              "raw_score": 30.0,
+              "level": "low",
+              "positive_days": 9,
+              "neutral_days": 20,
+              "negative_days": 1,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 4.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "summary": {
+        "usa_success_index": 52.81,
+        "iran_success_index": 52.49,
+        "success_gap": 0.32,
+        "strategic_balance": 50.16,
+        "strategic_advantage": "balanced",
+        "interpretation_status": "full",
+        "is_provisional": false,
+        "interpretation": "Strategic Success combines Interest Achievement, momentum, stability and consistency. Values with fewer than 30 observations are maturity-adjusted and should be treated as provisional."
+      },
+      "data_maturity": {
+        "status": "full",
+        "observations": 273,
+        "minimum_observations": 7,
+        "full_maturity_observations": 30,
+        "confidence": 1.0,
+        "confidence_percent": 100.0,
+        "is_provisional": false
+      },
+      "actors": {
+        "usa": {
+          "success_index": 52.81,
+          "level": "balanced",
+          "change_from_neutral": 2.81,
+          "publication_status": "final",
+          "data_maturity": {
+            "status": "full",
+            "observations": 273,
+            "minimum_observations": 7,
+            "full_maturity_observations": 30,
+            "confidence": 1.0,
+            "confidence_percent": 100.0,
+            "is_provisional": false
+          },
+          "components": {
+            "achievement": {
+              "value": 50.0,
+              "weight": 0.5,
+              "weighted_contribution": 25.0,
+              "maturity_adjusted": false
+            },
+            "momentum": {
+              "score": 49.6,
+              "raw_score": 49.6,
+              "direction": "stable",
+              "delta_7_vs_30": -0.08,
+              "average_7_day": 50.36,
+              "average_30_day": 50.44,
+              "observations_7_day": 7,
+              "observations_30_day": 30,
+              "maturity_adjusted": false,
+              "weight": 0.2,
+              "weighted_contribution": 9.92
+            },
+            "stability": {
+              "score": 89.3,
+              "raw_score": 89.3,
+              "level": "high",
+              "standard_deviation": 1.07,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 13.39
+            },
+            "consistency": {
+              "score": 30.0,
+              "raw_score": 30.0,
+              "level": "low",
+              "positive_days": 9,
+              "neutral_days": 20,
+              "negative_days": 1,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 4.5
+            }
+          }
+        },
+        "iran": {
+          "success_index": 52.49,
+          "level": "balanced",
+          "change_from_neutral": 2.49,
+          "publication_status": "final",
+          "data_maturity": {
+            "status": "full",
+            "observations": 273,
+            "minimum_observations": 7,
+            "full_maturity_observations": 30,
+            "confidence": 1.0,
+            "confidence_percent": 100.0,
+            "is_provisional": false
+          },
+          "components": {
+            "achievement": {
+              "value": 50.0,
+              "weight": 0.5,
+              "weighted_contribution": 25.0,
+              "maturity_adjusted": false
+            },
+            "momentum": {
+              "score": 47.75,
+              "raw_score": 47.75,
+              "direction": "deteriorating",
+              "delta_7_vs_30": -0.45,
+              "average_7_day": 50.13,
+              "average_30_day": 50.58,
+              "observations_7_day": 7,
+              "observations_30_day": 30,
+              "maturity_adjusted": false,
+              "weight": 0.2,
+              "weighted_contribution": 9.55
+            },
+            "stability": {
+              "score": 89.63,
+              "raw_score": 89.63,
+              "level": "high",
+              "standard_deviation": 1.04,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 13.44
+            },
+            "consistency": {
+              "score": 30.0,
+              "raw_score": 30.0,
+              "level": "low",
+              "positive_days": 9,
+              "neutral_days": 20,
+              "negative_days": 1,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 4.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "summary": {
+        "usa_success_index": 52.99,
+        "iran_success_index": 52.41,
+        "success_gap": 0.58,
+        "strategic_balance": 50.29,
+        "strategic_advantage": "balanced",
+        "interpretation_status": "full",
+        "is_provisional": false,
+        "interpretation": "Strategic Success combines Interest Achievement, momentum, stability and consistency. Values with fewer than 30 observations are maturity-adjusted and should be treated as provisional."
+      },
+      "data_maturity": {
+        "status": "full",
+        "observations": 274,
+        "minimum_observations": 7,
+        "full_maturity_observations": 30,
+        "confidence": 1.0,
+        "confidence_percent": 100.0,
+        "is_provisional": false
+      },
+      "actors": {
+        "usa": {
+          "success_index": 52.99,
+          "level": "balanced",
+          "change_from_neutral": 2.99,
+          "publication_status": "final",
+          "data_maturity": {
+            "status": "full",
+            "observations": 274,
+            "minimum_observations": 7,
+            "full_maturity_observations": 30,
+            "confidence": 1.0,
+            "confidence_percent": 100.0,
+            "is_provisional": false
+          },
+          "components": {
+            "achievement": {
+              "value": 50.0,
+              "weight": 0.5,
+              "weighted_contribution": 25.0,
+              "maturity_adjusted": false
+            },
+            "momentum": {
+              "score": 49.13,
+              "raw_score": 49.13,
+              "direction": "stable",
+              "delta_7_vs_30": -0.17,
+              "average_7_day": 50.36,
+              "average_30_day": 50.53,
+              "observations_7_day": 7,
+              "observations_30_day": 30,
+              "maturity_adjusted": false,
+              "weight": 0.2,
+              "weighted_contribution": 9.83
+            },
+            "stability": {
+              "score": 91.11,
+              "raw_score": 91.11,
+              "level": "high",
+              "standard_deviation": 0.89,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 13.67
+            },
+            "consistency": {
+              "score": 30.0,
+              "raw_score": 30.0,
+              "level": "low",
+              "positive_days": 9,
+              "neutral_days": 21,
+              "negative_days": 0,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 4.5
+            }
+          }
+        },
+        "iran": {
+          "success_index": 52.41,
+          "level": "balanced",
+          "change_from_neutral": 2.41,
+          "publication_status": "final",
+          "data_maturity": {
+            "status": "full",
+            "observations": 274,
+            "minimum_observations": 7,
+            "full_maturity_observations": 30,
+            "confidence": 1.0,
+            "confidence_percent": 100.0,
+            "is_provisional": false
+          },
+          "components": {
+            "achievement": {
+              "value": 50.0,
+              "weight": 0.5,
+              "weighted_contribution": 25.0,
+              "maturity_adjusted": false
+            },
+            "momentum": {
+              "score": 48.39,
+              "raw_score": 48.39,
+              "direction": "deteriorating",
+              "delta_7_vs_30": -0.32,
+              "average_7_day": 50.13,
+              "average_30_day": 50.45,
+              "observations_7_day": 7,
+              "observations_30_day": 30,
+              "maturity_adjusted": false,
+              "weight": 0.2,
+              "weighted_contribution": 9.68
+            },
+            "stability": {
+              "score": 91.55,
+              "raw_score": 91.55,
+              "level": "high",
+              "standard_deviation": 0.84,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 13.73
+            },
+            "consistency": {
+              "score": 26.67,
+              "raw_score": 26.67,
+              "level": "low",
+              "positive_days": 8,
+              "neutral_days": 21,
+              "negative_days": 1,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 4.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "summary": {
+        "usa_success_index": 52.5,
+        "iran_success_index": 52.1,
+        "success_gap": 0.4,
+        "strategic_balance": 50.2,
+        "strategic_advantage": "balanced",
+        "interpretation_status": "full",
+        "is_provisional": false,
+        "interpretation": "Strategic Success combines Interest Achievement, momentum, stability and consistency. Values with fewer than 30 observations are maturity-adjusted and should be treated as provisional."
+      },
+      "data_maturity": {
+        "status": "full",
+        "observations": 275,
+        "minimum_observations": 7,
+        "full_maturity_observations": 30,
+        "confidence": 1.0,
+        "confidence_percent": 100.0,
+        "is_provisional": false
+      },
+      "actors": {
+        "usa": {
+          "success_index": 52.5,
+          "level": "balanced",
+          "change_from_neutral": 2.5,
+          "publication_status": "final",
+          "data_maturity": {
+            "status": "full",
+            "observations": 275,
+            "minimum_observations": 7,
+            "full_maturity_observations": 30,
+            "confidence": 1.0,
+            "confidence_percent": 100.0,
+            "is_provisional": false
+          },
+          "components": {
+            "achievement": {
+              "value": 50.0,
+              "weight": 0.5,
+              "weighted_contribution": 25.0,
+              "maturity_adjusted": false
+            },
+            "momentum": {
+              "score": 48.95,
+              "raw_score": 48.95,
+              "direction": "stable",
+              "delta_7_vs_30": -0.21,
+              "average_7_day": 50.26,
+              "average_30_day": 50.47,
+              "observations_7_day": 7,
+              "observations_30_day": 30,
+              "maturity_adjusted": false,
+              "weight": 0.2,
+              "weighted_contribution": 9.79
+            },
+            "stability": {
+              "score": 91.39,
+              "raw_score": 91.39,
+              "level": "high",
+              "standard_deviation": 0.86,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 13.71
+            },
+            "consistency": {
+              "score": 26.67,
+              "raw_score": 26.67,
+              "level": "low",
+              "positive_days": 8,
+              "neutral_days": 22,
+              "negative_days": 0,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 4.0
+            }
+          }
+        },
+        "iran": {
+          "success_index": 52.1,
+          "level": "balanced",
+          "change_from_neutral": 2.1,
+          "publication_status": "final",
+          "data_maturity": {
+            "status": "full",
+            "observations": 275,
+            "minimum_observations": 7,
+            "full_maturity_observations": 30,
+            "confidence": 1.0,
+            "confidence_percent": 100.0,
+            "is_provisional": false
+          },
+          "components": {
+            "achievement": {
+              "value": 50.0,
+              "weight": 0.5,
+              "weighted_contribution": 25.0,
+              "maturity_adjusted": false
+            },
+            "momentum": {
+              "score": 49.15,
+              "raw_score": 49.15,
+              "direction": "stable",
+              "delta_7_vs_30": -0.17,
+              "average_7_day": 50.23,
+              "average_30_day": 50.4,
+              "observations_7_day": 7,
+              "observations_30_day": 30,
+              "maturity_adjusted": false,
+              "weight": 0.2,
+              "weighted_contribution": 9.83
+            },
+            "stability": {
+              "score": 91.79,
+              "raw_score": 91.79,
+              "level": "high",
+              "standard_deviation": 0.82,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 13.77
+            },
+            "consistency": {
+              "score": 23.33,
+              "raw_score": 23.33,
+              "level": "very_low",
+              "positive_days": 7,
+              "neutral_days": 22,
+              "negative_days": 1,
+              "window": 30,
+              "observations": 30,
+              "maturity_adjusted": false,
+              "weight": 0.15,
+              "weighted_contribution": 3.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "summary": {
+        "usa_success_index": 53.67,
+        "iran_success_index": 53.12,
+        "success_gap": 0.55,
+        "strategic_balance": 50.27,
+        "strategic_advantage": "balanced",
+        "interpretation_status": "full",
+        "is_provisional": false,
+        "interpretation": "Strategic Success combines Interest Achievement, momentum, stability and consistency. Values with fewer than 30 observations are maturity-adjusted and should be treated as provisional."
+      },
+      "data_maturity": {
+        "status": "full",
+        "observations": 276,
+        "minimum_observations": 7,
+        "full_maturity_observations": 30,
+        "confidence": 1.0,
+        "confidence_percent": 100.0,
+        "is_provisional": false
+      },
+      "actors": {
+        "usa": {
+          "success_index": 53.67,
+          "level": "balanced",
+          "change_from_neutral": 3.67,
+          "publication_status": "final",
+          "data_maturity": {
+            "status": "full",
+            "observations": 276,
             "minimum_observations": 7,
             "full_maturity_observations": 30,
             "confidence": 1.0,
@@ -39231,52 +39807,52 @@
               "maturity_adjusted": false
             },
             "momentum": {
-              "score": 50.6,
-              "raw_score": 50.6,
+              "score": 50.25,
+              "raw_score": 50.25,
               "direction": "stable",
-              "delta_7_vs_30": 0.12,
-              "average_7_day": 50.62,
-              "average_30_day": 50.5,
+              "delta_7_vs_30": 0.05,
+              "average_7_day": 50.52,
+              "average_30_day": 50.47,
               "observations_7_day": 7,
               "observations_30_day": 30,
               "maturity_adjusted": false,
               "weight": 0.2,
-              "weighted_contribution": 10.12
+              "weighted_contribution": 10.05
             },
             "stability": {
-              "score": 89.05,
-              "raw_score": 89.05,
+              "score": 91.39,
+              "raw_score": 91.39,
               "level": "high",
-              "standard_deviation": 1.09,
+              "standard_deviation": 0.86,
               "window": 30,
               "observations": 30,
               "maturity_adjusted": false,
               "weight": 0.15,
-              "weighted_contribution": 13.36
+              "weighted_contribution": 13.71
             },
             "consistency": {
-              "score": 33.33,
-              "raw_score": 33.33,
+              "score": 26.67,
+              "raw_score": 26.67,
               "level": "low",
-              "positive_days": 10,
-              "neutral_days": 19,
-              "negative_days": 1,
+              "positive_days": 8,
+              "neutral_days": 22,
+              "negative_days": 0,
               "window": 30,
               "observations": 30,
               "maturity_adjusted": false,
               "weight": 0.15,
-              "weighted_contribution": 5.0
+              "weighted_contribution": 4.0
             }
           }
         },
         "iran": {
-          "success_index": 53.95,
+          "success_index": 53.12,
           "level": "balanced",
-          "change_from_neutral": 3.95,
+          "change_from_neutral": 3.12,
           "publication_status": "final",
           "data_maturity": {
             "status": "full",
-            "observations": 272,
+            "observations": 276,
             "minimum_observations": 7,
             "full_maturity_observations": 30,
             "confidence": 1.0,
@@ -39291,41 +39867,41 @@
               "maturity_adjusted": false
             },
             "momentum": {
-              "score": 48.62,
-              "raw_score": 48.62,
-              "direction": "deteriorating",
-              "delta_7_vs_30": -0.28,
-              "average_7_day": 50.36,
-              "average_30_day": 50.63,
+              "score": 50.29,
+              "raw_score": 50.29,
+              "direction": "stable",
+              "delta_7_vs_30": 0.06,
+              "average_7_day": 50.45,
+              "average_30_day": 50.4,
               "observations_7_day": 7,
               "observations_30_day": 30,
               "maturity_adjusted": false,
               "weight": 0.2,
-              "weighted_contribution": 9.72
+              "weighted_contribution": 10.06
             },
             "stability": {
-              "score": 89.53,
-              "raw_score": 89.53,
+              "score": 91.79,
+              "raw_score": 91.79,
               "level": "high",
-              "standard_deviation": 1.05,
+              "standard_deviation": 0.82,
               "window": 30,
               "observations": 30,
               "maturity_adjusted": false,
               "weight": 0.15,
-              "weighted_contribution": 13.43
+              "weighted_contribution": 13.77
             },
             "consistency": {
-              "score": 33.33,
-              "raw_score": 33.33,
-              "level": "low",
-              "positive_days": 10,
-              "neutral_days": 19,
+              "score": 23.33,
+              "raw_score": 23.33,
+              "level": "very_low",
+              "positive_days": 7,
+              "neutral_days": 22,
               "negative_days": 1,
               "window": 30,
               "observations": 30,
               "maturity_adjusted": false,
               "weight": 0.15,
-              "weighted_contribution": 5.0
+              "weighted_contribution": 3.5
             }
           }
         }
@@ -39333,23 +39909,23 @@
     }
   ],
   "history_summary": {
-    "day_count": 272,
+    "day_count": 276,
     "start_date": "2026-03-10",
-    "end_date": "2026-12-06",
+    "end_date": "2026-12-10",
     "maturity_distribution": {
       "insufficient_days": 6,
       "partial_days": 23,
-      "full_days": 243
+      "full_days": 247
     },
     "actors": {
       "usa": {
-        "day_count": 272,
+        "day_count": 276,
         "start_date": "2026-03-10",
-        "end_date": "2026-12-06",
-        "average": 54.95,
-        "median": 54.98,
-        "latest": 54.39,
-        "change_first_to_latest": 2.78,
+        "end_date": "2026-12-10",
+        "average": 54.92,
+        "median": 54.84,
+        "latest": 53.67,
+        "change_first_to_latest": 2.06,
         "best_day": {
           "date": "2026-06-22",
           "value": 60.61
@@ -39359,29 +39935,29 @@
           "value": 49.88
         },
         "volatility": {
-          "standard_deviation": 2.77
+          "standard_deviation": 2.76
         },
         "day_distribution": {
-          "positive_days": 258,
+          "positive_days": 262,
           "neutral_days": 7,
           "negative_days": 7,
-          "positive_share": 94.85,
-          "neutral_share": 2.57,
-          "negative_share": 2.57
+          "positive_share": 94.93,
+          "neutral_share": 2.54,
+          "negative_share": 2.54
         },
         "maturity_distribution": {
           "insufficient_days": 6,
           "partial_days": 23,
-          "full_days": 243
+          "full_days": 247
         },
         "full_maturity_period": {
-          "day_count": 243,
+          "day_count": 247,
           "start_date": "2026-04-08",
-          "end_date": "2026-12-06",
-          "average": 55.48,
-          "median": 55.32,
-          "latest": 54.39,
-          "change_first_to_latest": 2.06,
+          "end_date": "2026-12-10",
+          "average": 55.43,
+          "median": 55.22,
+          "latest": 53.67,
+          "change_first_to_latest": 1.34,
           "best_day": {
             "date": "2026-06-22",
             "value": 60.61
@@ -39394,12 +39970,12 @@
             "standard_deviation": 2.43
           },
           "day_distribution": {
-            "positive_days": 242,
+            "positive_days": 246,
             "neutral_days": 0,
             "negative_days": 1,
-            "positive_share": 99.59,
+            "positive_share": 99.6,
             "neutral_share": 0.0,
-            "negative_share": 0.41
+            "negative_share": 0.4
           }
         },
         "rolling_averages": {
@@ -41303,7 +41879,35 @@
             },
             {
               "date": "2026-12-06",
-              "value": 52.95,
+              "value": 52.72,
+              "window": 7,
+              "observations": 7,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-07",
+              "value": 52.77,
+              "window": 7,
+              "observations": 7,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-08",
+              "value": 52.9,
+              "window": 7,
+              "observations": 7,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-09",
+              "value": 52.87,
+              "window": 7,
+              "observations": 7,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-10",
+              "value": 53.04,
               "window": 7,
               "observations": 7,
               "is_full_window": true
@@ -43209,7 +43813,35 @@
             },
             {
               "date": "2026-12-06",
-              "value": 53.42,
+              "value": 53.37,
+              "window": 30,
+              "observations": 30,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-07",
+              "value": 53.37,
+              "window": 30,
+              "observations": 30,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-08",
+              "value": 53.45,
+              "window": 30,
+              "observations": 30,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-09",
+              "value": 53.43,
+              "window": 30,
+              "observations": 30,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-10",
+              "value": 53.44,
               "window": 30,
               "observations": 30,
               "is_full_window": true
@@ -43218,13 +43850,13 @@
         }
       },
       "iran": {
-        "day_count": 272,
+        "day_count": 276,
         "start_date": "2026-03-10",
-        "end_date": "2026-12-06",
-        "average": 55.54,
-        "median": 55.76,
-        "latest": 53.95,
-        "change_first_to_latest": 2.36,
+        "end_date": "2026-12-10",
+        "average": 55.49,
+        "median": 55.72,
+        "latest": 53.12,
+        "change_first_to_latest": 1.53,
         "best_day": {
           "date": "2026-06-21",
           "value": 61.14
@@ -43234,29 +43866,29 @@
           "value": 49.75
         },
         "volatility": {
-          "standard_deviation": 2.89
+          "standard_deviation": 2.9
         },
         "day_distribution": {
-          "positive_days": 258,
+          "positive_days": 262,
           "neutral_days": 7,
           "negative_days": 7,
-          "positive_share": 94.85,
-          "neutral_share": 2.57,
-          "negative_share": 2.57
+          "positive_share": 94.93,
+          "neutral_share": 2.54,
+          "negative_share": 2.54
         },
         "maturity_distribution": {
           "insufficient_days": 6,
           "partial_days": 23,
-          "full_days": 243
+          "full_days": 247
         },
         "full_maturity_period": {
-          "day_count": 243,
+          "day_count": 247,
           "start_date": "2026-04-08",
-          "end_date": "2026-12-06",
-          "average": 56.16,
-          "median": 56.18,
-          "latest": 53.95,
-          "change_first_to_latest": 2.35,
+          "end_date": "2026-12-10",
+          "average": 56.1,
+          "median": 56.12,
+          "latest": 53.12,
+          "change_first_to_latest": 1.52,
           "best_day": {
             "date": "2026-06-21",
             "value": 61.14
@@ -43266,15 +43898,15 @@
             "value": 49.75
           },
           "volatility": {
-            "standard_deviation": 2.38
+            "standard_deviation": 2.41
           },
           "day_distribution": {
-            "positive_days": 242,
+            "positive_days": 246,
             "neutral_days": 0,
             "negative_days": 1,
-            "positive_share": 99.59,
+            "positive_share": 99.6,
             "neutral_share": 0.0,
-            "negative_share": 0.41
+            "negative_share": 0.4
           }
         },
         "rolling_averages": {
@@ -45178,7 +45810,35 @@
             },
             {
               "date": "2026-12-06",
-              "value": 52.69,
+              "value": 52.48,
+              "window": 7,
+              "observations": 7,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-07",
+              "value": 52.42,
+              "window": 7,
+              "observations": 7,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-08",
+              "value": 52.42,
+              "window": 7,
+              "observations": 7,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-09",
+              "value": 52.48,
+              "window": 7,
+              "observations": 7,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-10",
+              "value": 52.63,
               "window": 7,
               "observations": 7,
               "is_full_window": true
@@ -47084,7 +47744,35 @@
             },
             {
               "date": "2026-12-06",
-              "value": 54.2,
+              "value": 54.15,
+              "window": 30,
+              "observations": 30,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-07",
+              "value": 54.14,
+              "window": 30,
+              "observations": 30,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-08",
+              "value": 54.04,
+              "window": 30,
+              "observations": 30,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-09",
+              "value": 53.97,
+              "window": 30,
+              "observations": 30,
+              "is_full_window": true
+            },
+            {
+              "date": "2026-12-10",
+              "value": 53.92,
               "window": 30,
               "observations": 30,
               "is_full_window": true
@@ -47094,25 +47782,25 @@
       }
     },
     "strategic_balance": {
-      "average_success_gap": -0.59,
-      "latest_success_gap": 0.44,
+      "average_success_gap": -0.58,
+      "latest_success_gap": 0.55,
       "usa_advantage_days": 0,
       "iran_advantage_days": 1,
-      "balanced_days": 271,
-      "full_maturity_average_success_gap": -0.68,
-      "full_maturity_day_count": 243
+      "balanced_days": 275,
+      "full_maturity_average_success_gap": -0.67,
+      "full_maturity_day_count": 247
     }
   },
   "diagnostics": {
     "excluded_history_records": [],
     "warnings": [],
     "counts": {
-      "processed_history_days": 272,
+      "processed_history_days": 276,
       "excluded_history_records": 0,
       "warnings": 0,
       "insufficient_maturity_days": 6,
       "partial_maturity_days": 23,
-      "full_maturity_days": 243
+      "full_maturity_days": 247
     }
   },
   "methodology": {
