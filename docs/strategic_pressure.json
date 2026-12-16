@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:42:36.262273+00:00",
+  "generated_at": "2026-12-16T19:23:06.557669+00:00",
   "model": "strategic_pressure_v1_2",
   "description": "Explainable strategic pressure layer for the United States-Iran conflict.",
   "scoring_formula": "final_event_score = existing_operational_component + strategic_modifier",
@@ -18,29 +18,29 @@
     "strategic_indicators": "data/strategic/strategic_indicators.json"
   },
   "statistics": {
-    "non_kinetic_events_loaded": 760,
-    "kinetic_events_loaded": 296,
-    "unique_events_scanned": 1045,
-    "strategic_evidence_contributions": 383,
+    "non_kinetic_events_loaded": 761,
+    "kinetic_events_loaded": 293,
+    "unique_events_scanned": 1043,
+    "strategic_evidence_contributions": 385,
     "evidence_contributions_by_actor": {
-      "usa": 134,
-      "iran": 249
+      "usa": 135,
+      "iran": 250
     },
     "scored_contributions_by_actor": {
-      "usa": 97,
-      "iran": 135
+      "usa": 98,
+      "iran": 137
     },
     "suppressed_duplicates_by_actor": {
       "usa": 37,
-      "iran": 114
+      "iran": 113
     },
     "contributions_by_source_layer": {
-      "non_kinetic": 378,
+      "non_kinetic": 380,
       "kinetic": 5
     },
     "evidence_indicator_counts": {
-      "iran:negotiation": 239,
-      "usa:negotiation": 110,
+      "iran:negotiation": 240,
+      "usa:negotiation": 111,
       "usa:presidential_warning": 15,
       "iran:hormuz_threat": 9,
       "usa:ceasefire_support": 9,
@@ -50,8 +50,8 @@
       "iran:strike_preparation": 1
     },
     "scored_indicator_counts": {
-      "iran:negotiation": 125,
-      "usa:negotiation": 77,
+      "iran:negotiation": 127,
+      "usa:negotiation": 78,
       "usa:presidential_warning": 15,
       "iran:hormuz_threat": 9,
       "usa:ceasefire_support": 5,
@@ -61,119 +61,31 @@
       "iran:strike_preparation": 1
     },
     "skipped_without_timestamp": 0,
-    "skipped_current_utc_day": 0,
-    "history_day_count": 276
+    "skipped_current_utc_day": 1,
+    "history_day_count": 280
   },
   "configuration_warnings": [],
   "status": "ok",
-  "latest_complete_utc_day": "2026-12-10",
+  "latest_complete_utc_day": "2026-12-14",
   "current": {
-    "date": "2026-12-10",
+    "date": "2026-12-14",
     "calculation_mode": "live",
     "usa": {
-      "raw_score": -6.0,
+      "raw_score": 0.0,
       "positive_score": 0.0,
-      "negative_score": -6.0,
-      "event_count": 1,
-      "scored_event_count": 1,
-      "evidence_event_count": 1,
+      "negative_score": 0.0,
+      "event_count": 0,
+      "scored_event_count": 0,
+      "evidence_event_count": 0,
       "suppressed_duplicate_count": 0,
       "increase_event_count": 0,
-      "decrease_event_count": 1,
-      "contributors": [
-        {
-          "event_id": "INFO-000002",
-          "timestamp": "2026-12-10T13:42:06+00:00",
-          "date": "2026-12-10",
-          "actor": "usa",
-          "bilateral_event": true,
-          "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
-          "source_layer": "non_kinetic",
-          "event_type": "diplomatic",
-          "event_direction": "mixed",
-          "operational_component": 0.0,
-          "strategic_modifier": -6.0,
-          "context_multiplier": 1.0,
-          "original_final_score": -6.0,
-          "final_score": -6.0,
-          "duplicate_indicator_evidence": false,
-          "daily_score_suppressed": false,
-          "suppression_reason": null,
-          "primary_daily_indicator": "negotiation",
-          "indicators": [
-            {
-              "id": "negotiation",
-              "name": "Negotiation",
-              "score": -6.0,
-              "direction": "decrease",
-              "interest": {
-                "id": "avoid_full_scale_war",
-                "name": "Avoid full-scale regional war",
-                "weight": 10.0
-              },
-              "recognition_rule_count": 2
-            }
-          ],
-          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
-          "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3pick5FZVhrc1dGYUptUjZWbl84MVJmREJSN3J4Wm9PVmVmR3JmZ2d3VFhwMVE5THlFd0poeTgzT3V3TkF3UlF4Q1N0Z1NNdno4Z19ZXzFtenBBSUJFX0JNRUF1RXdUd1NpMENpSXJ3QV82bDh4bmRtTE9KbDlndlgzVG5oMEJHaEFYVG4zVERQY01pR3U1LW1uc9IBoAFBVV95cUxNdjQ4WUJTYUkyNUZ6ZlNOcFRqMzVSbWpQSVpmOE1vVVczODVseER2Tmg1ejlfdlVuQmh2aDZBUDVHcF9QTnVfbzFjTU1VdlZSSkFhUXhZSVNoTUlDOEtkdXZka2swUkc1eGFLV2Nxd28weVFqZVFTTUR4WjdWNS1UdFlKWUtDeVZqVVVzbzFINlJ6ckw4MzltVEdNRTFxd0Jy?oc=5",
-          "existing_event_score": 4.0,
-          "existing_direction_score": 1.0,
-          "winning_daily_indicators": [
-            "negotiation"
-          ],
-          "duplicate_daily_indicators": []
-        }
-      ],
-      "weighted_score_7d": -6.9,
-      "pressure_index_7d": 36.2,
+      "decrease_event_count": 0,
+      "contributors": [],
+      "weighted_score_7d": -8.4,
+      "pressure_index_7d": 33.2,
       "pressure_level": "reduced",
-      "trend": "strong_decrease",
-      "strongest_contributors": [
-        {
-          "event_id": "INFO-000002",
-          "timestamp": "2026-12-10T13:42:06+00:00",
-          "date": "2026-12-10",
-          "actor": "usa",
-          "bilateral_event": true,
-          "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
-          "source_layer": "non_kinetic",
-          "event_type": "diplomatic",
-          "event_direction": "mixed",
-          "operational_component": 0.0,
-          "strategic_modifier": -6.0,
-          "context_multiplier": 1.0,
-          "original_final_score": -6.0,
-          "final_score": -6.0,
-          "duplicate_indicator_evidence": false,
-          "daily_score_suppressed": false,
-          "suppression_reason": null,
-          "primary_daily_indicator": "negotiation",
-          "indicators": [
-            {
-              "id": "negotiation",
-              "name": "Negotiation",
-              "score": -6.0,
-              "direction": "decrease",
-              "interest": {
-                "id": "avoid_full_scale_war",
-                "name": "Avoid full-scale regional war",
-                "weight": 10.0
-              },
-              "recognition_rule_count": 2
-            }
-          ],
-          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
-          "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3pick5FZVhrc1dGYUptUjZWbl84MVJmREJSN3J4Wm9PVmVmR3JmZ2d3VFhwMVE5THlFd0poeTgzT3V3TkF3UlF4Q1N0Z1NNdno4Z19ZXzFtenBBSUJFX0JNRUF1RXdUd1NpMENpSXJ3QV82bDh4bmRtTE9KbDlndlgzVG5oMEJHaEFYVG4zVERQY01pR3U1LW1uc9IBoAFBVV95cUxNdjQ4WUJTYUkyNUZ6ZlNOcFRqMzVSbWpQSVpmOE1vVVczODVseER2Tmg1ejlfdlVuQmh2aDZBUDVHcF9QTnVfbzFjTU1VdlZSSkFhUXhZSVNoTUlDOEtkdXZka2swUkc1eGFLV2Nxd28weVFqZVFTTUR4WjdWNS1UdFlKWUtDeVZqVVVzbzFINlJ6ckw4MzltVEdNRTFxd0Jy?oc=5",
-          "existing_event_score": 4.0,
-          "existing_direction_score": 1.0,
-          "winning_daily_indicators": [
-            "negotiation"
-          ],
-          "duplicate_daily_indicators": []
-        }
-      ]
+      "trend": "increase",
+      "strongest_contributors": []
     },
     "iran": {
       "raw_score": -6.0,
@@ -188,13 +100,13 @@
       "contributors": [
         {
           "event_id": "INFO-000002",
-          "timestamp": "2026-12-10T13:42:06+00:00",
-          "date": "2026-12-10",
+          "timestamp": "2026-12-14T08:00:00+00:00",
+          "date": "2026-12-14",
           "actor": "iran",
           "bilateral_event": true,
-          "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
+          "title": "U.S. And Iran Fail to Agree on Peace Deal After 21 Hours of Talks, Vance Says - The New York Times",
           "source_layer": "non_kinetic",
-          "event_type": "diplomatic",
+          "event_type": "ceasefire",
           "event_direction": "mixed",
           "operational_component": 0.0,
           "strategic_modifier": -6.0,
@@ -219,10 +131,10 @@
               "recognition_rule_count": 2
             }
           ],
-          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
+          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: U.S. And Iran Fail to Agree on Peace Deal After 21 Hours of Talks, Vance Says - The New York Times",
           "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3pick5FZVhrc1dGYUptUjZWbl84MVJmREJSN3J4Wm9PVmVmR3JmZ2d3VFhwMVE5THlFd0poeTgzT3V3TkF3UlF4Q1N0Z1NNdno4Z19ZXzFtenBBSUJFX0JNRUF1RXdUd1NpMENpSXJ3QV82bDh4bmRtTE9KbDlndlgzVG5oMEJHaEFYVG4zVERQY01pR3U1LW1uc9IBoAFBVV95cUxNdjQ4WUJTYUkyNUZ6ZlNOcFRqMzVSbWpQSVpmOE1vVVczODVseER2Tmg1ejlfdlVuQmh2aDZBUDVHcF9QTnVfbzFjTU1VdlZSSkFhUXhZSVNoTUlDOEtkdXZka2swUkc1eGFLV2Nxd28weVFqZVFTTUR4WjdWNS1UdFlKWUtDeVZqVVVzbzFINlJ6ckw4MzltVEdNRTFxd0Jy?oc=5",
-          "existing_event_score": 4.0,
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMW1lcTdTd0t4UXdWc1NqQ09Rb3VQRjUxejRkN1FMNV9Eb0JXbGxjaVpMRmJGOE4wUWZQQW4xR1RUZ1JOOWVPdmNNOTJqaWdfYUZZZWtYSjRqU2JsaWhjb3ZJbDJOSG9samNsa3JZV2M2dHJMSWR1U005a2Jmam5seQ?oc=5",
+          "existing_event_score": 5.0,
           "existing_direction_score": 1.0,
           "winning_daily_indicators": [
             "negotiation"
@@ -230,20 +142,20 @@
           "duplicate_daily_indicators": []
         }
       ],
-      "weighted_score_7d": -6.9,
-      "pressure_index_7d": 36.2,
-      "pressure_level": "reduced",
+      "weighted_score_7d": -14.4,
+      "pressure_index_7d": 21.2,
+      "pressure_level": "low",
       "trend": "strong_decrease",
       "strongest_contributors": [
         {
           "event_id": "INFO-000002",
-          "timestamp": "2026-12-10T13:42:06+00:00",
-          "date": "2026-12-10",
+          "timestamp": "2026-12-14T08:00:00+00:00",
+          "date": "2026-12-14",
           "actor": "iran",
           "bilateral_event": true,
-          "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
+          "title": "U.S. And Iran Fail to Agree on Peace Deal After 21 Hours of Talks, Vance Says - The New York Times",
           "source_layer": "non_kinetic",
-          "event_type": "diplomatic",
+          "event_type": "ceasefire",
           "event_direction": "mixed",
           "operational_component": 0.0,
           "strategic_modifier": -6.0,
@@ -268,10 +180,10 @@
               "recognition_rule_count": 2
             }
           ],
-          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
+          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: U.S. And Iran Fail to Agree on Peace Deal After 21 Hours of Talks, Vance Says - The New York Times",
           "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3pick5FZVhrc1dGYUptUjZWbl84MVJmREJSN3J4Wm9PVmVmR3JmZ2d3VFhwMVE5THlFd0poeTgzT3V3TkF3UlF4Q1N0Z1NNdno4Z19ZXzFtenBBSUJFX0JNRUF1RXdUd1NpMENpSXJ3QV82bDh4bmRtTE9KbDlndlgzVG5oMEJHaEFYVG4zVERQY01pR3U1LW1uc9IBoAFBVV95cUxNdjQ4WUJTYUkyNUZ6ZlNOcFRqMzVSbWpQSVpmOE1vVVczODVseER2Tmg1ejlfdlVuQmh2aDZBUDVHcF9QTnVfbzFjTU1VdlZSSkFhUXhZSVNoTUlDOEtkdXZka2swUkc1eGFLV2Nxd28weVFqZVFTTUR4WjdWNS1UdFlKWUtDeVZqVVVzbzFINlJ6ckw4MzltVEdNRTFxd0Jy?oc=5",
-          "existing_event_score": 4.0,
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMW1lcTdTd0t4UXdWc1NqQ09Rb3VQRjUxejRkN1FMNV9Eb0JXbGxjaVpMRmJGOE4wUWZQQW4xR1RUZ1JOOWVPdmNNOTJqaWdfYUZZZWtYSjRqU2JsaWhjb3ZJbDJOSG9samNsa3JZV2M2dHJMSWR1U005a2Jmam5seQ?oc=5",
+          "existing_event_score": 5.0,
           "existing_direction_score": 1.0,
           "winning_daily_indicators": [
             "negotiation"
@@ -281,9 +193,9 @@
       ]
     },
     "overall": {
-      "pressure_index_7d": 36.2,
-      "pressure_level": "reduced",
-      "trend": "strong_decrease",
+      "pressure_index_7d": 27.2,
+      "pressure_level": "low",
+      "trend": "decrease",
       "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
     }
   }
