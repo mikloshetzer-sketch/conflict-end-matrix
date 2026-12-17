@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:43:14.694631Z",
+  "generated_at": "2026-12-17T15:42:22.682506Z",
   "source_generated_at": "2026-12-17T10:04:44Z",
   "source_url": "https://raw.githubusercontent.com/mikloshetzer-sketch/me-security-monitor/main/data/iranstrike.json",
   "source_repository": "mikloshetzer-sketch/me-security-monitor",
@@ -7,22 +7,22 @@
   "window_days": 90,
   "cleaning_mode": "strict_kinetic_v2",
   "freshness": {
-    "required_today_utc": true,
+    "required_today_utc": false,
     "max_age_hours": 8.0
   },
   "source_event_count": 2288,
-  "event_count": 295,
-  "rejected_count": 1993,
+  "event_count": 294,
+  "rejected_count": 1994,
   "rejection_counts": {
     "category_not_kinetic": 897,
-    "outside_window": 758,
+    "outside_window": 759,
     "no_confirmed_action_language": 287,
     "context_or_hypothetical": 33,
     "retrospective_or_aftermath": 14,
     "alert_only": 4
   },
   "category_counts": {
-    "missile": 123,
+    "missile": 122,
     "strike": 56,
     "drone": 38,
     "ground": 35,
@@ -32,12 +32,12 @@
   },
   "severity_counts": {
     "medium": 173,
-    "high": 93,
+    "high": 92,
     "low": 27,
     "critical": 2
   },
   "actor_counts": {
-    "Yemen": 90,
+    "Yemen": 89,
     "Israel": 55,
     "Unknown actor": 55,
     "Iran": 52,
@@ -7690,32 +7690,6 @@
       "validation": {
         "accepted": true,
         "reason": "general_action_match",
-        "mode": "strict_kinetic_v2"
-      }
-    },
-    {
-      "event_id": "iranstrike-1az9ox77ue800",
-      "timestamp": "2026-09-18T14:35:46Z",
-      "event_type": "kinetic",
-      "subtype": "missile",
-      "category": "missile",
-      "severity": "high",
-      "actor": "yem",
-      "actor_label": "Yemen",
-      "actor_method": "raw_source.origin",
-      "target_country": "",
-      "location": "",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "description": "Houthi missile and drone strikes damage East-West Yanbu-Abqaiq crude oil pipeline, forcing Saudi Arabia to halt oil shipments to Europe",
-      "source_name": "CIG_telegram",
-      "source_url": "https://t.me/CIG_telegram/84115",
-      "source_repository": "mikloshetzer-sketch/me-security-monitor",
-      "source_collection": "events",
-      "validation": {
-        "accepted": true,
-        "reason": "category_action_match",
         "mode": "strict_kinetic_v2"
       }
     }
