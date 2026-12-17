@@ -1,20 +1,48 @@
 {
   "report_date": "2026-12-16",
-  "created_at": "2026-12-16T02:14:12.269578",
+  "created_at": "2026-12-16T17:06:17.821814",
   "article_count": 50,
-  "total_score": -27,
-  "conflict_index": -0.54,
+  "total_score": -20,
+  "conflict_index": -0.4,
   "assessment": "mild escalation",
-  "escalation_pressure": -30,
-  "diplomatic_pressure": 3,
-  "net_signal": -27,
+  "escalation_pressure": -36,
+  "diplomatic_pressure": 16,
+  "net_signal": -20,
   "top_drivers": [
     {
       "driver": "war",
       "category": "Military escalation",
-      "count": 20,
+      "count": 18,
       "weight": -1,
-      "impact": -20
+      "impact": -18
+    },
+    {
+      "driver": "peace",
+      "category": "Diplomacy / negotiation",
+      "count": 3,
+      "weight": 2,
+      "impact": 6
+    },
+    {
+      "driver": "talks",
+      "category": "Diplomacy / negotiation",
+      "count": 2,
+      "weight": 2,
+      "impact": 4
+    },
+    {
+      "driver": "strikes",
+      "category": "Military escalation",
+      "count": 2,
+      "weight": -2,
+      "impact": -4
+    },
+    {
+      "driver": "strike",
+      "category": "Military escalation",
+      "count": 2,
+      "weight": -2,
+      "impact": -4
     },
     {
       "driver": "escalation",
@@ -22,6 +50,13 @@
       "count": 2,
       "weight": -2,
       "impact": -4
+    },
+    {
+      "driver": "deal",
+      "category": "Ceasefire / settlement",
+      "count": 3,
+      "weight": 1,
+      "impact": 3
     },
     {
       "driver": "de-escalation",
@@ -62,12 +97,23 @@
   "categories": [
     {
       "category": "Military escalation",
-      "score": -24,
-      "count": 23,
+      "score": -30,
+      "count": 25,
       "keywords": [
         "attack",
         "drone",
+        "strike",
+        "strikes",
         "war"
+      ]
+    },
+    {
+      "category": "Diplomacy / negotiation",
+      "score": 10,
+      "count": 5,
+      "keywords": [
+        "peace",
+        "talks"
       ]
     },
     {
@@ -82,14 +128,49 @@
     },
     {
       "category": "Ceasefire / settlement",
-      "score": 3,
-      "count": 1,
+      "score": 6,
+      "count": 4,
       "keywords": [
-        "de-escalation"
+        "de-escalation",
+        "deal"
       ]
     }
   ],
   "key_signals": [
+    {
+      "title": "U.S. And Iran Fail to Agree on Peace Deal After 21 Hours of Talks, Vance Says - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMW1lcTdTd0t4UXdWc1NqQ09Rb3VQRjUxejRkN1FMNV9Eb0JXbGxjaVpMRmJGOE4wUWZQQW4xR1RUZ1JOOWVPdmNNOTJqaWdfYUZZZWtYSjRqU2JsaWhjb3ZJbDJOSG9samNsa3JZV2M2dHJMSWR1U005a2Jmam5seQ?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "score": 5,
+      "tags": [
+        "talks",
+        "peace",
+        "deal"
+      ]
+    },
+    {
+      "title": "New Airstrikes Batter Tehran - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1g3R1BzbnlTOFhCRmNuWTI3dzBlbXBBMUN1ckN0cjBDNmVPeG5EV21ERzNmLVFUcWVOaG5BUFl4ME11b21DT2ExbUljQlNCdFdTSzBWUHA5UTkzREhmdTFCWnkwQXlkRWowSlNIdzU4b2YzTUVRTk1rS1V0U0J4Sw?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "score": -4,
+      "tags": [
+        "strike",
+        "strikes"
+      ]
+    },
+    {
+      "title": "New Airstrikes Batter Tehran - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1g3R1BzbnlTOFhCRmNuWTI3dzBlbXBBMUN1ckN0cjBDNmVPeG5EV21ERzNmLVFUcWVOaG5BUFl4ME11b21DT2ExbUljQlNCdFdTSzBWUHA5UTkzREhmdTFCWnkwQXlkRWowSlNIdzU4b2YzTUVRTk1rS1V0U0J4Sw?oc=5",
+      "source": "\"middle east conflict when:7d\" - Google News",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "score": -4,
+      "tags": [
+        "strike",
+        "strikes"
+      ]
+    },
     {
       "title": "Iran threatens US warships as it says blockade-breaking has begun - Euronews.com",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY1prRjNHVy1MZGZwZm9mV2NDU0E4Y05aUk5lVmd3b3hCcFl0Y3lCeF9vdVlXeVlJbkVYT2wySXhreG9zMW9JM0Y1bm16RVdJbGMybE1rSDJpcHVOc2piQXF4Ym5NT3U3NE5MdnFrUmRISFhUaDdFMVZJMjZoVFlkNlRZTGl5bmdLajQzMDNpSFdYdXB3OC05ZG5RWXF1OElYOFpn?oc=5",
@@ -103,14 +184,36 @@
       ]
     },
     {
-      "title": "Iran claims drone attack on Kuwaiti airbase - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR25BVDNwcUpBQnhIb1dtOVRjMnAwWHdGekpraTl3LWdrd3hVaFRhTGF2ZmxfY2Q1cEpVRnhmdVo5Ym1TdkN3WXhhbkVfX01Kb2kzbDc0XzFjd3FudU9tdHh5SUdNU25WOHFtc1RubmhZRnhsNXpnTm10QjRYWW02YTA1cHJsQUE3VG1vMGRn0gGTAUFVX3lxTE1PT3EzV2cxVl9mYjJLbjhRckJWdmxGVmVabWxGa1NiSnMwZDNWQ19sMGpNclRCWjZWNUNxak9tblhJTVJIX0FEQlZLZUc2RllFVGgxaGlMMEg4aVpfeE1iN1ozUDF5TnpicE1lZHJIVzJhOXN5bkF6ZTM5dmF1QlBMZmlTZEtUVDN4aVJrcHhaY1ZSUQ?oc=5",
+      "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military - Scripps News",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRkRDM3pjZlBuYWhRY1BEb1ZnMFk0TVI3RzhCckdkZUZRM2x4OGpfeEJnZHpDSnM5a0xGNlpwU1FlQndBV2xGLUsxUURKMnhiaXZsdWJlQlcwTUdHQXpmSEFZUlBwdGQ5TGNFOTdZcDhsaDZTZ04zN201M2dBeDg0UTJkTXNXMWNGa0JqcUlUeGQ1UU1fUXBlSXlxMkZsQlpIYzVZMzVqN2tnYWlxaG9UUFUtODhuS3cy?oc=5",
       "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Mon, 14 Dec 2026 07:28:46 GMT",
+      "published": "Mon, 14 Dec 2026 13:05:59 GMT",
       "score": -3,
       "tags": [
         "attack",
         "drone"
+      ]
+    },
+    {
+      "title": "Live Updates: Hopes for Peace Deal Rise After Iran Says Strait Is Open - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NS1k2OS1zTVRBYnBxdmVBWENnMlE4cE5NTEdxeHQ5Ry11aHJ1QXlvMDFFV3hvblB5MTJvdDQxZm9NT19jdm91aW9yTlFKQk1iVklnVm03LTdhamQ4RmZTUDRzMjRfUENhaG53SFpzMms?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "score": 3,
+      "tags": [
+        "peace",
+        "deal"
+      ]
+    },
+    {
+      "title": "Live Updates: Hopes for Peace Deal Rise After Iran Says Strait Is Open - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NS1k2OS1zTVRBYnBxdmVBWENnMlE4cE5NTEdxeHQ5Ry11aHJ1QXlvMDFFV3hvblB5MTJvdDQxZm9NT19jdm91aW9yTlFKQk1iVklnVm03LTdhamQ4RmZTUDRzMjRfUENhaG53SFpzMms?oc=5",
+      "source": "\"middle east conflict when:7d\" - Google News",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "score": 3,
+      "tags": [
+        "peace",
+        "deal"
       ]
     },
     {
@@ -124,6 +227,16 @@
       ]
     },
     {
+      "title": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say - AP News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Sun, 13 Dec 2026 20:58:00 GMT",
+      "score": 2,
+      "tags": [
+        "talks"
+      ]
+    },
+    {
       "title": "The New York Times. . Since Benjamin Netanyahu started his first term as Israel’s prime minister in 1996, he has tried to persuade U.S. presidents to take military action against Iran. It wasn’t until President Trump’s second term that he was successful. Our chief Washington correspondent Peter Baker explains how Netanyahu’s push for war with Iran has shaped Israel’s relationship with the U.S. - Facebook",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOTV5RmktdG9MWU5FaXoxdUo5QzdoZW9OX3RYTl9BU3pURHBTTVlSY09iejFwcVpSU3d3aDdMaUM4bThtUUUtTDZzTDVXQjY2OFYyM0RQeFR0MF9VZ1hCM01tVmdxUXU5azIyREd4VHhHZ2ZBaWwyM0RfaHBXSXd6Wm43Y01yNE5FazN5cDhtTXgzajd0UG5mMC1STUN5MXlONlFzV0hFa0F2WGxEakNWMTZ3dHV6ZVB5MHlpT1hRUWxBdXNu?oc=5",
       "source": "\"iran israel usa war when:7d\" - Google News",
@@ -134,20 +247,10 @@
       ]
     },
     {
-      "title": "There’s Still No Endgame for the War in Iran - The New Yorker",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR25qOU9oMlQ2RG5kVGNxT1hzbXpwTXd6eDhqbXZ2RTI4M2YtWUtkSm55RHM1N1B1Yk9RWExQQlVXalJOUXFMYzJ6VUxRUzQ1VHFBbnpWOWxjRHdlY3BWaU13Umo2R0RoUkpCR1ZndTVCZ09seDVlU0daMVBDbEdUUzVrQkZGUVh0QmhYcVJSM0c?oc=5",
+      "title": "A wary dragon: Can China mediate successfully between the US and Iran? - Clingendael",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWtHUEptQm1fVHVhQ0dlZ3pUOGdwaEsxSGtNRVVfY01LSUxfTVNwMFN0MlQ2TXZwRVRKY2FScTZsV05ZNG1ZbFNWVmItbmxoZnJydl9KYktTelZ4YjlnalhfV253S2ZVMzNBTXlHZUtPTHFTNHN4U2g0ampDMGllZGFmaEdDb0dSb3ZneFBCaW1ZLUFFVWs4UGxoWmtCZGpMZXdfWA?oc=5",
       "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Wed, 09 Dec 2026 11:00:00 GMT",
-      "score": -1,
-      "tags": [
-        "war"
-      ]
-    },
-    {
-      "title": "How the U.S. Economic War Broke Iran’s Once-Praised Health System - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzBFY2JXU2ZQYngtNW41ek9fZEgtZVM3VFdtNDIwaUxjMk1ENmVTWUloX0hURUN0SUhrYUlralhzYm9wVDhsOVJiMzNQaktTRFdOeWo0S2pFMzFNT3pES0RqMDVZT1hkV3hwWHplMFB6bkMtZ0ZpUlJkbmkyb2haM3dIcV9aMEl6VUhMT0lZaw?oc=5",
-      "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "published": "Fri, 11 Dec 2026 14:54:35 GMT",
       "score": -1,
       "tags": [
         "war"
@@ -162,61 +265,11 @@
       "tags": [
         "war"
       ]
-    },
-    {
-      "title": "A wary dragon: Can China Mediate successfully between the US and Iran? - Clingendael",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWtHUEptQm1fVHVhQ0dlZ3pUOGdwaEsxSGtNRVVfY01LSUxfTVNwMFN0MlQ2TXZwRVRKY2FScTZsV05ZNG1ZbFNWVmItbmxoZnJydl9KYktTelZ4YjlnalhfV253S2ZVMzNBTXlHZUtPTHFTNHN4U2g0ampDMGllZGFmaEdDb0dSb3ZneFBCaW1ZLUFFVWs4UGxoWmtCZGpMZXdfWA?oc=5",
-      "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Fri, 11 Dec 2026 14:54:35 GMT",
-      "score": -1,
-      "tags": [
-        "war"
-      ]
-    },
-    {
-      "title": "US House demands end to Iran war in fresh rebuke to Trump - France 24",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUS1uVmx6Vnp6VFVQb1BiSG95XzctSTFfNW8zME4yY0Z4WlBBQ1o5R3cyRGxOZG14N19Va3NZTGkzaHlhUUlHbkQwcDMwYnNINmVyVlhYVkVFWVZJOUVyZGVRY0l1ckY2OXV6UVlWcWZHdnVuQmRkNC1VNXVEUVZBR0xxZnAxT1c4a08yOTJQZXJKMXV0Ymc3MkRkN0M0SGRxU3VBUHpvOA?oc=5",
-      "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Thu, 10 Dec 2026 22:57:32 GMT",
-      "score": -1,
-      "tags": [
-        "war"
-      ]
-    },
-    {
-      "title": "Days before Iran war, CENTCOM chief said it needed ‘more rigorous planning’ — NYT - The Times of Israel",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3BTUUtQcGxmVmFla1FrWk9IRUV6UU0wZUVqQWxKSFFmWWUtUlljcVk5Z3N0WW5OLXVrTXZTYTYteFFUWnBBdnJ0SkRCVG81ZU9iQXpDUExZMVJrS3FWTmRjcGZPMlhYRG1XXzUteXltT1BCRnBBOTlWa1B6Zk1ZYjdlUEs2eVVQYlhmSzZ0eGh6dXNvbTM5SHFvMzBIWnBrZDZRZGRfdkVRYWvSAbABQVVfeXFMTlNONHNBUWJyelFaSnpDd1lUR2xmaHc2X2JzamRQV3g1RzJINjVSNzdvNkFsSmRRWTRGQW4xMmVNaDFQSFg4VlppRTVpdzF0ZTFoS0kzZU5ESkVROUNtaDBnQVJvMERyYmhaN0h6cUdhY1d2dlVsZWV4NDBsMmFZOFVvSlRncnJEa1BpTi1BWE5aOXFLdW5xSmRwYW96UnpKb2xqTkoxZkhObnllcnZ6dDc?oc=5",
-      "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Thu, 10 Dec 2026 09:47:00 GMT",
-      "score": -1,
-      "tags": [
-        "war"
-      ]
-    },
-    {
-      "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNFTnlueDZKSG1SeEFTMEFHUUMzbXFLTTl6cUhzTFY4eDc3RVozZWdnUXVBZWJKOFdBa3VITy1hb2N3aThXSVM3bVVvdlNZYV9SMmdTd0FxbFh1UGhZMlJGb1p0UE9WR2E3OFlRSXZhZFJxcGdSV29YTE5RclRuUERvOXZpWTVlTUV5SVpyRk1UcVBCNnZKeVNDRUViODQwQXFVSmh2N1R1Z05KQXdLTXdmLU1TcXFx0gG-AUFVX3lxTE55U2JHTEZhZTFGUzZkSmt2c0pFdldXejN5YXcwS21fLXdKdHU5ZExMQnVQWTJwb21aakdZM1hpRWpuTUtiWFJTUHhraDZDMTN4TVB2M25qWkpWQXVCOVZvS1pwUHoyaWJXMkFiZlNGTTQtMGk2LXVwZVhzUDdJbEJiZFRVNzVYd0Vxd285VE0zZkdpZVltYWJLN2xpOW5hTXJQZi1Cd2xvTWo5OXZjN3VjM1ViLU9jSHltbnpPSEE?oc=5",
-      "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Fri, 11 Dec 2026 19:50:58 GMT",
-      "score": -1,
-      "tags": [
-        "war"
-      ]
-    },
-    {
-      "title": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sSTBmUi1VNm9Td2FvMnpPSVhNWE5kR18ybDg2ZDZxMDUyeVM3eG1xYWJucHRsbFNETkN6eGRlUVRDY2FWR3VUWnc2VTh3dExKSmxsN0xrSmJnazhkZUJaTnhlN1FjOEZYMWx5V3M0Zm1nalp0NUhma9IBfkFVX3lxTFBNcG5zcUFFWVRVUTJrdnJQR0FQOE5rVWE4cllaRUs2TzJSOEwydFczTk9ORHlVWnFDNDhoNFZJdWRSNTJxdzk2ZnE4YnJ3ejZRWEFoYzcxTWs4QmpTQ0hmTnNxdXpRYWFLeVVxYXhBc3l4RG83MklndzBEMTJ1QQ?oc=5",
-      "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Fri, 11 Dec 2026 03:40:00 GMT",
-      "score": -1,
-      "tags": [
-        "war"
-      ]
     }
   ],
   "integrity": {
     "driver_net_equals_total_score": true,
-    "driver_net": -27,
-    "source_total_score": -27
+    "driver_net": -20,
+    "source_total_score": -20
   }
 }
