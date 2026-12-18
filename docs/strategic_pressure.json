@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:42:23.430004+00:00",
+  "generated_at": "2026-12-18T15:40:56.939072+00:00",
   "model": "strategic_pressure_v1_2",
   "description": "Explainable strategic pressure layer for the United States-Iran conflict.",
   "scoring_formula": "final_event_score = existing_operational_component + strategic_modifier",
@@ -18,9 +18,9 @@
     "strategic_indicators": "data/strategic/strategic_indicators.json"
   },
   "statistics": {
-    "non_kinetic_events_loaded": 762,
-    "kinetic_events_loaded": 294,
-    "unique_events_scanned": 1045,
+    "non_kinetic_events_loaded": 763,
+    "kinetic_events_loaded": 292,
+    "unique_events_scanned": 1043,
     "strategic_evidence_contributions": 386,
     "evidence_contributions_by_actor": {
       "usa": 136,
@@ -61,7 +61,7 @@
       "iran:strike_preparation": 1
     },
     "skipped_without_timestamp": 0,
-    "skipped_current_utc_day": 0,
+    "skipped_current_utc_day": 2,
     "history_day_count": 280
   },
   "configuration_warnings": [],
@@ -125,7 +125,7 @@
           "duplicate_daily_indicators": []
         },
         {
-          "event_id": "INFO-000001",
+          "event_id": "INFO-000002",
           "timestamp": "2026-12-14T08:00:00+00:00",
           "date": "2026-12-14",
           "actor": "usa",
@@ -273,49 +273,6 @@
           "duplicate_daily_indicators": []
         },
         {
-          "event_id": "INFO-000002",
-          "timestamp": "2026-12-14T08:00:00+00:00",
-          "date": "2026-12-14",
-          "actor": "iran",
-          "bilateral_event": true,
-          "title": "Iranian Delegation Arrives at Peace Talks, With Vance en Route - The New York Times",
-          "source_layer": "non_kinetic",
-          "event_type": "diplomatic",
-          "event_direction": "mixed",
-          "operational_component": 0.0,
-          "strategic_modifier": -6.0,
-          "context_multiplier": 1.0,
-          "original_final_score": -6.0,
-          "final_score": 0.0,
-          "duplicate_indicator_evidence": true,
-          "daily_score_suppressed": true,
-          "suppression_reason": "Another event was selected as the strongest evidence for the same actor, UTC date and strategic indicator.",
-          "primary_daily_indicator": null,
-          "indicators": [
-            {
-              "id": "negotiation",
-              "name": "Negotiation",
-              "score": -6.0,
-              "direction": "decrease",
-              "interest": {
-                "id": "avoid_regime_destroying_war",
-                "name": "Avoid regime-destroying war",
-                "weight": 10.0
-              },
-              "recognition_rule_count": 2
-            }
-          ],
-          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Iranian Delegation Arrives at Peace Talks, With Vance en Route - The New York Times",
-          "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEVFMUtBU0M0VXBGM25pbWk4b0hFNUxweGVNSFJDYTJlMUZjSnFuMXZicXNZNU9SZnhleEFaRVRQN1VUb0NJQ3RIYm9Fb0dLcjVKd3RuNVV3eXRCSm1yTzlURmdUWlN4NUZFQXBnZ29pR2Nxa0Y0YjlxRmNJc0Y5eQ?oc=5",
-          "existing_event_score": 4.0,
-          "existing_direction_score": 1.0,
-          "winning_daily_indicators": [],
-          "duplicate_daily_indicators": [
-            "negotiation"
-          ]
-        },
-        {
           "event_id": "INFO-000003",
           "timestamp": "2026-12-14T08:00:00+00:00",
           "date": "2026-12-14",
@@ -438,6 +395,49 @@
           "source": "\"iran israel usa war when:7d\" - Google News",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMW1lcTdTd0t4UXdWc1NqQ09Rb3VQRjUxejRkN1FMNV9Eb0JXbGxjaVpMRmJGOE4wUWZQQW4xR1RUZ1JOOWVPdmNNOTJqaWdfYUZZZWtYSjRqU2JsaWhjb3ZJbDJOSG9samNsa3JZV2M2dHJMSWR1U005a2Jmam5seQ?oc=5",
           "existing_event_score": 5.0,
+          "existing_direction_score": 1.0,
+          "winning_daily_indicators": [],
+          "duplicate_daily_indicators": [
+            "negotiation"
+          ]
+        },
+        {
+          "event_id": "INFO-000008",
+          "timestamp": "2026-12-14T08:00:00+00:00",
+          "date": "2026-12-14",
+          "actor": "iran",
+          "bilateral_event": true,
+          "title": "Iranian Delegation Arrives at Peace Talks, With Vance en Route - The New York Times",
+          "source_layer": "non_kinetic",
+          "event_type": "diplomatic",
+          "event_direction": "mixed",
+          "operational_component": 0.0,
+          "strategic_modifier": -6.0,
+          "context_multiplier": 1.0,
+          "original_final_score": -6.0,
+          "final_score": 0.0,
+          "duplicate_indicator_evidence": true,
+          "daily_score_suppressed": true,
+          "suppression_reason": "Another event was selected as the strongest evidence for the same actor, UTC date and strategic indicator.",
+          "primary_daily_indicator": null,
+          "indicators": [
+            {
+              "id": "negotiation",
+              "name": "Negotiation",
+              "score": -6.0,
+              "direction": "decrease",
+              "interest": {
+                "id": "avoid_regime_destroying_war",
+                "name": "Avoid regime-destroying war",
+                "weight": 10.0
+              },
+              "recognition_rule_count": 2
+            }
+          ],
+          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Iranian Delegation Arrives at Peace Talks, With Vance en Route - The New York Times",
+          "source": "\"iran israel usa war when:7d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEVFMUtBU0M0VXBGM25pbWk4b0hFNUxweGVNSFJDYTJlMUZjSnFuMXZicXNZNU9SZnhleEFaRVRQN1VUb0NJQ3RIYm9Fb0dLcjVKd3RuNVV3eXRCSm1yTzlURmdUWlN4NUZFQXBnZ29pR2Nxa0Y0YjlxRmNJc0Y5eQ?oc=5",
+          "existing_event_score": 4.0,
           "existing_direction_score": 1.0,
           "winning_daily_indicators": [],
           "duplicate_daily_indicators": [
