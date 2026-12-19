@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:40:56.939072+00:00",
+  "generated_at": "2026-12-19T14:55:42.061748+00:00",
   "model": "strategic_pressure_v1_2",
   "description": "Explainable strategic pressure layer for the United States-Iran conflict.",
   "scoring_formula": "final_event_score = existing_operational_component + strategic_modifier",
@@ -18,28 +18,28 @@
     "strategic_indicators": "data/strategic/strategic_indicators.json"
   },
   "statistics": {
-    "non_kinetic_events_loaded": 763,
-    "kinetic_events_loaded": 292,
-    "unique_events_scanned": 1043,
-    "strategic_evidence_contributions": 386,
+    "non_kinetic_events_loaded": 764,
+    "kinetic_events_loaded": 286,
+    "unique_events_scanned": 1038,
+    "strategic_evidence_contributions": 387,
     "evidence_contributions_by_actor": {
       "usa": 136,
-      "iran": 250
+      "iran": 251
     },
     "scored_contributions_by_actor": {
       "usa": 98,
-      "iran": 136
+      "iran": 137
     },
     "suppressed_duplicates_by_actor": {
       "usa": 38,
       "iran": 114
     },
     "contributions_by_source_layer": {
-      "non_kinetic": 381,
+      "non_kinetic": 382,
       "kinetic": 5
     },
     "evidence_indicator_counts": {
-      "iran:negotiation": 240,
+      "iran:negotiation": 241,
       "usa:negotiation": 112,
       "usa:presidential_warning": 15,
       "iran:hormuz_threat": 9,
@@ -50,7 +50,7 @@
       "iran:strike_preparation": 1
     },
     "scored_indicator_counts": {
-      "iran:negotiation": 126,
+      "iran:negotiation": 127,
       "usa:negotiation": 78,
       "usa:presidential_warning": 15,
       "iran:hormuz_threat": 9,
@@ -61,189 +61,58 @@
       "iran:strike_preparation": 1
     },
     "skipped_without_timestamp": 0,
-    "skipped_current_utc_day": 2,
-    "history_day_count": 280
+    "skipped_current_utc_day": 1,
+    "history_day_count": 283
   },
   "configuration_warnings": [],
   "status": "ok",
-  "latest_complete_utc_day": "2026-12-14",
+  "latest_complete_utc_day": "2026-12-17",
   "current": {
-    "date": "2026-12-14",
+    "date": "2026-12-17",
     "calculation_mode": "live",
     "usa": {
-      "raw_score": -9.0,
+      "raw_score": 0.0,
       "positive_score": 0.0,
-      "negative_score": -9.0,
-      "event_count": 2,
-      "scored_event_count": 1,
-      "evidence_event_count": 2,
-      "suppressed_duplicate_count": 1,
+      "negative_score": 0.0,
+      "event_count": 0,
+      "scored_event_count": 0,
+      "evidence_event_count": 0,
+      "suppressed_duplicate_count": 0,
       "increase_event_count": 0,
-      "decrease_event_count": 1,
-      "contributors": [
-        {
-          "event_id": "INFO-000004",
-          "timestamp": "2026-12-14T08:00:00+00:00",
-          "date": "2026-12-14",
-          "actor": "usa",
-          "bilateral_event": true,
-          "title": "Israel Halts Iran Strikes After Trump Claims Progress Toward Nuclear Talks, Officials Say - The New York Times",
-          "source_layer": "non_kinetic",
-          "event_type": "diplomatic",
-          "event_direction": "de-escalation",
-          "operational_component": -3.0,
-          "strategic_modifier": -6.0,
-          "context_multiplier": 1.0,
-          "original_final_score": -9.0,
-          "final_score": -9.0,
-          "duplicate_indicator_evidence": false,
-          "daily_score_suppressed": false,
-          "suppression_reason": null,
-          "primary_daily_indicator": "negotiation",
-          "indicators": [
-            {
-              "id": "negotiation",
-              "name": "Negotiation",
-              "score": -6.0,
-              "direction": "decrease",
-              "interest": {
-                "id": "avoid_full_scale_war",
-                "name": "Avoid full-scale regional war",
-                "weight": 10.0
-              },
-              "recognition_rule_count": 2
-            }
-          ],
-          "reason": "United States: Negotiation. Operational component: -3.00; strategic modifier: -6.00; final contribution before daily deduplication: -9.00. Event: Israel Halts Iran Strikes After Trump Claims Progress Toward Nuclear Talks, Officials Say - The New York Times",
-          "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0VFhYMWdHNzZoZ09mWVRRV1hrTFR3NHJyb3BqMEhvTlpac0M0cXpSWnk5anVfd0xEdUpmX3hYUXV5V3ZVZVlQdkpMSVNHWi1mWUtETTZDSTh4amEzLTY3U2FkdUoxS3JUMWg5TGxUbllNQ2R1X25wQzczVmF1QQ?oc=5",
-          "existing_event_score": -3.0,
-          "existing_direction_score": 2.0,
-          "winning_daily_indicators": [
-            "negotiation"
-          ],
-          "duplicate_daily_indicators": []
-        },
-        {
-          "event_id": "INFO-000002",
-          "timestamp": "2026-12-14T08:00:00+00:00",
-          "date": "2026-12-14",
-          "actor": "usa",
-          "bilateral_event": true,
-          "title": "Tehran and Trump Send Mixed Signals Ahead of Potential Talks - The New York Times",
-          "source_layer": "non_kinetic",
-          "event_type": "diplomatic",
-          "event_direction": "mixed",
-          "operational_component": 0.0,
-          "strategic_modifier": -6.0,
-          "context_multiplier": 1.0,
-          "original_final_score": -6.0,
-          "final_score": 0.0,
-          "duplicate_indicator_evidence": true,
-          "daily_score_suppressed": true,
-          "suppression_reason": "Another event was selected as the strongest evidence for the same actor, UTC date and strategic indicator.",
-          "primary_daily_indicator": null,
-          "indicators": [
-            {
-              "id": "negotiation",
-              "name": "Negotiation",
-              "score": -6.0,
-              "direction": "decrease",
-              "interest": {
-                "id": "avoid_full_scale_war",
-                "name": "Avoid full-scale regional war",
-                "weight": 10.0
-              },
-              "recognition_rule_count": 2
-            }
-          ],
-          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Tehran and Trump Send Mixed Signals Ahead of Potential Talks - The New York Times",
-          "source": "\"middle east conflict when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GVXBreWhSM3hHQ01wZkdzOHpfeWlHNGF5NV9WdGFIT1Y0SHVPOHYwd3FWbHVWaDgtNnJqQUJnOWxoUEdPRjAzU0E4OEdGUmQ3X3BQY210T2phdjA4ZVNQWTFveFNjeTI2TFBqVVl6dVBWQ1dfaW4wbXJR?oc=5",
-          "existing_event_score": 2.0,
-          "existing_direction_score": 0.0,
-          "winning_daily_indicators": [],
-          "duplicate_daily_indicators": [
-            "negotiation"
-          ]
-        }
-      ],
-      "weighted_score_7d": -17.4,
-      "pressure_index_7d": 15.2,
-      "pressure_level": "low",
-      "trend": "strong_decrease",
-      "strongest_contributors": [
-        {
-          "event_id": "INFO-000004",
-          "timestamp": "2026-12-14T08:00:00+00:00",
-          "date": "2026-12-14",
-          "actor": "usa",
-          "bilateral_event": true,
-          "title": "Israel Halts Iran Strikes After Trump Claims Progress Toward Nuclear Talks, Officials Say - The New York Times",
-          "source_layer": "non_kinetic",
-          "event_type": "diplomatic",
-          "event_direction": "de-escalation",
-          "operational_component": -3.0,
-          "strategic_modifier": -6.0,
-          "context_multiplier": 1.0,
-          "original_final_score": -9.0,
-          "final_score": -9.0,
-          "duplicate_indicator_evidence": false,
-          "daily_score_suppressed": false,
-          "suppression_reason": null,
-          "primary_daily_indicator": "negotiation",
-          "indicators": [
-            {
-              "id": "negotiation",
-              "name": "Negotiation",
-              "score": -6.0,
-              "direction": "decrease",
-              "interest": {
-                "id": "avoid_full_scale_war",
-                "name": "Avoid full-scale regional war",
-                "weight": 10.0
-              },
-              "recognition_rule_count": 2
-            }
-          ],
-          "reason": "United States: Negotiation. Operational component: -3.00; strategic modifier: -6.00; final contribution before daily deduplication: -9.00. Event: Israel Halts Iran Strikes After Trump Claims Progress Toward Nuclear Talks, Officials Say - The New York Times",
-          "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0VFhYMWdHNzZoZ09mWVRRV1hrTFR3NHJyb3BqMEhvTlpac0M0cXpSWnk5anVfd0xEdUpmX3hYUXV5V3ZVZVlQdkpMSVNHWi1mWUtETTZDSTh4amEzLTY3U2FkdUoxS3JUMWg5TGxUbllNQ2R1X25wQzczVmF1QQ?oc=5",
-          "existing_event_score": -3.0,
-          "existing_direction_score": 2.0,
-          "winning_daily_indicators": [
-            "negotiation"
-          ],
-          "duplicate_daily_indicators": []
-        }
-      ]
+      "decrease_event_count": 0,
+      "contributors": [],
+      "weighted_score_7d": -8.25,
+      "pressure_index_7d": 33.5,
+      "pressure_level": "reduced",
+      "trend": "strong_increase",
+      "strongest_contributors": []
     },
     "iran": {
-      "raw_score": -9.0,
+      "raw_score": -6.0,
       "positive_score": 0.0,
-      "negative_score": -9.0,
-      "event_count": 5,
+      "negative_score": -6.0,
+      "event_count": 1,
       "scored_event_count": 1,
-      "evidence_event_count": 5,
-      "suppressed_duplicate_count": 4,
+      "evidence_event_count": 1,
+      "suppressed_duplicate_count": 0,
       "increase_event_count": 0,
       "decrease_event_count": 1,
       "contributors": [
         {
-          "event_id": "INFO-000004",
-          "timestamp": "2026-12-14T08:00:00+00:00",
-          "date": "2026-12-14",
+          "event_id": "INFO-000002",
+          "timestamp": "2026-12-17T20:23:16+00:00",
+          "date": "2026-12-17",
           "actor": "iran",
-          "bilateral_event": true,
-          "title": "Israel Halts Iran Strikes After Trump Claims Progress Toward Nuclear Talks, Officials Say - The New York Times",
+          "bilateral_event": false,
+          "title": "Iran says no serious negotiation process with US underway - Reuters",
           "source_layer": "non_kinetic",
           "event_type": "diplomatic",
-          "event_direction": "de-escalation",
-          "operational_component": -3.0,
+          "event_direction": "mixed",
+          "operational_component": 0.0,
           "strategic_modifier": -6.0,
           "context_multiplier": 1.0,
-          "original_final_score": -9.0,
-          "final_score": -9.0,
+          "original_final_score": -6.0,
+          "final_score": -6.0,
           "duplicate_indicator_evidence": false,
           "daily_score_suppressed": false,
           "suppression_reason": null,
@@ -262,209 +131,37 @@
               "recognition_rule_count": 2
             }
           ],
-          "reason": "Iran: Negotiation. Operational component: -3.00; strategic modifier: -6.00; final contribution before daily deduplication: -9.00. Event: Israel Halts Iran Strikes After Trump Claims Progress Toward Nuclear Talks, Officials Say - The New York Times",
+          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Iran says no serious negotiation process with US underway - Reuters",
           "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0VFhYMWdHNzZoZ09mWVRRV1hrTFR3NHJyb3BqMEhvTlpac0M0cXpSWnk5anVfd0xEdUpmX3hYUXV5V3ZVZVlQdkpMSVNHWi1mWUtETTZDSTh4amEzLTY3U2FkdUoxS3JUMWg5TGxUbllNQ2R1X25wQzczVmF1QQ?oc=5",
-          "existing_event_score": -3.0,
-          "existing_direction_score": 2.0,
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnBrZ0pFV2ZPbWlYNkxlRklBMkdJc0NaX1JObFo2VVlhUzdUY2Z2cG5jTl82NzhKYW1HaThNV0xXdEpqcVZHTTZtOFJleDRDTGtYaGFDZFhCT0NQbGFIbnFWZDNsaXM1Z2RIeHE1NUdqYUp5eENSTVpTQ294VXFkd1RGOXo5cm9SbUIxeXVWOXpfVERhMGUyNUNHUUZsWkhROGFkbl96UzhoQXJRaExkdA?oc=5",
+          "existing_event_score": 2.0,
+          "existing_direction_score": 0.0,
           "winning_daily_indicators": [
             "negotiation"
           ],
           "duplicate_daily_indicators": []
-        },
-        {
-          "event_id": "INFO-000003",
-          "timestamp": "2026-12-14T08:00:00+00:00",
-          "date": "2026-12-14",
-          "actor": "iran",
-          "bilateral_event": true,
-          "title": "Iran War Updates: Tehran and U.S. Offer Conflicting Messages on State of Negotiations - The New York Times",
-          "source_layer": "non_kinetic",
-          "event_type": "diplomatic",
-          "event_direction": "mixed",
-          "operational_component": 0.0,
-          "strategic_modifier": -6.0,
-          "context_multiplier": 1.0,
-          "original_final_score": -6.0,
-          "final_score": 0.0,
-          "duplicate_indicator_evidence": true,
-          "daily_score_suppressed": true,
-          "suppression_reason": "Another event was selected as the strongest evidence for the same actor, UTC date and strategic indicator.",
-          "primary_daily_indicator": null,
-          "indicators": [
-            {
-              "id": "negotiation",
-              "name": "Negotiation",
-              "score": -6.0,
-              "direction": "decrease",
-              "interest": {
-                "id": "avoid_regime_destroying_war",
-                "name": "Avoid regime-destroying war",
-                "weight": 10.0
-              },
-              "recognition_rule_count": 2
-            }
-          ],
-          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Iran War Updates: Tehran and U.S. Offer Conflicting Messages on State of Negotiations - The New York Times",
-          "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0teG4taGFicEdTNkxPUGF0Vmd1LVJpejdZUmJwZ0hfZ2pSV2NFZ19kLXhOcDJKQXVyRk1qNi1id0E1LXZsS1Q0dENmRlB6RngzWVFfNDdia3RCajg3SFlIMHJRYTNCV3J3djBKTnlmVlVuZw?oc=5",
-          "existing_event_score": 3.0,
-          "existing_direction_score": 0.0,
-          "winning_daily_indicators": [],
-          "duplicate_daily_indicators": [
-            "negotiation"
-          ]
-        },
-        {
-          "event_id": "INFO-000005",
-          "timestamp": "2026-12-14T08:00:00+00:00",
-          "date": "2026-12-14",
-          "actor": "iran",
-          "bilateral_event": true,
-          "title": "First Round of U.S.-Iran Talks Concludes, Mediators Say - The New York Times",
-          "source_layer": "non_kinetic",
-          "event_type": "diplomatic",
-          "event_direction": "mixed",
-          "operational_component": 0.0,
-          "strategic_modifier": -6.0,
-          "context_multiplier": 1.0,
-          "original_final_score": -6.0,
-          "final_score": 0.0,
-          "duplicate_indicator_evidence": true,
-          "daily_score_suppressed": true,
-          "suppression_reason": "Another event was selected as the strongest evidence for the same actor, UTC date and strategic indicator.",
-          "primary_daily_indicator": null,
-          "indicators": [
-            {
-              "id": "negotiation",
-              "name": "Negotiation",
-              "score": -6.0,
-              "direction": "decrease",
-              "interest": {
-                "id": "avoid_regime_destroying_war",
-                "name": "Avoid regime-destroying war",
-                "weight": 10.0
-              },
-              "recognition_rule_count": 2
-            }
-          ],
-          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: First Round of U.S.-Iran Talks Concludes, Mediators Say - The New York Times",
-          "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02WVYybE5jRkpsTHA2RDFPOFMwSW9ReDMyNl9MUmhjVmdrMFROdVl0ZVJfOFVnVm5lSGpONU9Eay1sYlJ2a09zQXNHTm1JaHJuR0pXcGFYNzd6RGlIYnBZM21vQTZyNVN6dVZIOFZPTDVRLXRyQVE?oc=5",
-          "existing_event_score": 4.0,
-          "existing_direction_score": 1.0,
-          "winning_daily_indicators": [],
-          "duplicate_daily_indicators": [
-            "negotiation"
-          ]
-        },
-        {
-          "event_id": "INFO-000007",
-          "timestamp": "2026-12-14T08:00:00+00:00",
-          "date": "2026-12-14",
-          "actor": "iran",
-          "bilateral_event": true,
-          "title": "U.S. And Iran Fail to Agree on Peace Deal After 21 Hours of Talks, Vance Says - The New York Times",
-          "source_layer": "non_kinetic",
-          "event_type": "ceasefire",
-          "event_direction": "mixed",
-          "operational_component": 0.0,
-          "strategic_modifier": -6.0,
-          "context_multiplier": 1.0,
-          "original_final_score": -6.0,
-          "final_score": 0.0,
-          "duplicate_indicator_evidence": true,
-          "daily_score_suppressed": true,
-          "suppression_reason": "Another event was selected as the strongest evidence for the same actor, UTC date and strategic indicator.",
-          "primary_daily_indicator": null,
-          "indicators": [
-            {
-              "id": "negotiation",
-              "name": "Negotiation",
-              "score": -6.0,
-              "direction": "decrease",
-              "interest": {
-                "id": "avoid_regime_destroying_war",
-                "name": "Avoid regime-destroying war",
-                "weight": 10.0
-              },
-              "recognition_rule_count": 2
-            }
-          ],
-          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: U.S. And Iran Fail to Agree on Peace Deal After 21 Hours of Talks, Vance Says - The New York Times",
-          "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMW1lcTdTd0t4UXdWc1NqQ09Rb3VQRjUxejRkN1FMNV9Eb0JXbGxjaVpMRmJGOE4wUWZQQW4xR1RUZ1JOOWVPdmNNOTJqaWdfYUZZZWtYSjRqU2JsaWhjb3ZJbDJOSG9samNsa3JZV2M2dHJMSWR1U005a2Jmam5seQ?oc=5",
-          "existing_event_score": 5.0,
-          "existing_direction_score": 1.0,
-          "winning_daily_indicators": [],
-          "duplicate_daily_indicators": [
-            "negotiation"
-          ]
-        },
-        {
-          "event_id": "INFO-000008",
-          "timestamp": "2026-12-14T08:00:00+00:00",
-          "date": "2026-12-14",
-          "actor": "iran",
-          "bilateral_event": true,
-          "title": "Iranian Delegation Arrives at Peace Talks, With Vance en Route - The New York Times",
-          "source_layer": "non_kinetic",
-          "event_type": "diplomatic",
-          "event_direction": "mixed",
-          "operational_component": 0.0,
-          "strategic_modifier": -6.0,
-          "context_multiplier": 1.0,
-          "original_final_score": -6.0,
-          "final_score": 0.0,
-          "duplicate_indicator_evidence": true,
-          "daily_score_suppressed": true,
-          "suppression_reason": "Another event was selected as the strongest evidence for the same actor, UTC date and strategic indicator.",
-          "primary_daily_indicator": null,
-          "indicators": [
-            {
-              "id": "negotiation",
-              "name": "Negotiation",
-              "score": -6.0,
-              "direction": "decrease",
-              "interest": {
-                "id": "avoid_regime_destroying_war",
-                "name": "Avoid regime-destroying war",
-                "weight": 10.0
-              },
-              "recognition_rule_count": 2
-            }
-          ],
-          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Iranian Delegation Arrives at Peace Talks, With Vance en Route - The New York Times",
-          "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEVFMUtBU0M0VXBGM25pbWk4b0hFNUxweGVNSFJDYTJlMUZjSnFuMXZicXNZNU9SZnhleEFaRVRQN1VUb0NJQ3RIYm9Fb0dLcjVKd3RuNVV3eXRCSm1yTzlURmdUWlN4NUZFQXBnZ29pR2Nxa0Y0YjlxRmNJc0Y5eQ?oc=5",
-          "existing_event_score": 4.0,
-          "existing_direction_score": 1.0,
-          "winning_daily_indicators": [],
-          "duplicate_daily_indicators": [
-            "negotiation"
-          ]
         }
       ],
-      "weighted_score_7d": -17.4,
-      "pressure_index_7d": 15.2,
+      "weighted_score_7d": -14.25,
+      "pressure_index_7d": 21.5,
       "pressure_level": "low",
       "trend": "strong_decrease",
       "strongest_contributors": [
         {
-          "event_id": "INFO-000004",
-          "timestamp": "2026-12-14T08:00:00+00:00",
-          "date": "2026-12-14",
+          "event_id": "INFO-000002",
+          "timestamp": "2026-12-17T20:23:16+00:00",
+          "date": "2026-12-17",
           "actor": "iran",
-          "bilateral_event": true,
-          "title": "Israel Halts Iran Strikes After Trump Claims Progress Toward Nuclear Talks, Officials Say - The New York Times",
+          "bilateral_event": false,
+          "title": "Iran says no serious negotiation process with US underway - Reuters",
           "source_layer": "non_kinetic",
           "event_type": "diplomatic",
-          "event_direction": "de-escalation",
-          "operational_component": -3.0,
+          "event_direction": "mixed",
+          "operational_component": 0.0,
           "strategic_modifier": -6.0,
           "context_multiplier": 1.0,
-          "original_final_score": -9.0,
-          "final_score": -9.0,
+          "original_final_score": -6.0,
+          "final_score": -6.0,
           "duplicate_indicator_evidence": false,
           "daily_score_suppressed": false,
           "suppression_reason": null,
@@ -483,11 +180,11 @@
               "recognition_rule_count": 2
             }
           ],
-          "reason": "Iran: Negotiation. Operational component: -3.00; strategic modifier: -6.00; final contribution before daily deduplication: -9.00. Event: Israel Halts Iran Strikes After Trump Claims Progress Toward Nuclear Talks, Officials Say - The New York Times",
+          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Iran says no serious negotiation process with US underway - Reuters",
           "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0VFhYMWdHNzZoZ09mWVRRV1hrTFR3NHJyb3BqMEhvTlpac0M0cXpSWnk5anVfd0xEdUpmX3hYUXV5V3ZVZVlQdkpMSVNHWi1mWUtETTZDSTh4amEzLTY3U2FkdUoxS3JUMWg5TGxUbllNQ2R1X25wQzczVmF1QQ?oc=5",
-          "existing_event_score": -3.0,
-          "existing_direction_score": 2.0,
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnBrZ0pFV2ZPbWlYNkxlRklBMkdJc0NaX1JObFo2VVlhUzdUY2Z2cG5jTl82NzhKYW1HaThNV0xXdEpqcVZHTTZtOFJleDRDTGtYaGFDZFhCT0NQbGFIbnFWZDNsaXM1Z2RIeHE1NUdqYUp5eENSTVpTQ294VXFkd1RGOXo5cm9SbUIxeXVWOXpfVERhMGUyNUNHUUZsWkhROGFkbl96UzhoQXJRaExkdA?oc=5",
+          "existing_event_score": 2.0,
+          "existing_direction_score": 0.0,
           "winning_daily_indicators": [
             "negotiation"
           ],
@@ -496,9 +193,9 @@
       ]
     },
     "overall": {
-      "pressure_index_7d": 15.2,
+      "pressure_index_7d": 27.5,
       "pressure_level": "low",
-      "trend": "strong_decrease",
+      "trend": "stable",
       "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
     }
   }

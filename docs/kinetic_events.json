@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-19T10:49:07.430707Z",
-  "source_generated_at": "2026-12-19T06:59:42Z",
+  "generated_at": "2026-12-19T14:55:41.284641Z",
+  "source_generated_at": "2026-12-19T13:15:14Z",
   "source_url": "https://raw.githubusercontent.com/mikloshetzer-sketch/me-security-monitor/main/data/iranstrike.json",
   "source_repository": "mikloshetzer-sketch/me-security-monitor",
   "source_dataset": "data/iranstrike.json",
   "window_days": 90,
   "cleaning_mode": "strict_kinetic_v2",
   "freshness": {
-    "required_today_utc": true,
+    "required_today_utc": false,
     "max_age_hours": 8.0
   },
-  "source_event_count": 2297,
-  "event_count": 287,
-  "rejected_count": 2010,
+  "source_event_count": 2298,
+  "event_count": 286,
+  "rejected_count": 2012,
   "rejection_counts": {
     "category_not_kinetic": 899,
-    "outside_window": 770,
+    "outside_window": 772,
     "no_confirmed_action_language": 290,
     "context_or_hypothetical": 33,
     "retrospective_or_aftermath": 14,
@@ -23,8 +23,8 @@
   },
   "category_counts": {
     "missile": 118,
-    "strike": 56,
-    "drone": 37,
+    "strike": 54,
+    "drone": 38,
     "ground": 34,
     "airstrike": 27,
     "explosion": 14,
@@ -33,14 +33,14 @@
   "severity_counts": {
     "medium": 171,
     "high": 88,
-    "low": 26,
+    "low": 25,
     "critical": 2
   },
   "actor_counts": {
     "Yemen": 84,
     "Unknown actor": 54,
     "Iran": 53,
-    "Israel": 53,
+    "Israel": 52,
     "United States": 23,
     "Saudi Arabia": 15,
     "Lebanon": 2,
@@ -49,6 +49,32 @@
     "Syria": 1
   },
   "events": [
+    {
+      "event_id": "iranstrike-31c5lkqjqls00",
+      "timestamp": "2026-12-19T12:51:08Z",
+      "event_type": "kinetic",
+      "subtype": "drone",
+      "category": "drone",
+      "severity": "medium",
+      "actor": "isr",
+      "actor_label": "Israel",
+      "actor_method": "raw_source.origin",
+      "target_country": "Lebanon",
+      "location": "Lebanon",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "description": "Lebanese channels report two killed by an Israeli drone strike near Kafr Tebnit in southern Lebanon, bodies recovered the next morning",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135517",
+      "source_repository": "mikloshetzer-sketch/me-security-monitor",
+      "source_collection": "events",
+      "validation": {
+        "accepted": true,
+        "reason": "category_action_match",
+        "mode": "strict_kinetic_v2"
+      }
+    },
     {
       "event_id": "iranstrike-eerola7wy600",
       "timestamp": "2026-12-18T07:30:01Z",
@@ -7451,58 +7477,6 @@
       "description": "Saudi Arabia unable to supply oil to Europe in October due to drone strikes",
       "source_name": "OSINTdefender",
       "source_url": "https://t.me/OSINTdefender/20295",
-      "source_repository": "mikloshetzer-sketch/me-security-monitor",
-      "source_collection": "events",
-      "validation": {
-        "accepted": true,
-        "reason": "category_action_match",
-        "mode": "strict_kinetic_v2"
-      }
-    },
-    {
-      "event_id": "iranstrike-7mgessk88cg0",
-      "timestamp": "2026-09-20T11:58:51Z",
-      "event_type": "kinetic",
-      "subtype": "strike",
-      "category": "strike",
-      "severity": "medium",
-      "actor": "isr",
-      "actor_label": "Israel",
-      "actor_method": "raw_source.origin",
-      "target_country": "Israel",
-      "location": "Jerusalem",
-      "latitude": 31.7683,
-      "longitude": 35.2137,
-      "map_visualizable": true,
-      "description": "IDF arrests suspect in deadly shooting attack at Neve Tzuf, identified as Qadri Samara from Badou village north of Jerusalem",
-      "source_name": "abualiexpress",
-      "source_url": "https://t.me/abualiexpress/130552",
-      "source_repository": "mikloshetzer-sketch/me-security-monitor",
-      "source_collection": "events",
-      "validation": {
-        "accepted": true,
-        "reason": "category_action_match",
-        "mode": "strict_kinetic_v2"
-      }
-    },
-    {
-      "event_id": "iranstrike-1d1oz20ldidc0",
-      "timestamp": "2026-09-20T11:53:17Z",
-      "event_type": "kinetic",
-      "subtype": "strike",
-      "category": "strike",
-      "severity": "low",
-      "actor": "israel",
-      "actor_label": "Israel",
-      "actor_method": "normalized.attacker",
-      "target_country": "",
-      "location": "",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "description": "IDF eliminates militant attempting vehicular attack against IDF forces in Jenin area, no IDF casualties",
-      "source_name": "abualiexpress",
-      "source_url": "https://t.me/abualiexpress/130549",
       "source_repository": "mikloshetzer-sketch/me-security-monitor",
       "source_collection": "events",
       "validation": {
