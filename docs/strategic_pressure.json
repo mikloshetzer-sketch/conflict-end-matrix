@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:55:42.061748+00:00",
+  "generated_at": "2026-12-20T15:10:22.084894+00:00",
   "model": "strategic_pressure_v1_2",
   "description": "Explainable strategic pressure layer for the United States-Iran conflict.",
   "scoring_formula": "final_event_score = existing_operational_component + strategic_modifier",
@@ -18,28 +18,28 @@
     "strategic_indicators": "data/strategic/strategic_indicators.json"
   },
   "statistics": {
-    "non_kinetic_events_loaded": 764,
-    "kinetic_events_loaded": 286,
-    "unique_events_scanned": 1038,
-    "strategic_evidence_contributions": 387,
+    "non_kinetic_events_loaded": 766,
+    "kinetic_events_loaded": 288,
+    "unique_events_scanned": 1041,
+    "strategic_evidence_contributions": 388,
     "evidence_contributions_by_actor": {
       "usa": 136,
-      "iran": 251
+      "iran": 252
     },
     "scored_contributions_by_actor": {
       "usa": 98,
-      "iran": 137
+      "iran": 138
     },
     "suppressed_duplicates_by_actor": {
       "usa": 38,
       "iran": 114
     },
     "contributions_by_source_layer": {
-      "non_kinetic": 382,
+      "non_kinetic": 383,
       "kinetic": 5
     },
     "evidence_indicator_counts": {
-      "iran:negotiation": 241,
+      "iran:negotiation": 242,
       "usa:negotiation": 112,
       "usa:presidential_warning": 15,
       "iran:hormuz_threat": 9,
@@ -50,7 +50,7 @@
       "iran:strike_preparation": 1
     },
     "scored_indicator_counts": {
-      "iran:negotiation": 127,
+      "iran:negotiation": 128,
       "usa:negotiation": 78,
       "usa:presidential_warning": 15,
       "iran:hormuz_threat": 9,
@@ -61,7 +61,7 @@
       "iran:strike_preparation": 1
     },
     "skipped_without_timestamp": 0,
-    "skipped_current_utc_day": 1,
+    "skipped_current_utc_day": 2,
     "history_day_count": 283
   },
   "configuration_warnings": [],
@@ -99,7 +99,7 @@
       "decrease_event_count": 1,
       "contributors": [
         {
-          "event_id": "INFO-000002",
+          "event_id": "INFO-000003",
           "timestamp": "2026-12-17T20:23:16+00:00",
           "date": "2026-12-17",
           "actor": "iran",
@@ -142,13 +142,13 @@
           "duplicate_daily_indicators": []
         }
       ],
-      "weighted_score_7d": -14.25,
-      "pressure_index_7d": 21.5,
+      "weighted_score_7d": -19.35,
+      "pressure_index_7d": 11.3,
       "pressure_level": "low",
-      "trend": "strong_decrease",
+      "trend": "decrease",
       "strongest_contributors": [
         {
-          "event_id": "INFO-000002",
+          "event_id": "INFO-000003",
           "timestamp": "2026-12-17T20:23:16+00:00",
           "date": "2026-12-17",
           "actor": "iran",
@@ -193,7 +193,7 @@
       ]
     },
     "overall": {
-      "pressure_index_7d": 27.5,
+      "pressure_index_7d": 22.4,
       "pressure_level": "low",
       "trend": "stable",
       "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"

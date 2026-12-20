@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-20T10:52:51.136026Z",
-  "source_generated_at": "2026-12-20T08:45:39Z",
+  "generated_at": "2026-12-20T15:10:21.226100Z",
+  "source_generated_at": "2026-12-20T14:53:52Z",
   "source_url": "https://raw.githubusercontent.com/mikloshetzer-sketch/me-security-monitor/main/data/iranstrike.json",
   "source_repository": "mikloshetzer-sketch/me-security-monitor",
   "source_dataset": "data/iranstrike.json",
   "window_days": 90,
   "cleaning_mode": "strict_kinetic_v2",
   "freshness": {
-    "required_today_utc": true,
+    "required_today_utc": false,
     "max_age_hours": 8.0
   },
-  "source_event_count": 2303,
-  "event_count": 287,
-  "rejected_count": 2016,
+  "source_event_count": 2309,
+  "event_count": 288,
+  "rejected_count": 2021,
   "rejection_counts": {
-    "category_not_kinetic": 901,
+    "category_not_kinetic": 904,
     "outside_window": 773,
-    "no_confirmed_action_language": 291,
+    "no_confirmed_action_language": 293,
     "context_or_hypothetical": 33,
     "retrospective_or_aftermath": 14,
     "alert_only": 4
@@ -26,13 +26,13 @@
     "strike": 54,
     "drone": 37,
     "ground": 34,
-    "airstrike": 27,
+    "airstrike": 28,
     "explosion": 14,
     "intercept": 1
   },
   "severity_counts": {
     "medium": 171,
-    "high": 88,
+    "high": 89,
     "low": 25,
     "critical": 3
   },
@@ -42,13 +42,39 @@
     "Unknown actor": 53,
     "Israel": 52,
     "United States": 24,
-    "Saudi Arabia": 15,
+    "Saudi Arabia": 16,
     "Lebanon": 2,
     "Iraq": 1,
     "Jordan": 1,
     "Syria": 1
   },
   "events": [
+    {
+      "event_id": "iranstrike-2euzq8doqvi80",
+      "timestamp": "2026-12-20T10:21:11Z",
+      "event_type": "kinetic",
+      "subtype": "airstrike",
+      "category": "airstrike",
+      "severity": "high",
+      "actor": "sau",
+      "actor_label": "Saudi Arabia",
+      "actor_method": "raw_source.origin",
+      "target_country": "",
+      "location": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "description": "Houthi-controlled SABA reports 80 killed and injured in Saudi airstrikes and missile strikes over 72 hours, including 2 killed at Mokha port in Taiz province",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88668",
+      "source_repository": "mikloshetzer-sketch/me-security-monitor",
+      "source_collection": "events",
+      "validation": {
+        "accepted": true,
+        "reason": "category_action_match",
+        "mode": "strict_kinetic_v2"
+      }
+    },
     {
       "event_id": "iranstrike-3axa53ycnwy00",
       "timestamp": "2026-12-19T14:09:02Z",
