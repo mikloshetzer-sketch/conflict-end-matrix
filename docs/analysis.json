@@ -1,48 +1,41 @@
 {
-  "report_date": "2026-12-21",
-  "created_at": "2026-12-21T15:00:10.287418",
+  "report_date": "2026-12-22",
+  "created_at": "2026-12-22T13:53:27.531787",
   "article_count": 50,
-  "total_score": -41,
-  "conflict_index": -0.82,
+  "total_score": -30,
+  "conflict_index": -0.6,
   "assessment": "mild escalation",
-  "escalation_pressure": -47,
-  "diplomatic_pressure": 6,
-  "net_signal": -41,
+  "escalation_pressure": -39,
+  "diplomatic_pressure": 9,
+  "net_signal": -30,
   "top_drivers": [
     {
       "driver": "war",
       "category": "Military escalation",
-      "count": 20,
+      "count": 18,
       "weight": -1,
-      "impact": -20
+      "impact": -18
     },
     {
       "driver": "attacks",
       "category": "Military escalation",
-      "count": 4,
+      "count": 3,
       "weight": -2,
-      "impact": -8
+      "impact": -6
     },
     {
       "driver": "attack",
       "category": "Military escalation",
-      "count": 4,
+      "count": 3,
       "weight": -2,
-      "impact": -8
+      "impact": -6
     },
     {
-      "driver": "negotiation",
-      "category": "Diplomacy / negotiation",
+      "driver": "strike",
+      "category": "Military escalation",
       "count": 2,
-      "weight": 2,
-      "impact": 4
-    },
-    {
-      "driver": "threat",
-      "category": "Threats / retaliation",
-      "count": 2,
-      "weight": -1,
-      "impact": -2
+      "weight": -2,
+      "impact": -4
     },
     {
       "driver": "talks",
@@ -52,18 +45,11 @@
       "impact": 2
     },
     {
-      "driver": "strikes",
-      "category": "Military escalation",
+      "driver": "negotiation",
+      "category": "Diplomacy / negotiation",
       "count": 1,
-      "weight": -2,
-      "impact": -2
-    },
-    {
-      "driver": "strike",
-      "category": "Military escalation",
-      "count": 1,
-      "weight": -2,
-      "impact": -2
+      "weight": 2,
+      "impact": 2
     },
     {
       "driver": "killed",
@@ -73,7 +59,21 @@
       "impact": -2
     },
     {
-      "driver": "threatens",
+      "driver": "diplomacy",
+      "category": "Diplomacy / negotiation",
+      "count": 1,
+      "weight": 2,
+      "impact": 2
+    },
+    {
+      "driver": "agreement",
+      "category": "Ceasefire / settlement",
+      "count": 1,
+      "weight": 2,
+      "impact": 2
+    },
+    {
+      "driver": "threat",
       "category": "Threats / retaliation",
       "count": 1,
       "weight": -1,
@@ -92,20 +92,26 @@
       "count": 1,
       "weight": -1,
       "impact": -1
+    },
+    {
+      "driver": "deal",
+      "category": "Ceasefire / settlement",
+      "count": 1,
+      "weight": 1,
+      "impact": 1
     }
   ],
   "categories": [
     {
       "category": "Military escalation",
-      "score": -42,
-      "count": 32,
+      "score": -36,
+      "count": 28,
       "keywords": [
         "attack",
         "attacks",
         "drone",
         "drones",
         "strike",
-        "strikes",
         "war"
       ]
     },
@@ -114,17 +120,18 @@
       "score": 6,
       "count": 3,
       "keywords": [
+        "diplomacy",
         "negotiation",
         "talks"
       ]
     },
     {
-      "category": "Threats / retaliation",
-      "score": -3,
-      "count": 3,
+      "category": "Ceasefire / settlement",
+      "score": 3,
+      "count": 2,
       "keywords": [
-        "threat",
-        "threatens"
+        "agreement",
+        "deal"
       ]
     },
     {
@@ -134,37 +141,33 @@
       "keywords": [
         "killed"
       ]
+    },
+    {
+      "category": "Threats / retaliation",
+      "score": -1,
+      "count": 1,
+      "keywords": [
+        "threat"
+      ]
     }
   ],
   "key_signals": [
     {
-      "title": "Israel likely to resume Iran attacks under Eisenkot, security expert warns - The National",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS29yS0w0MS1EZWJIOEhXckV5aDUtY2t3Mzllc2dzRjNMYnhuZFBPYVpFM2YtYVdMRHoxaVNvMURxT19LWUdhQ3Z1UUkxUGNKRVJleUNlRVpFZ3dKRmJta3R0STZOUllNTm81b0lwWEdjNVBEdEZBaHZlVkIyRFAyT1NveFRjSnlieEV5cnJTS184eWJmUnhNLXFwVXRLeVAyQjdHOHkzdDFuVDhPelVBS0FTOS1BVzM5dHU3Z3oxTUY0dy1iMnc?oc=5",
-      "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Wed, 16 Dec 2026 06:14:08 GMT",
-      "score": -5,
-      "tags": [
-        "attack",
-        "attacks",
-        "war"
-      ]
-    },
-    {
-      "title": "As Iran is 'pummeled' by US-Israeli strikes, observers say Tehran's determination appears unwavering - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdk9EMVdMbEltSk80SVFOb05sT3JBdUVqQ0RqWjc2NnVfYm5BbE9CS2JDTzRiZEw1YVpYaHlJcFlFQjk5SVdKNWY1NFh1RXdJSGtrNGUyWC16a3d2cTgyQkNvdTBWdDVRVFBZdlM5X1Jkb0hyaG9tWDMzM0RCR1JnemVKM1dkV1Jva1ZlSnFoSDl0TXY0LWJqUFZzOVhjZTVBaGVFUkRQZ2ttQmRnSTEzdEtPY1NVMVFh0gG-AUFVX3lxTE85dUVPTVI4RmZSTGdrQ0tvVXJxUXZzMWx0VTExZzhwdUtFSEdYM085eTRGT0piS1FFdm9mU1R0OUEyei1DYXllY054YXZINDUybFZMTHJiZFJkRURCMmN3cmhOMWJPUGYxdlBrWnJucEFwa3p4cjItS0NhU0N1TDdteW9BN0JzN001MVBqblZQMVcxNkd6Vm95NzRNUTZDRGJfZHdCeHR3dC0zZWZERHphelpOS3Fobi1WenRSaWc?oc=5",
-      "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Wed, 16 Dec 2026 07:19:08 GMT",
+      "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFJQZ2hsVlFveTMwRWwtWXVxdENuSWlUbkFuUWMyUks3UmQzZW5felJIRHVnZEFTeFRfR0F6SHNURDlkUHJhV2hpbjRfcVlyeTZMMHdJVW1yMXhsMFpSSmlYWFdTaXJFVEd5MTdKcGJJMTJpR2ZHVEJiajI0WUsyX1FSdnFKdHRWTFM1QUJIWEdqWk03TmNzWFB0V2k0cXpEMFZoQVlCUm1FQUR6SnNCSjd3?oc=5",
+      "source": "\"middle east conflict when:7d\" - Google News",
+      "published": "Thu, 17 Dec 2026 10:39:15 GMT",
       "score": -4,
       "tags": [
-        "strike",
-        "strikes"
+        "attack",
+        "attacks"
       ]
     },
     {
-      "title": "Flurry of attacks may mark record day in Middle East conflict - Seatrade Maritime News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR096NzBMdlFXTXhiUTA3MkVVNDNmV1g4NU5rX3FrMnBEckwxSDg3UUdBY2V1SnJhVzZOMUY5X2NLMjhqS0o2ZjNmd25uMHNQcERLb2JMbDZmZExxVURHMWNMX2FSbTJmUk9Tb1VnUUZlT2ZKdGN3WlZxUjJTRFVmYWlqZTA3YkRwOVlUTWpKbGhadGoxNUY0Vkg3YTBMem5vTTg3YVJWVQ?oc=5",
+      "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
       "source": "\"middle east conflict when:7d\" - Google News",
-      "published": "Thu, 17 Dec 2026 14:49:33 GMT",
+      "published": "Mon, 21 Dec 2026 20:26:06 GMT",
       "score": -4,
       "tags": [
         "attack",
@@ -183,36 +186,33 @@
       ]
     },
     {
-      "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFJQZ2hsVlFveTMwRWwtWXVxdENuSWlUbkFuUWMyUks3UmQzZW5felJIRHVnZEFTeFRfR0F6SHNURDlkUHJhV2hpbjRfcVlyeTZMMHdJVW1yMXhsMFpSSmlYWFdTaXJFVEd5MTdKcGJJMTJpR2ZHVEJiajI0WUsyX1FSdnFKdHRWTFM1QUJIWEdqWk03TmNzWFB0V2k0cXpEMFZoQVlCUm1FQUR6SnNCSjd3?oc=5",
-      "source": "\"middle east conflict when:7d\" - Google News",
-      "published": "Thu, 17 Dec 2026 10:39:15 GMT",
-      "score": -4,
-      "tags": [
-        "attack",
-        "attacks"
-      ]
-    },
-    {
-      "title": "Iran threatens US warships as it says blockade-breaking has begun - Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY1prRjNHVy1MZGZwZm9mV2NDU0E4Y05aUk5lVmd3b3hCcFl0Y3lCeF9vdVlXeVlJbkVYT2wySXhreG9zMW9JM0Y1bm16RVdJbGMybE1rSDJpcHVOc2piQXF4Ym5NT3U3NE5MdnFrUmRISFhUaDdFMVZJMjZoVFlkNlRZTGl5bmdLajQzMDNpSFdYdXB3OC05ZG5RWXF1OElYOFpn?oc=5",
-      "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Tue, 15 Dec 2026 09:26:16 GMT",
-      "score": -3,
-      "tags": [
-        "war",
-        "threat",
-        "threatens"
-      ]
-    },
-    {
       "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know? - Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekVGREE3OTVlMkxFZ1RQNlY4OGEzTlR2M0xTMkdSSDEyNFdPN2NaNTR2dlFrVlk2Unh1WGl4T0dLSnFjc3ZOSzNCcmw1dDVTM0V0Zm9NQU1lT0tRMURqM09hb1lUSnhQQWtIaWNLb2R1cEUteUFSb2RRSUxOanRfS3hHQlNrMHJjZENtcjMySThRV3JrUXVJS19iWTQweV8tMWVZWDN2VWhLcXPSAbABQVVfeXFMTUFxZ2wyUm1kdGtPYjIzNFlFbDdWUzVkTDZsVjNCMDR4UXN1UlJJRW4tVEwwbWtZYkJpcjZGdFlSNVNadmk2Ym9JSzhCemtOc1owME9HbGZObXRIdVJlUUZ6aWJMM3ZqdzFLOElSSVhWdURzV2Vfc3NBS1N5N3ZmVGFNNkk0aDhNemFyN3lqUHVQWndaZWFlX05SNUFoaVFka0RMSlBwSUpTLXliTmdYVm8?oc=5",
       "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Mon, 21 Dec 2026 12:14:03 GMT",
+      "published": "Tue, 22 Dec 2026 09:39:21 GMT",
       "score": -2,
       "tags": [
         "killed"
+      ]
+    },
+    {
+      "title": "Netanyahu accuses Eisenkot of blocking Iran strike ordered before he left office - Haaretz",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNYWE1OFVCOExRVUVQV2dhZUtzUFdJU1dySnhUTUlFM3pCeG1WYk91OE43ZjBoYU83dDFvOHBLalRMWW9GdnhyMVgxR2E0QTh4QUQ3VjdBZG0wRTBaSkZ4MHdDYUVDT29UdC13WkJHaDJfR041bklmbzZXTU1nSFVnd2FNcDcydHJoMXNRbXc1emsyNVl5Q0Jwa2dBRkJoVDhHQ1cwODVlUDJMR09mMUo4bG9Pb1RJdXRoYk1ZR3NqZHhVYnFvT2pFRlpmYVQ1SjZkTDZvR3dtYjVVZ2xFWU1mQUlhTVFHejM2OEtKTFlIejcxdEtWbDJGQk1rNVc3Z29wdG1iTDZRNEhMZFVFbXFoLVA3RlgwMk42OXFpSzFpN3I?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Mon, 21 Dec 2026 13:30:00 GMT",
+      "score": -2,
+      "tags": [
+        "strike"
+      ]
+    },
+    {
+      "title": "Yashar dismisses ex-ministers’ ‘lies’ after they claim Eisenkot blocked Iran strike - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbGdTbHhTVFQ5SHpEd1h0RU9lckhXRkZDTEd5SWxZM3FvVFVuOHFQdVBaeTR4LWlkY2N3OV9FdXdUUThOb3Zha19zNDM5aXAzaXVzb1VWbXRfTUpOZ3NGNkhqSTVCaUVEOF9fdmFEN1Q4RFVEc1Z0X09Ic0RwSFdYS3ZvYlo3RTZEd3ZZYTctM0xOQUZmUHhTTXNwVG05ank2NTluc19KVlZBRnEtSEHSAbMBQVVfeXFMT3doUHRpLUswZlZja2VNZ1M5cG05WjdFQks5Qk42SWlIMHlWM3V4OG9UUXN4am9GM29ITzFTaTNJdERfczUtaXBCSDAtbG80WTNxYldkSkU0c2FqVlFoSUxKbWM2RUFkNkMtZEJJRjFJZnR1YWdYWUpGRldkR1MyMS1CUkxOcjZiazFrZU5CQmUwWUdIYXJXN0JfNS12OUl1cG5COHJRY25xWFBnMVhrdGVwVUU?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Wed, 16 Dec 2026 15:35:00 GMT",
+      "score": -2,
+      "tags": [
+        "strike"
       ]
     },
     {
@@ -227,20 +227,20 @@
       ]
     },
     {
+      "title": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "score": 2,
+      "tags": [
+        "diplomacy"
+      ]
+    },
+    {
       "title": "Iran says no serious negotiation process with US underway - Reuters",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnBrZ0pFV2ZPbWlYNkxlRklBMkdJc0NaX1JObFo2VVlhUzdUY2Z2cG5jTl82NzhKYW1HaThNV0xXdEpqcVZHTTZtOFJleDRDTGtYaGFDZFhCT0NQbGFIbnFWZDNsaXM1Z2RIeHE1NUdqYUp5eENSTVpTQ294VXFkd1RGOXo5cm9SbUIxeXVWOXpfVERhMGUyNUNHUUZsWkhROGFkbl96UzhoQXJRaExkdA?oc=5",
       "source": "\"iran israel usa war when:7d\" - Google News",
       "published": "Thu, 17 Dec 2026 20:23:16 GMT",
-      "score": 2,
-      "tags": [
-        "negotiation"
-      ]
-    },
-    {
-      "title": "Iran says there is no serious negotiation process with US underway - The Times of Israel",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNczM0YjBkeVNGZmdYWFIxYURRZ0hlMDAtQ2VBS005dkFuYjRSQkJyaGxOOFZQemhibm5uZ1NpZDlSZ0hPNXUwNHBNR25pVjFXaktpOFZfQkNpVFhVQWs2WUpRUjZiT1p5YlVJYlBVVFZsWTdZcVRhM1FiTXJoME5sZWg3Z3p3cEMzWVEzNTB6eFpXSWpIYnlscU53N1QydkdMZUQzekFhdDB4NU4wZkZCeEp3?oc=5",
-      "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Thu, 17 Dec 2026 21:09:59 GMT",
       "score": 2,
       "tags": [
         "negotiation"
@@ -265,11 +265,21 @@
       "tags": [
         "war"
       ]
+    },
+    {
+      "title": "In Iran, war and U.S. sanctions lead to medicine shortages - NPR",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblRBcFVjblZyUDhQZ3VLSEV3Y1czUnlOeDRMYUlzdTdNNXJ6dF9fUF9RTEpQcUdHLVZKWUQxamRydGZwTTQzNWUxWTlFZDBmckFVRDVnZS01aDRZbVZjaWc4cGl2Qk1GMW1Makd2alVIYXVGYlMtcHdlSXlUWWNvdHA2TDBCQjZHcVRYVzF1SWFGNDlWTWNtMU5iSmVWYlFVcXBV?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Mon, 21 Dec 2026 22:01:45 GMT",
+      "score": -1,
+      "tags": [
+        "war"
+      ]
     }
   ],
   "integrity": {
     "driver_net_equals_total_score": true,
-    "driver_net": -41,
-    "source_total_score": -41
+    "driver_net": -30,
+    "source_total_score": -30
   }
 }
