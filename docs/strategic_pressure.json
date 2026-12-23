@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:35:27.782527+00:00",
+  "generated_at": "2026-12-23T16:26:23.781885+00:00",
   "model": "strategic_pressure_v1_2",
   "description": "Explainable strategic pressure layer for the United States-Iran conflict.",
   "scoring_formula": "final_event_score = existing_operational_component + strategic_modifier",
@@ -18,29 +18,29 @@
     "strategic_indicators": "data/strategic/strategic_indicators.json"
   },
   "statistics": {
-    "non_kinetic_events_loaded": 769,
-    "kinetic_events_loaded": 292,
-    "unique_events_scanned": 1047,
-    "strategic_evidence_contributions": 391,
+    "non_kinetic_events_loaded": 771,
+    "kinetic_events_loaded": 297,
+    "unique_events_scanned": 1054,
+    "strategic_evidence_contributions": 395,
     "evidence_contributions_by_actor": {
-      "usa": 136,
-      "iran": 255
+      "usa": 138,
+      "iran": 257
     },
     "scored_contributions_by_actor": {
-      "usa": 98,
-      "iran": 139
+      "usa": 99,
+      "iran": 140
     },
     "suppressed_duplicates_by_actor": {
-      "usa": 38,
-      "iran": 116
+      "usa": 39,
+      "iran": 117
     },
     "contributions_by_source_layer": {
-      "non_kinetic": 385,
+      "non_kinetic": 389,
       "kinetic": 6
     },
     "evidence_indicator_counts": {
-      "iran:negotiation": 244,
-      "usa:negotiation": 112,
+      "iran:negotiation": 246,
+      "usa:negotiation": 114,
       "usa:presidential_warning": 15,
       "iran:hormuz_threat": 9,
       "usa:ceasefire_support": 9,
@@ -51,8 +51,8 @@
       "iran:strike_preparation": 1
     },
     "scored_indicator_counts": {
-      "iran:negotiation": 128,
-      "usa:negotiation": 78,
+      "iran:negotiation": 129,
+      "usa:negotiation": 79,
       "usa:presidential_warning": 15,
       "iran:hormuz_threat": 9,
       "usa:ceasefire_support": 5,
@@ -63,141 +63,315 @@
       "iran:strike_preparation": 1
     },
     "skipped_without_timestamp": 0,
-    "skipped_current_utc_day": 1,
-    "history_day_count": 287
+    "skipped_current_utc_day": 3,
+    "history_day_count": 288
   },
   "configuration_warnings": [],
   "status": "ok",
-  "latest_complete_utc_day": "2026-12-21",
+  "latest_complete_utc_day": "2026-12-22",
   "current": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "calculation_mode": "live",
     "usa": {
-      "raw_score": 0.0,
+      "raw_score": -6.0,
       "positive_score": 0.0,
-      "negative_score": 0.0,
-      "event_count": 0,
-      "scored_event_count": 0,
-      "evidence_event_count": 0,
-      "suppressed_duplicate_count": 0,
-      "increase_event_count": 0,
-      "decrease_event_count": 0,
-      "contributors": [],
-      "weighted_score_7d": 0.0,
-      "pressure_index_7d": 50.0,
-      "pressure_level": "balanced",
-      "trend": "increase",
-      "strongest_contributors": []
-    },
-    "iran": {
-      "raw_score": 7.0,
-      "positive_score": 7.0,
-      "negative_score": 0.0,
-      "event_count": 1,
+      "negative_score": -6.0,
+      "event_count": 2,
       "scored_event_count": 1,
-      "evidence_event_count": 1,
-      "suppressed_duplicate_count": 0,
-      "increase_event_count": 1,
-      "decrease_event_count": 0,
+      "evidence_event_count": 2,
+      "suppressed_duplicate_count": 1,
+      "increase_event_count": 0,
+      "decrease_event_count": 1,
       "contributors": [
         {
-          "event_id": "iranstrike-7jkcxl4qxws0",
-          "timestamp": "2026-12-21T22:01:09+00:00",
-          "date": "2026-12-21",
-          "actor": "iran",
-          "bilateral_event": false,
-          "title": "Iran launches ballistic missiles and drones at U.S. military bases in Kuwait; alerts sounded",
-          "source_layer": "kinetic",
-          "event_type": "kinetic",
-          "event_direction": "escalation",
-          "operational_component": 1.0,
-          "strategic_modifier": 6.0,
+          "event_id": "INFO-000001",
+          "timestamp": "2026-12-22T16:24:44+00:00",
+          "date": "2026-12-22",
+          "actor": "usa",
+          "bilateral_event": true,
+          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "source_layer": "non_kinetic",
+          "event_type": "diplomatic",
+          "event_direction": "mixed",
+          "operational_component": 0.0,
+          "strategic_modifier": -6.0,
           "context_multiplier": 1.0,
-          "original_final_score": 7.0,
-          "final_score": 7.0,
+          "original_final_score": -6.0,
+          "final_score": -6.0,
           "duplicate_indicator_evidence": false,
           "daily_score_suppressed": false,
           "suppression_reason": null,
-          "primary_daily_indicator": "missile_test",
+          "primary_daily_indicator": "negotiation",
           "indicators": [
             {
-              "id": "missile_test",
-              "name": "Missile test",
-              "score": 6.0,
-              "direction": "increase",
+              "id": "negotiation",
+              "name": "Negotiation",
+              "score": -6.0,
+              "direction": "decrease",
               "interest": {
-                "id": "missile_capability",
-                "name": "Missile capability",
-                "weight": 9.0
+                "id": "avoid_full_scale_war",
+                "name": "Avoid full-scale regional war",
+                "weight": 10.0
               },
-              "recognition_rule_count": 1
+              "recognition_rule_count": 2
             }
           ],
-          "reason": "Iran: Missile test. Operational component: +1.00; strategic modifier: +6.00; final contribution before daily deduplication: +7.00. Event: Iran launches ballistic missiles and drones at U.S. military bases in Kuwait; alerts sounded",
-          "source": "",
-          "link": "https://t.me/CIG_telegram/88742",
-          "existing_event_score": 0.0,
+          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "source": "\"iran israel usa war when:7d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbk9lSEVVSVgzdUtVQ2NQTC1kMVVTOXE2T2gtWjFXQjNFNEZ4cE1QMHJZV1RiSEhhb01aeDZkUzlROHFUdXBGT1FHb3NqZ2lNRXJ4T2FSeVhSMlFidXZLMVAtSFVZU3F6UXJSLVozN3FBSFRsaW5PRDVsSUpCd1IwTlNjOFBxbWkxemdpMnF0Vi1qMUtuMnlKdW45OG5WcmhXUnk0aGNCVVFMMDlrdW9CMmxvQl95N2tjTUJTSnJHenB1dWxUNnlhM1ZB?oc=5",
+          "existing_event_score": 2.0,
           "existing_direction_score": 0.0,
           "winning_daily_indicators": [
-            "missile_test"
+            "negotiation"
+          ],
+          "duplicate_daily_indicators": []
+        },
+        {
+          "event_id": "INFO-000002",
+          "timestamp": "2026-12-22T14:43:00+00:00",
+          "date": "2026-12-22",
+          "actor": "usa",
+          "bilateral_event": true,
+          "title": "US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
+          "source_layer": "non_kinetic",
+          "event_type": "ceasefire",
+          "event_direction": "mixed",
+          "operational_component": 0.0,
+          "strategic_modifier": -6.0,
+          "context_multiplier": 1.0,
+          "original_final_score": -6.0,
+          "final_score": 0.0,
+          "duplicate_indicator_evidence": true,
+          "daily_score_suppressed": true,
+          "suppression_reason": "Another event was selected as the strongest evidence for the same actor, UTC date and strategic indicator.",
+          "primary_daily_indicator": null,
+          "indicators": [
+            {
+              "id": "negotiation",
+              "name": "Negotiation",
+              "score": -6.0,
+              "direction": "decrease",
+              "interest": {
+                "id": "avoid_full_scale_war",
+                "name": "Avoid full-scale regional war",
+                "weight": 10.0
+              },
+              "recognition_rule_count": 2
+            }
+          ],
+          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
+          "source": "\"middle east conflict when:7d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUnpOd3Rsc1o2U09UeV8zd1JnU0tySU5PcERETUZtNFFOMWZDLUhLMENEalNLWWhaSDY3TXZVZHN2em9sbnJWeFotNktsc0t3QVRGYzExeDdFRGdBa2pXczFzRjNTNmduaXRyNGNuajR3T05WWE4wUDBHY0tBQUcyLWNyaw?oc=5",
+          "existing_event_score": 0.0,
+          "existing_direction_score": 0.0,
+          "winning_daily_indicators": [],
+          "duplicate_daily_indicators": [
+            "negotiation"
+          ]
+        }
+      ],
+      "weighted_score_7d": -6.0,
+      "pressure_index_7d": 38.0,
+      "pressure_level": "reduced",
+      "trend": "strong_decrease",
+      "strongest_contributors": [
+        {
+          "event_id": "INFO-000001",
+          "timestamp": "2026-12-22T16:24:44+00:00",
+          "date": "2026-12-22",
+          "actor": "usa",
+          "bilateral_event": true,
+          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "source_layer": "non_kinetic",
+          "event_type": "diplomatic",
+          "event_direction": "mixed",
+          "operational_component": 0.0,
+          "strategic_modifier": -6.0,
+          "context_multiplier": 1.0,
+          "original_final_score": -6.0,
+          "final_score": -6.0,
+          "duplicate_indicator_evidence": false,
+          "daily_score_suppressed": false,
+          "suppression_reason": null,
+          "primary_daily_indicator": "negotiation",
+          "indicators": [
+            {
+              "id": "negotiation",
+              "name": "Negotiation",
+              "score": -6.0,
+              "direction": "decrease",
+              "interest": {
+                "id": "avoid_full_scale_war",
+                "name": "Avoid full-scale regional war",
+                "weight": 10.0
+              },
+              "recognition_rule_count": 2
+            }
+          ],
+          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "source": "\"iran israel usa war when:7d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbk9lSEVVSVgzdUtVQ2NQTC1kMVVTOXE2T2gtWjFXQjNFNEZ4cE1QMHJZV1RiSEhhb01aeDZkUzlROHFUdXBGT1FHb3NqZ2lNRXJ4T2FSeVhSMlFidXZLMVAtSFVZU3F6UXJSLVozN3FBSFRsaW5PRDVsSUpCd1IwTlNjOFBxbWkxemdpMnF0Vi1qMUtuMnlKdW45OG5WcmhXUnk0aGNCVVFMMDlrdW9CMmxvQl95N2tjTUJTSnJHenB1dWxUNnlhM1ZB?oc=5",
+          "existing_event_score": 2.0,
+          "existing_direction_score": 0.0,
+          "winning_daily_indicators": [
+            "negotiation"
           ],
           "duplicate_daily_indicators": []
         }
-      ],
-      "weighted_score_7d": 3.1,
-      "pressure_index_7d": 56.2,
-      "pressure_level": "elevated",
-      "trend": "strong_increase",
-      "strongest_contributors": [
+      ]
+    },
+    "iran": {
+      "raw_score": -6.0,
+      "positive_score": 0.0,
+      "negative_score": -6.0,
+      "event_count": 2,
+      "scored_event_count": 1,
+      "evidence_event_count": 2,
+      "suppressed_duplicate_count": 1,
+      "increase_event_count": 0,
+      "decrease_event_count": 1,
+      "contributors": [
         {
-          "event_id": "iranstrike-7jkcxl4qxws0",
-          "timestamp": "2026-12-21T22:01:09+00:00",
-          "date": "2026-12-21",
+          "event_id": "INFO-000001",
+          "timestamp": "2026-12-22T16:24:44+00:00",
+          "date": "2026-12-22",
           "actor": "iran",
-          "bilateral_event": false,
-          "title": "Iran launches ballistic missiles and drones at U.S. military bases in Kuwait; alerts sounded",
-          "source_layer": "kinetic",
-          "event_type": "kinetic",
-          "event_direction": "escalation",
-          "operational_component": 1.0,
-          "strategic_modifier": 6.0,
+          "bilateral_event": true,
+          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "source_layer": "non_kinetic",
+          "event_type": "diplomatic",
+          "event_direction": "mixed",
+          "operational_component": 0.0,
+          "strategic_modifier": -6.0,
           "context_multiplier": 1.0,
-          "original_final_score": 7.0,
-          "final_score": 7.0,
+          "original_final_score": -6.0,
+          "final_score": -6.0,
           "duplicate_indicator_evidence": false,
           "daily_score_suppressed": false,
           "suppression_reason": null,
-          "primary_daily_indicator": "missile_test",
+          "primary_daily_indicator": "negotiation",
           "indicators": [
             {
-              "id": "missile_test",
-              "name": "Missile test",
-              "score": 6.0,
-              "direction": "increase",
+              "id": "negotiation",
+              "name": "Negotiation",
+              "score": -6.0,
+              "direction": "decrease",
               "interest": {
-                "id": "missile_capability",
-                "name": "Missile capability",
-                "weight": 9.0
+                "id": "avoid_regime_destroying_war",
+                "name": "Avoid regime-destroying war",
+                "weight": 10.0
               },
-              "recognition_rule_count": 1
+              "recognition_rule_count": 2
             }
           ],
-          "reason": "Iran: Missile test. Operational component: +1.00; strategic modifier: +6.00; final contribution before daily deduplication: +7.00. Event: Iran launches ballistic missiles and drones at U.S. military bases in Kuwait; alerts sounded",
-          "source": "",
-          "link": "https://t.me/CIG_telegram/88742",
-          "existing_event_score": 0.0,
+          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "source": "\"iran israel usa war when:7d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbk9lSEVVSVgzdUtVQ2NQTC1kMVVTOXE2T2gtWjFXQjNFNEZ4cE1QMHJZV1RiSEhhb01aeDZkUzlROHFUdXBGT1FHb3NqZ2lNRXJ4T2FSeVhSMlFidXZLMVAtSFVZU3F6UXJSLVozN3FBSFRsaW5PRDVsSUpCd1IwTlNjOFBxbWkxemdpMnF0Vi1qMUtuMnlKdW45OG5WcmhXUnk0aGNCVVFMMDlrdW9CMmxvQl95N2tjTUJTSnJHenB1dWxUNnlhM1ZB?oc=5",
+          "existing_event_score": 2.0,
           "existing_direction_score": 0.0,
           "winning_daily_indicators": [
-            "missile_test"
+            "negotiation"
+          ],
+          "duplicate_daily_indicators": []
+        },
+        {
+          "event_id": "INFO-000002",
+          "timestamp": "2026-12-22T14:43:00+00:00",
+          "date": "2026-12-22",
+          "actor": "iran",
+          "bilateral_event": true,
+          "title": "US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
+          "source_layer": "non_kinetic",
+          "event_type": "ceasefire",
+          "event_direction": "mixed",
+          "operational_component": 0.0,
+          "strategic_modifier": -6.0,
+          "context_multiplier": 1.0,
+          "original_final_score": -6.0,
+          "final_score": 0.0,
+          "duplicate_indicator_evidence": true,
+          "daily_score_suppressed": true,
+          "suppression_reason": "Another event was selected as the strongest evidence for the same actor, UTC date and strategic indicator.",
+          "primary_daily_indicator": null,
+          "indicators": [
+            {
+              "id": "negotiation",
+              "name": "Negotiation",
+              "score": -6.0,
+              "direction": "decrease",
+              "interest": {
+                "id": "avoid_regime_destroying_war",
+                "name": "Avoid regime-destroying war",
+                "weight": 10.0
+              },
+              "recognition_rule_count": 2
+            }
+          ],
+          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
+          "source": "\"middle east conflict when:7d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUnpOd3Rsc1o2U09UeV8zd1JnU0tySU5PcERETUZtNFFOMWZDLUhLMENEalNLWWhaSDY3TXZVZHN2em9sbnJWeFotNktsc0t3QVRGYzExeDdFRGdBa2pXczFzRjNTNmduaXRyNGNuajR3T05WWE4wUDBHY0tBQUcyLWNyaw?oc=5",
+          "existing_event_score": 0.0,
+          "existing_direction_score": 0.0,
+          "winning_daily_indicators": [],
+          "duplicate_daily_indicators": [
+            "negotiation"
+          ]
+        }
+      ],
+      "weighted_score_7d": -2.45,
+      "pressure_index_7d": 45.1,
+      "pressure_level": "balanced",
+      "trend": "strong_decrease",
+      "strongest_contributors": [
+        {
+          "event_id": "INFO-000001",
+          "timestamp": "2026-12-22T16:24:44+00:00",
+          "date": "2026-12-22",
+          "actor": "iran",
+          "bilateral_event": true,
+          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "source_layer": "non_kinetic",
+          "event_type": "diplomatic",
+          "event_direction": "mixed",
+          "operational_component": 0.0,
+          "strategic_modifier": -6.0,
+          "context_multiplier": 1.0,
+          "original_final_score": -6.0,
+          "final_score": -6.0,
+          "duplicate_indicator_evidence": false,
+          "daily_score_suppressed": false,
+          "suppression_reason": null,
+          "primary_daily_indicator": "negotiation",
+          "indicators": [
+            {
+              "id": "negotiation",
+              "name": "Negotiation",
+              "score": -6.0,
+              "direction": "decrease",
+              "interest": {
+                "id": "avoid_regime_destroying_war",
+                "name": "Avoid regime-destroying war",
+                "weight": 10.0
+              },
+              "recognition_rule_count": 2
+            }
+          ],
+          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "source": "\"iran israel usa war when:7d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbk9lSEVVSVgzdUtVQ2NQTC1kMVVTOXE2T2gtWjFXQjNFNEZ4cE1QMHJZV1RiSEhhb01aeDZkUzlROHFUdXBGT1FHb3NqZ2lNRXJ4T2FSeVhSMlFidXZLMVAtSFVZU3F6UXJSLVozN3FBSFRsaW5PRDVsSUpCd1IwTlNjOFBxbWkxemdpMnF0Vi1qMUtuMnlKdW45OG5WcmhXUnk0aGNCVVFMMDlrdW9CMmxvQl95N2tjTUJTSnJHenB1dWxUNnlhM1ZB?oc=5",
+          "existing_event_score": 2.0,
+          "existing_direction_score": 0.0,
+          "winning_daily_indicators": [
+            "negotiation"
           ],
           "duplicate_daily_indicators": []
         }
       ]
     },
     "overall": {
-      "pressure_index_7d": 53.1,
-      "pressure_level": "balanced",
-      "trend": "strong_increase",
+      "pressure_index_7d": 41.55,
+      "pressure_level": "reduced",
+      "trend": "strong_decrease",
       "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
     }
   }
