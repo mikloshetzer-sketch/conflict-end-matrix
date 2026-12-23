@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-22T16:35:27.037245Z",
-  "source_generated_at": "2026-12-22T15:53:54Z",
+  "generated_at": "2026-12-23T12:22:34.820083Z",
+  "source_generated_at": "2026-12-23T07:55:06Z",
   "source_url": "https://raw.githubusercontent.com/mikloshetzer-sketch/me-security-monitor/main/data/iranstrike.json",
   "source_repository": "mikloshetzer-sketch/me-security-monitor",
   "source_dataset": "data/iranstrike.json",
   "window_days": 90,
   "cleaning_mode": "strict_kinetic_v2",
   "freshness": {
-    "required_today_utc": false,
+    "required_today_utc": true,
     "max_age_hours": 8.0
   },
-  "source_event_count": 2328,
-  "event_count": 292,
-  "rejected_count": 2036,
+  "source_event_count": 2331,
+  "event_count": 294,
+  "rejected_count": 2037,
   "rejection_counts": {
-    "category_not_kinetic": 913,
+    "category_not_kinetic": 914,
     "outside_window": 777,
     "no_confirmed_action_language": 295,
     "context_or_hypothetical": 33,
@@ -23,25 +23,25 @@
   },
   "category_counts": {
     "missile": 121,
-    "strike": 53,
+    "strike": 54,
     "drone": 40,
     "ground": 34,
     "airstrike": 28,
-    "explosion": 15,
+    "explosion": 16,
     "intercept": 1
   },
   "severity_counts": {
-    "medium": 174,
+    "medium": 175,
     "high": 89,
-    "low": 26,
+    "low": 27,
     "critical": 3
   },
   "actor_counts": {
     "Yemen": 84,
     "Iran": 55,
     "Unknown actor": 55,
-    "Israel": 51,
-    "United States": 26,
+    "Israel": 52,
+    "United States": 27,
     "Saudi Arabia": 16,
     "Lebanon": 2,
     "Iraq": 1,
@@ -49,6 +49,58 @@
     "Syria": 1
   },
   "events": [
+    {
+      "event_id": "iranstrike-mmvkwxo6jao0",
+      "timestamp": "2026-12-22T21:17:58Z",
+      "event_type": "kinetic",
+      "subtype": "strike",
+      "category": "strike",
+      "severity": "medium",
+      "actor": "usa",
+      "actor_label": "United States",
+      "actor_method": "raw_source.origin",
+      "target_country": "Iran",
+      "location": "Iran",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "description": "US military announces it attacked and disabled a merchant ship in the Gulf of Oman that attempted to break the naval blockade on Iran",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66946",
+      "source_repository": "mikloshetzer-sketch/me-security-monitor",
+      "source_collection": "events",
+      "validation": {
+        "accepted": true,
+        "reason": "category_action_match",
+        "mode": "strict_kinetic_v2"
+      }
+    },
+    {
+      "event_id": "iranstrike-q0in87tpiww0",
+      "timestamp": "2026-12-22T18:43:04Z",
+      "event_type": "kinetic",
+      "subtype": "explosion",
+      "category": "explosion",
+      "severity": "low",
+      "actor": "isr",
+      "actor_label": "Israel",
+      "actor_method": "raw_source.origin",
+      "target_country": "",
+      "location": "",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "description": "IDF activity announced to cause explosions heard in central upper Galilee, northern Golan Heights, Hula Valley, Ramim ridge and western Galilee",
+      "source_name": "idkunim_il",
+      "source_url": "https://t.me/idkunim_il/66942",
+      "source_repository": "mikloshetzer-sketch/me-security-monitor",
+      "source_collection": "events",
+      "validation": {
+        "accepted": true,
+        "reason": "category_action_match",
+        "mode": "strict_kinetic_v2"
+      }
+    },
     {
       "event_id": "iranstrike-x1q2v4mxeb40",
       "timestamp": "2026-12-22T06:30:22Z",
