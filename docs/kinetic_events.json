@@ -1,34 +1,33 @@
 {
-  "generated_at": "2026-12-23T16:26:22.930861Z",
-  "source_generated_at": "2026-12-23T15:48:22Z",
+  "generated_at": "2026-12-24T12:31:58.315260Z",
+  "source_generated_at": "2026-12-24T08:53:36Z",
   "source_url": "https://raw.githubusercontent.com/mikloshetzer-sketch/me-security-monitor/main/data/iranstrike.json",
   "source_repository": "mikloshetzer-sketch/me-security-monitor",
   "source_dataset": "data/iranstrike.json",
   "window_days": 90,
   "cleaning_mode": "strict_kinetic_v2",
   "freshness": {
-    "required_today_utc": false,
+    "required_today_utc": true,
     "max_age_hours": 8.0
   },
-  "source_event_count": 2338,
+  "source_event_count": 2345,
   "event_count": 297,
-  "rejected_count": 2041,
+  "rejected_count": 2048,
   "rejection_counts": {
-    "category_not_kinetic": 917,
-    "outside_window": 777,
-    "no_confirmed_action_language": 295,
+    "category_not_kinetic": 920,
+    "outside_window": 780,
+    "no_confirmed_action_language": 296,
     "context_or_hypothetical": 34,
     "retrospective_or_aftermath": 14,
     "alert_only": 4
   },
   "category_counts": {
     "missile": 122,
-    "strike": 55,
-    "drone": 40,
-    "ground": 34,
+    "strike": 58,
+    "drone": 39,
+    "ground": 33,
     "airstrike": 29,
-    "explosion": 16,
-    "intercept": 1
+    "explosion": 16
   },
   "severity_counts": {
     "medium": 178,
@@ -37,10 +36,10 @@
     "critical": 3
   },
   "actor_counts": {
-    "Yemen": 84,
-    "Unknown actor": 56,
-    "Iran": 55,
-    "Israel": 54,
+    "Yemen": 83,
+    "Unknown actor": 57,
+    "Iran": 56,
+    "Israel": 53,
     "United States": 27,
     "Saudi Arabia": 16,
     "Lebanon": 2,
@@ -49,6 +48,58 @@
     "Syria": 1
   },
   "events": [
+    {
+      "event_id": "iranstrike-83ao0x6u0bc0",
+      "timestamp": "2026-12-24T08:31:23Z",
+      "event_type": "kinetic",
+      "subtype": "strike",
+      "category": "strike",
+      "severity": "medium",
+      "actor": "isr",
+      "actor_label": "Israel",
+      "actor_method": "raw_source.origin",
+      "target_country": "Lebanon",
+      "location": "Nabatieh",
+      "latitude": 33.3772,
+      "longitude": 35.4838,
+      "map_visualizable": true,
+      "description": "Israeli fighter jets carry out a series of strikes in Nabatieh al-Fawqa and Kfar Tebnit in southern Lebanon",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135816",
+      "source_repository": "mikloshetzer-sketch/me-security-monitor",
+      "source_collection": "events",
+      "validation": {
+        "accepted": true,
+        "reason": "category_action_match",
+        "mode": "strict_kinetic_v2"
+      }
+    },
+    {
+      "event_id": "iranstrike-1m250bsihdxc0",
+      "timestamp": "2026-12-23T17:36:09Z",
+      "event_type": "kinetic",
+      "subtype": "strike",
+      "category": "strike",
+      "severity": "medium",
+      "actor": "unknown",
+      "actor_label": "Unknown actor",
+      "actor_method": "normalized.attacker",
+      "target_country": "Iraq",
+      "location": "Iraq",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "description": "Strike in Iraq the previous day killed 4, including a senior Kata'ib Hezbollah Iraq commander and two Iranian advisers, per militia announcement",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135793",
+      "source_repository": "mikloshetzer-sketch/me-security-monitor",
+      "source_collection": "events",
+      "validation": {
+        "accepted": true,
+        "reason": "category_action_match",
+        "mode": "strict_kinetic_v2"
+      }
+    },
     {
       "event_id": "iranstrike-46t4rp03chi0",
       "timestamp": "2026-12-23T12:38:57Z",
@@ -223,6 +274,32 @@
       "description": "Explosions reported in Basra, Iraq, attributed to launches toward Kuwait",
       "source_name": "abualiexpress",
       "source_url": "https://t.me/abualiexpress/135692",
+      "source_repository": "mikloshetzer-sketch/me-security-monitor",
+      "source_collection": "events",
+      "validation": {
+        "accepted": true,
+        "reason": "category_action_match",
+        "mode": "strict_kinetic_v2"
+      }
+    },
+    {
+      "event_id": "iranstrike-16h67pxy3n1c0",
+      "timestamp": "2026-12-22T00:00:00Z",
+      "event_type": "kinetic",
+      "subtype": "strike",
+      "category": "strike",
+      "severity": "high",
+      "actor": "irn",
+      "actor_label": "Iran",
+      "actor_method": "raw_source.origin",
+      "target_country": "Iraq",
+      "location": "Iraq",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "description": "Iran struck multiple commercial vessels on 22 December, including LNG carriers GASLOG GREECE and AL-SHAMAL and several tankers and cargo ships in the Gulf of Oman and Strait of Hormuz, plus vessels off the coast of Iraq (OPHELIA I warned, TRIDENT 9 allegedly struck)",
+      "source_name": "CIG_telegram",
+      "source_url": "https://t.me/CIG_telegram/88826",
       "source_repository": "mikloshetzer-sketch/me-security-monitor",
       "source_collection": "events",
       "validation": {
@@ -7690,84 +7767,6 @@
       "validation": {
         "accepted": true,
         "reason": "category_action_match",
-        "mode": "strict_kinetic_v2"
-      }
-    },
-    {
-      "event_id": "iranstrike-wc5ru6j2k3k0",
-      "timestamp": "2026-09-25T11:38:32Z",
-      "event_type": "kinetic",
-      "subtype": "intercept",
-      "category": "intercept",
-      "severity": "medium",
-      "actor": "isr",
-      "actor_label": "Israel",
-      "actor_method": "raw_source.origin",
-      "target_country": "Lebanon",
-      "location": "Lebanon",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "description": "IDF intercepts suspected aerial target identified in southern Lebanon where IDF forces operate",
-      "source_name": "idkunim_il",
-      "source_url": "https://t.me/idkunim_il/63811",
-      "source_repository": "mikloshetzer-sketch/me-security-monitor",
-      "source_collection": "events",
-      "validation": {
-        "accepted": true,
-        "reason": "category_action_match",
-        "mode": "strict_kinetic_v2"
-      }
-    },
-    {
-      "event_id": "iranstrike-11id3m5m49nk0",
-      "timestamp": "2026-09-25T11:34:01Z",
-      "event_type": "kinetic",
-      "subtype": "drone",
-      "category": "drone",
-      "severity": "medium",
-      "actor": "isr",
-      "actor_label": "Israel",
-      "actor_method": "raw_source.origin",
-      "target_country": "Palestinian territories",
-      "location": "Khan Younis",
-      "latitude": 31.3462,
-      "longitude": 34.3063,
-      "map_visualizable": true,
-      "description": "Israeli drone strike in Khan Younis kills one Palestinian, body arrived in fragments to hospital",
-      "source_name": "abualiexpress",
-      "source_url": "https://t.me/abualiexpress/130790",
-      "source_repository": "mikloshetzer-sketch/me-security-monitor",
-      "source_collection": "events",
-      "validation": {
-        "accepted": true,
-        "reason": "category_action_match",
-        "mode": "strict_kinetic_v2"
-      }
-    },
-    {
-      "event_id": "iranstrike-3kwte8r80q000",
-      "timestamp": "2026-09-24T21:11:22Z",
-      "event_type": "kinetic",
-      "subtype": "ground",
-      "category": "ground",
-      "severity": "high",
-      "actor": "yem",
-      "actor_label": "Yemen",
-      "actor_method": "raw_source.origin",
-      "target_country": "",
-      "location": "",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "description": "Houthi attack damages Yanbu oil terminal in Saudi Arabia; France announces deployment of troops, radars, and air defense systems to protect the facility",
-      "source_name": "CIG_telegram",
-      "source_url": "https://t.me/CIG_telegram/84449",
-      "source_repository": "mikloshetzer-sketch/me-security-monitor",
-      "source_collection": "events",
-      "validation": {
-        "accepted": true,
-        "reason": "general_action_match",
         "mode": "strict_kinetic_v2"
       }
     }
