@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-23T13:35:45.108492+00:00",
+  "generated_at": "2026-12-24T13:41:22.452107+00:00",
   "analysis_model": "conflict_analysis_v1_2",
   "analysis_period": {
-    "raw_common_start": "2026-09-24T21:11:22Z",
-    "daily_analysis_start": "2026-09-25T00:00:00Z",
-    "end": "2026-12-22T21:17:58Z",
-    "raw_common_start_date": "2026-09-24",
-    "daily_analysis_start_date": "2026-09-25",
-    "end_date": "2026-12-22",
+    "raw_common_start": "2026-09-25T19:11:23Z",
+    "daily_analysis_start": "2026-09-26T00:00:00Z",
+    "end": "2026-12-24T08:31:23Z",
+    "raw_common_start_date": "2026-09-25",
+    "daily_analysis_start_date": "2026-09-26",
+    "end_date": "2026-12-24",
     "basis": "Lag analysis starts at the first valid kinetic event. Daily MAI/DDI/Gap starts at the first complete UTC day."
   },
   "inputs": {
-    "event_timeline_generated_at": "2026-12-23T11:45:51.011906+00:00",
+    "event_timeline_generated_at": "2026-12-24T11:52:22.314898+00:00",
     "event_timeline_direction_model": "context_direction_v3_2",
-    "kinetic_generated_at": "2026-12-23T12:22:34.820083Z",
+    "kinetic_generated_at": "2026-12-24T12:31:58.315260Z",
     "kinetic_cleaning_mode": "strict_kinetic_v2",
-    "diplomatic_events_total_history": 769,
-    "diplomatic_events_in_common_period": 169,
-    "diplomatic_events_in_daily_period": 169,
-    "military_events_total_history": 294,
-    "military_events_in_common_period": 294,
-    "military_events_in_daily_period": 293
+    "diplomatic_events_total_history": 771,
+    "diplomatic_events_in_common_period": 167,
+    "diplomatic_events_in_daily_period": 167,
+    "military_events_total_history": 297,
+    "military_events_in_common_period": 297,
+    "military_events_in_daily_period": 296
   },
   "methodology": {
     "military_activity_index": {
@@ -59,14 +59,14 @@
     }
   },
   "latest": {
-    "date": "2026-12-22",
-    "military_activity_index": 40.4,
-    "military_change_vs_7d_pct": -22.4,
+    "date": "2026-12-24",
+    "military_activity_index": 22.2,
+    "military_change_vs_7d_pct": -73.1,
     "diplomatic_direction_index": 0.0,
     "diplomacy_military_gap": {
-      "divergence_score": -22.4,
-      "strength": 22.4,
-      "level": "LOW",
+      "divergence_score": -73.1,
+      "strength": 73.1,
+      "level": "HIGH",
       "pattern": "MIXED / LIMITED DIVERGENCE"
     },
     "interpretation": {
@@ -77,33 +77,6 @@
     }
   },
   "daily": [
-    {
-      "date": "2026-09-25",
-      "diplomatic": {
-        "event_count": 4,
-        "direction_index": 0.0,
-        "mean_direction_score": 0.0,
-        "positive_signal_score": 0.0,
-        "negative_signal_score": 0.0,
-        "escalation_count": 0,
-        "deescalation_count": 0,
-        "mixed_count": 4
-      },
-      "military": {
-        "event_count": 3,
-        "weighted_score": 9.25,
-        "activity_index": 49.4,
-        "previous_7d_average_weighted_score": 9.25,
-        "change_vs_previous_7d_pct": 0.0,
-        "pressure_score": 0.0
-      },
-      "gap": {
-        "divergence_score": 0.0,
-        "strength": 0.0,
-        "level": "LOW",
-        "pattern": "MIXED / LIMITED DIVERGENCE"
-      }
-    },
     {
       "date": "2026-09-26",
       "diplomatic": {
@@ -119,16 +92,16 @@
       "military": {
         "event_count": 5,
         "weighted_score": 17.65,
-        "activity_index": 82.0,
-        "previous_7d_average_weighted_score": 9.25,
-        "change_vs_previous_7d_pct": 90.8,
-        "pressure_score": 90.8
+        "activity_index": 82.2,
+        "previous_7d_average_weighted_score": 17.65,
+        "change_vs_previous_7d_pct": 0.0,
+        "pressure_score": 0.0
       },
       "gap": {
-        "divergence_score": 57.5,
-        "strength": 57.5,
-        "level": "HIGH",
-        "pattern": "CONVERGENCE - ESCALATION"
+        "divergence_score": -33.3,
+        "strength": 33.3,
+        "level": "MODERATE",
+        "pattern": "MIXED / LIMITED DIVERGENCE"
       }
     },
     {
@@ -146,15 +119,15 @@
       "military": {
         "event_count": 3,
         "weighted_score": 9.0,
-        "activity_index": 48.3,
-        "previous_7d_average_weighted_score": 13.45,
-        "change_vs_previous_7d_pct": -33.1,
-        "pressure_score": -33.1
+        "activity_index": 47.8,
+        "previous_7d_average_weighted_score": 17.65,
+        "change_vs_previous_7d_pct": -49.0,
+        "pressure_score": -49.0
       },
       "gap": {
-        "divergence_score": -16.4,
-        "strength": 16.4,
-        "level": "LOW",
+        "divergence_score": -32.3,
+        "strength": 32.3,
+        "level": "MODERATE",
         "pattern": "MIXED / LIMITED DIVERGENCE"
       }
     },
@@ -173,15 +146,15 @@
       "military": {
         "event_count": 4,
         "weighted_score": 10.2,
-        "activity_index": 52.8,
-        "previous_7d_average_weighted_score": 11.97,
-        "change_vs_previous_7d_pct": -14.8,
-        "pressure_score": -14.8
+        "activity_index": 51.1,
+        "previous_7d_average_weighted_score": 13.32,
+        "change_vs_previous_7d_pct": -23.5,
+        "pressure_score": -23.5
       },
       "gap": {
-        "divergence_score": -24.8,
-        "strength": 24.8,
-        "level": "LOW",
+        "divergence_score": -33.5,
+        "strength": 33.5,
+        "level": "MODERATE",
         "pattern": "MIXED / LIMITED DIVERGENCE"
       }
     },
@@ -200,14 +173,14 @@
       "military": {
         "event_count": 1,
         "weighted_score": 5.95,
-        "activity_index": 34.8,
-        "previous_7d_average_weighted_score": 11.52,
-        "change_vs_previous_7d_pct": -48.4,
-        "pressure_score": -48.4
+        "activity_index": 35.6,
+        "previous_7d_average_weighted_score": 12.28,
+        "change_vs_previous_7d_pct": -51.6,
+        "pressure_score": -51.6
       },
       "gap": {
-        "divergence_score": -27.6,
-        "strength": 27.6,
+        "divergence_score": -30.8,
+        "strength": 30.8,
         "level": "MODERATE",
         "pattern": "CONVERGENCE - EASING"
       }
@@ -227,14 +200,14 @@
       "military": {
         "event_count": 2,
         "weighted_score": 8.25,
-        "activity_index": 42.7,
-        "previous_7d_average_weighted_score": 10.41,
-        "change_vs_previous_7d_pct": -20.7,
-        "pressure_score": -20.7
+        "activity_index": 42.2,
+        "previous_7d_average_weighted_score": 10.7,
+        "change_vs_previous_7d_pct": -22.9,
+        "pressure_score": -22.9
       },
       "gap": {
-        "divergence_score": -20.7,
-        "strength": 20.7,
+        "divergence_score": -22.9,
+        "strength": 22.9,
         "level": "LOW",
         "pattern": "MIXED / LIMITED DIVERGENCE"
       }
@@ -254,14 +227,14 @@
       "military": {
         "event_count": 1,
         "weighted_score": 3.5,
-        "activity_index": 22.5,
-        "previous_7d_average_weighted_score": 10.05,
-        "change_vs_previous_7d_pct": -65.2,
-        "pressure_score": -65.2
+        "activity_index": 23.3,
+        "previous_7d_average_weighted_score": 10.21,
+        "change_vs_previous_7d_pct": -65.7,
+        "pressure_score": -65.7
       },
       "gap": {
-        "divergence_score": -148.5,
-        "strength": 148.5,
+        "divergence_score": -149.0,
+        "strength": 149.0,
         "level": "VERY HIGH",
         "pattern": "ESCALATORY SIGNALS / LOW MILITARY ACTIVITY"
       }
@@ -281,14 +254,14 @@
       "military": {
         "event_count": 4,
         "weighted_score": 14.65,
-        "activity_index": 70.8,
-        "previous_7d_average_weighted_score": 9.11,
-        "change_vs_previous_7d_pct": 60.7,
-        "pressure_score": 60.7
+        "activity_index": 71.1,
+        "previous_7d_average_weighted_score": 9.09,
+        "change_vs_previous_7d_pct": 61.1,
+        "pressure_score": 61.1
       },
       "gap": {
-        "divergence_score": 44.0,
-        "strength": 44.0,
+        "divergence_score": 44.4,
+        "strength": 44.4,
         "level": "MODERATE",
         "pattern": "MIXED / LIMITED DIVERGENCE"
       }
@@ -308,7 +281,7 @@
       "military": {
         "event_count": 5,
         "weighted_score": 21.0,
-        "activity_index": 86.5,
+        "activity_index": 86.7,
         "previous_7d_average_weighted_score": 9.89,
         "change_vs_previous_7d_pct": 112.4,
         "pressure_score": 100
@@ -335,7 +308,7 @@
       "military": {
         "event_count": 3,
         "weighted_score": 13.5,
-        "activity_index": 66.3,
+        "activity_index": 66.7,
         "previous_7d_average_weighted_score": 10.36,
         "change_vs_previous_7d_pct": 30.3,
         "pressure_score": 30.3
@@ -362,7 +335,7 @@
       "military": {
         "event_count": 6,
         "weighted_score": 17.55,
-        "activity_index": 79.8,
+        "activity_index": 80.0,
         "previous_7d_average_weighted_score": 11.01,
         "change_vs_previous_7d_pct": 59.4,
         "pressure_score": 59.4
@@ -389,7 +362,7 @@
       "military": {
         "event_count": 7,
         "weighted_score": 20.65,
-        "activity_index": 85.4,
+        "activity_index": 85.6,
         "previous_7d_average_weighted_score": 12.06,
         "change_vs_previous_7d_pct": 71.3,
         "pressure_score": 71.3
@@ -416,7 +389,7 @@
       "military": {
         "event_count": 4,
         "weighted_score": 8.75,
-        "activity_index": 46.1,
+        "activity_index": 45.6,
         "previous_7d_average_weighted_score": 14.16,
         "change_vs_previous_7d_pct": -38.2,
         "pressure_score": -38.2
@@ -470,7 +443,7 @@
       "military": {
         "event_count": 7,
         "weighted_score": 21.55,
-        "activity_index": 89.9,
+        "activity_index": 90.0,
         "previous_7d_average_weighted_score": 19.42,
         "change_vs_previous_7d_pct": 11.0,
         "pressure_score": 11.0
@@ -497,7 +470,7 @@
       "military": {
         "event_count": 3,
         "weighted_score": 15.75,
-        "activity_index": 75.3,
+        "activity_index": 75.6,
         "previous_7d_average_weighted_score": 20.41,
         "change_vs_previous_7d_pct": -22.8,
         "pressure_score": -22.8
@@ -524,7 +497,7 @@
       "military": {
         "event_count": 4,
         "weighted_score": 16.9,
-        "activity_index": 78.7,
+        "activity_index": 78.9,
         "previous_7d_average_weighted_score": 19.66,
         "change_vs_previous_7d_pct": -14.0,
         "pressure_score": -14.0
@@ -578,7 +551,7 @@
       "military": {
         "event_count": 4,
         "weighted_score": 16.75,
-        "activity_index": 77.5,
+        "activity_index": 77.8,
         "previous_7d_average_weighted_score": 22.42,
         "change_vs_previous_7d_pct": -25.3,
         "pressure_score": -25.3
@@ -605,7 +578,7 @@
       "military": {
         "event_count": 6,
         "weighted_score": 21.5,
-        "activity_index": 88.8,
+        "activity_index": 88.9,
         "previous_7d_average_weighted_score": 21.86,
         "change_vs_previous_7d_pct": -1.7,
         "pressure_score": -1.7
@@ -632,7 +605,7 @@
       "military": {
         "event_count": 8,
         "weighted_score": 30.25,
-        "activity_index": 95.5,
+        "activity_index": 95.6,
         "previous_7d_average_weighted_score": 23.69,
         "change_vs_previous_7d_pct": 27.7,
         "pressure_score": 27.7
@@ -659,7 +632,7 @@
       "military": {
         "event_count": 5,
         "weighted_score": 14.9,
-        "activity_index": 71.9,
+        "activity_index": 72.2,
         "previous_7d_average_weighted_score": 22.31,
         "change_vs_previous_7d_pct": -33.2,
         "pressure_score": -33.2
@@ -686,7 +659,7 @@
       "military": {
         "event_count": 4,
         "weighted_score": 9.4,
-        "activity_index": 50.6,
+        "activity_index": 48.9,
         "previous_7d_average_weighted_score": 21.36,
         "change_vs_previous_7d_pct": -56.0,
         "pressure_score": -56.0
@@ -713,7 +686,7 @@
       "military": {
         "event_count": 2,
         "weighted_score": 4.0,
-        "activity_index": 25.8,
+        "activity_index": 26.7,
         "previous_7d_average_weighted_score": 20.46,
         "change_vs_previous_7d_pct": -80.4,
         "pressure_score": -80.4
@@ -740,7 +713,7 @@
       "military": {
         "event_count": 3,
         "weighted_score": 11.65,
-        "activity_index": 61.8,
+        "activity_index": 60.0,
         "previous_7d_average_weighted_score": 18.61,
         "change_vs_previous_7d_pct": -37.4,
         "pressure_score": -37.4
@@ -767,7 +740,7 @@
       "military": {
         "event_count": 2,
         "weighted_score": 2.5,
-        "activity_index": 14.6,
+        "activity_index": 14.4,
         "previous_7d_average_weighted_score": 15.49,
         "change_vs_previous_7d_pct": -83.9,
         "pressure_score": -83.9
@@ -794,7 +767,7 @@
       "military": {
         "event_count": 8,
         "weighted_score": 30.45,
-        "activity_index": 96.6,
+        "activity_index": 96.7,
         "previous_7d_average_weighted_score": 13.46,
         "change_vs_previous_7d_pct": 126.3,
         "pressure_score": 100
@@ -821,7 +794,7 @@
       "military": {
         "event_count": 2,
         "weighted_score": 10.5,
-        "activity_index": 55.1,
+        "activity_index": 53.3,
         "previous_7d_average_weighted_score": 14.74,
         "change_vs_previous_7d_pct": -28.7,
         "pressure_score": -28.7
@@ -875,7 +848,7 @@
       "military": {
         "event_count": 2,
         "weighted_score": 7.45,
-        "activity_index": 39.3,
+        "activity_index": 40.0,
         "previous_7d_average_weighted_score": 13.16,
         "change_vs_previous_7d_pct": -43.4,
         "pressure_score": -43.4
@@ -902,7 +875,7 @@
       "military": {
         "event_count": 4,
         "weighted_score": 15.05,
-        "activity_index": 73.0,
+        "activity_index": 73.3,
         "previous_7d_average_weighted_score": 12.89,
         "change_vs_previous_7d_pct": 16.8,
         "pressure_score": 16.8
@@ -929,7 +902,7 @@
       "military": {
         "event_count": 1,
         "weighted_score": 2.2,
-        "activity_index": 12.4,
+        "activity_index": 12.2,
         "previous_7d_average_weighted_score": 14.46,
         "change_vs_previous_7d_pct": -84.8,
         "pressure_score": -84.8
@@ -956,7 +929,7 @@
       "military": {
         "event_count": 4,
         "weighted_score": 10.85,
-        "activity_index": 57.3,
+        "activity_index": 55.6,
         "previous_7d_average_weighted_score": 13.11,
         "change_vs_previous_7d_pct": -17.3,
         "pressure_score": -17.3
@@ -983,7 +956,7 @@
       "military": {
         "event_count": 2,
         "weighted_score": 7.25,
-        "activity_index": 38.2,
+        "activity_index": 38.9,
         "previous_7d_average_weighted_score": 14.31,
         "change_vs_previous_7d_pct": -49.3,
         "pressure_score": -49.3
@@ -1010,7 +983,7 @@
       "military": {
         "event_count": 8,
         "weighted_score": 22.0,
-        "activity_index": 91.0,
+        "activity_index": 91.1,
         "previous_7d_average_weighted_score": 10.99,
         "change_vs_previous_7d_pct": 100.1,
         "pressure_score": 100
@@ -1037,7 +1010,7 @@
       "military": {
         "event_count": 0,
         "weighted_score": 0,
-        "activity_index": 9.0,
+        "activity_index": 8.9,
         "previous_7d_average_weighted_score": 12.64,
         "change_vs_previous_7d_pct": -100.0,
         "pressure_score": -100
@@ -1064,7 +1037,7 @@
       "military": {
         "event_count": 0,
         "weighted_score": 0,
-        "activity_index": 9.0,
+        "activity_index": 8.9,
         "previous_7d_average_weighted_score": 9.26,
         "change_vs_previous_7d_pct": -100.0,
         "pressure_score": -100
@@ -1091,7 +1064,7 @@
       "military": {
         "event_count": 1,
         "weighted_score": 3.0,
-        "activity_index": 21.3,
+        "activity_index": 22.2,
         "previous_7d_average_weighted_score": 8.19,
         "change_vs_previous_7d_pct": -63.4,
         "pressure_score": -63.4
@@ -1118,7 +1091,7 @@
       "military": {
         "event_count": 0,
         "weighted_score": 0,
-        "activity_index": 9.0,
+        "activity_index": 8.9,
         "previous_7d_average_weighted_score": 6.47,
         "change_vs_previous_7d_pct": -100.0,
         "pressure_score": -100
@@ -1145,7 +1118,7 @@
       "military": {
         "event_count": 1,
         "weighted_score": 3.0,
-        "activity_index": 21.3,
+        "activity_index": 22.2,
         "previous_7d_average_weighted_score": 6.16,
         "change_vs_previous_7d_pct": -51.3,
         "pressure_score": -51.3
@@ -1172,7 +1145,7 @@
       "military": {
         "event_count": 1,
         "weighted_score": 2.4,
-        "activity_index": 13.5,
+        "activity_index": 13.3,
         "previous_7d_average_weighted_score": 5.04,
         "change_vs_previous_7d_pct": -52.3,
         "pressure_score": -52.3
@@ -1199,7 +1172,7 @@
       "military": {
         "event_count": 1,
         "weighted_score": 1.5,
-        "activity_index": 11.2,
+        "activity_index": 11.1,
         "previous_7d_average_weighted_score": 4.34,
         "change_vs_previous_7d_pct": -65.5,
         "pressure_score": -65.5
@@ -1226,7 +1199,7 @@
       "military": {
         "event_count": 4,
         "weighted_score": 13.45,
-        "activity_index": 65.2,
+        "activity_index": 65.6,
         "previous_7d_average_weighted_score": 1.41,
         "change_vs_previous_7d_pct": 851.0,
         "pressure_score": 100
@@ -1253,7 +1226,7 @@
       "military": {
         "event_count": 5,
         "weighted_score": 17.65,
-        "activity_index": 82.0,
+        "activity_index": 82.2,
         "previous_7d_average_weighted_score": 3.34,
         "change_vs_previous_7d_pct": 429.1,
         "pressure_score": 100
@@ -1280,7 +1253,7 @@
       "military": {
         "event_count": 5,
         "weighted_score": 15.4,
-        "activity_index": 74.2,
+        "activity_index": 74.4,
         "previous_7d_average_weighted_score": 5.86,
         "change_vs_previous_7d_pct": 162.9,
         "pressure_score": 100
@@ -1307,7 +1280,7 @@
       "military": {
         "event_count": 1,
         "weighted_score": 4.2,
-        "activity_index": 27.0,
+        "activity_index": 27.8,
         "previous_7d_average_weighted_score": 7.63,
         "change_vs_previous_7d_pct": -44.9,
         "pressure_score": -44.9
@@ -1334,7 +1307,7 @@
       "military": {
         "event_count": 0,
         "weighted_score": 0,
-        "activity_index": 9.0,
+        "activity_index": 8.9,
         "previous_7d_average_weighted_score": 8.23,
         "change_vs_previous_7d_pct": -100.0,
         "pressure_score": -100
@@ -1361,7 +1334,7 @@
       "military": {
         "event_count": 2,
         "weighted_score": 5.0,
-        "activity_index": 29.2,
+        "activity_index": 30.0,
         "previous_7d_average_weighted_score": 7.8,
         "change_vs_previous_7d_pct": -35.9,
         "pressure_score": -35.9
@@ -1388,7 +1361,7 @@
       "military": {
         "event_count": 3,
         "weighted_score": 11.45,
-        "activity_index": 60.7,
+        "activity_index": 58.9,
         "previous_7d_average_weighted_score": 8.17,
         "change_vs_previous_7d_pct": 40.1,
         "pressure_score": 40.1
@@ -1415,7 +1388,7 @@
       "military": {
         "event_count": 3,
         "weighted_score": 6.4,
-        "activity_index": 36.0,
+        "activity_index": 36.7,
         "previous_7d_average_weighted_score": 9.59,
         "change_vs_previous_7d_pct": -33.3,
         "pressure_score": -33.3
@@ -1442,7 +1415,7 @@
       "military": {
         "event_count": 2,
         "weighted_score": 7.2,
-        "activity_index": 37.1,
+        "activity_index": 37.8,
         "previous_7d_average_weighted_score": 8.59,
         "change_vs_previous_7d_pct": -16.1,
         "pressure_score": -16.1
@@ -1469,7 +1442,7 @@
       "military": {
         "event_count": 4,
         "weighted_score": 8.8,
-        "activity_index": 47.2,
+        "activity_index": 46.7,
         "previous_7d_average_weighted_score": 7.09,
         "change_vs_previous_7d_pct": 24.1,
         "pressure_score": 24.1
@@ -1496,7 +1469,7 @@
       "military": {
         "event_count": 3,
         "weighted_score": 11.25,
-        "activity_index": 59.6,
+        "activity_index": 57.8,
         "previous_7d_average_weighted_score": 6.15,
         "change_vs_previous_7d_pct": 82.9,
         "pressure_score": 82.9
@@ -1523,7 +1496,7 @@
       "military": {
         "event_count": 4,
         "weighted_score": 10.6,
-        "activity_index": 56.2,
+        "activity_index": 54.4,
         "previous_7d_average_weighted_score": 7.16,
         "change_vs_previous_7d_pct": 48.1,
         "pressure_score": 48.1
@@ -1550,7 +1523,7 @@
       "military": {
         "event_count": 2,
         "weighted_score": 8.35,
-        "activity_index": 44.9,
+        "activity_index": 44.4,
         "previous_7d_average_weighted_score": 8.67,
         "change_vs_previous_7d_pct": -3.7,
         "pressure_score": -3.7
@@ -1577,7 +1550,7 @@
       "military": {
         "event_count": 4,
         "weighted_score": 14.65,
-        "activity_index": 70.8,
+        "activity_index": 71.1,
         "previous_7d_average_weighted_score": 9.15,
         "change_vs_previous_7d_pct": 60.1,
         "pressure_score": 60.1
@@ -1604,7 +1577,7 @@
       "military": {
         "event_count": 4,
         "weighted_score": 14.25,
-        "activity_index": 68.5,
+        "activity_index": 68.9,
         "previous_7d_average_weighted_score": 9.61,
         "change_vs_previous_7d_pct": 48.3,
         "pressure_score": 48.3
@@ -1658,7 +1631,7 @@
       "military": {
         "event_count": 1,
         "weighted_score": 5.25,
-        "activity_index": 31.5,
+        "activity_index": 32.2,
         "previous_7d_average_weighted_score": 13.45,
         "change_vs_previous_7d_pct": -61.0,
         "pressure_score": -61.0
@@ -1685,7 +1658,7 @@
       "military": {
         "event_count": 0,
         "weighted_score": 0,
-        "activity_index": 9.0,
+        "activity_index": 8.9,
         "previous_7d_average_weighted_score": 12.94,
         "change_vs_previous_7d_pct": -100.0,
         "pressure_score": -100
@@ -1712,7 +1685,7 @@
       "military": {
         "event_count": 1,
         "weighted_score": 3.0,
-        "activity_index": 21.3,
+        "activity_index": 22.2,
         "previous_7d_average_weighted_score": 11.34,
         "change_vs_previous_7d_pct": -73.5,
         "pressure_score": -73.5
@@ -1739,7 +1712,7 @@
       "military": {
         "event_count": 2,
         "weighted_score": 5.4,
-        "activity_index": 32.6,
+        "activity_index": 33.3,
         "previous_7d_average_weighted_score": 10.25,
         "change_vs_previous_7d_pct": -47.3,
         "pressure_score": -47.3
@@ -1793,7 +1766,7 @@
       "military": {
         "event_count": 4,
         "weighted_score": 14.25,
-        "activity_index": 68.5,
+        "activity_index": 68.9,
         "previous_7d_average_weighted_score": 12.86,
         "change_vs_previous_7d_pct": 10.8,
         "pressure_score": 10.8
@@ -1820,7 +1793,7 @@
       "military": {
         "event_count": 6,
         "weighted_score": 21.05,
-        "activity_index": 87.6,
+        "activity_index": 87.8,
         "previous_7d_average_weighted_score": 12.86,
         "change_vs_previous_7d_pct": 63.6,
         "pressure_score": 63.6
@@ -1847,7 +1820,7 @@
       "military": {
         "event_count": 2,
         "weighted_score": 5.8,
-        "activity_index": 33.7,
+        "activity_index": 34.4,
         "previous_7d_average_weighted_score": 12.12,
         "change_vs_previous_7d_pct": -52.2,
         "pressure_score": -52.2
@@ -1874,7 +1847,7 @@
       "military": {
         "event_count": 2,
         "weighted_score": 4.4,
-        "activity_index": 28.1,
+        "activity_index": 28.9,
         "previous_7d_average_weighted_score": 12.2,
         "change_vs_previous_7d_pct": -63.9,
         "pressure_score": -63.9
@@ -1901,7 +1874,7 @@
       "military": {
         "event_count": 1,
         "weighted_score": 1.0,
-        "activity_index": 10.1,
+        "activity_index": 10.0,
         "previous_7d_average_weighted_score": 12.83,
         "change_vs_previous_7d_pct": -92.2,
         "pressure_score": -92.2
@@ -1928,7 +1901,7 @@
       "military": {
         "event_count": 2,
         "weighted_score": 4.0,
-        "activity_index": 25.8,
+        "activity_index": 26.7,
         "previous_7d_average_weighted_score": 12.54,
         "change_vs_previous_7d_pct": -68.1,
         "pressure_score": -68.1
@@ -1955,7 +1928,7 @@
       "military": {
         "event_count": 6,
         "weighted_score": 23.1,
-        "activity_index": 92.1,
+        "activity_index": 92.2,
         "previous_7d_average_weighted_score": 12.34,
         "change_vs_previous_7d_pct": 87.2,
         "pressure_score": 87.2
@@ -1982,7 +1955,7 @@
       "military": {
         "event_count": 8,
         "weighted_score": 19.3,
-        "activity_index": 83.1,
+        "activity_index": 83.3,
         "previous_7d_average_weighted_score": 10.51,
         "change_vs_previous_7d_pct": 83.6,
         "pressure_score": 83.6
@@ -2009,7 +1982,7 @@
       "military": {
         "event_count": 3,
         "weighted_score": 9.6,
-        "activity_index": 51.7,
+        "activity_index": 50.0,
         "previous_7d_average_weighted_score": 11.24,
         "change_vs_previous_7d_pct": -14.6,
         "pressure_score": -14.6
@@ -2036,7 +2009,7 @@
       "military": {
         "event_count": 2,
         "weighted_score": 8.25,
-        "activity_index": 42.7,
+        "activity_index": 42.2,
         "previous_7d_average_weighted_score": 9.6,
         "change_vs_previous_7d_pct": -14.1,
         "pressure_score": -14.1
@@ -2063,7 +2036,7 @@
       "military": {
         "event_count": 0,
         "weighted_score": 0,
-        "activity_index": 9.0,
+        "activity_index": 8.9,
         "previous_7d_average_weighted_score": 9.95,
         "change_vs_previous_7d_pct": -100.0,
         "pressure_score": -100
@@ -2090,7 +2063,7 @@
       "military": {
         "event_count": 1,
         "weighted_score": 3.85,
-        "activity_index": 23.6,
+        "activity_index": 24.4,
         "previous_7d_average_weighted_score": 9.32,
         "change_vs_previous_7d_pct": -58.7,
         "pressure_score": -58.7
@@ -2117,7 +2090,7 @@
       "military": {
         "event_count": 1,
         "weighted_score": 5.25,
-        "activity_index": 31.5,
+        "activity_index": 32.2,
         "previous_7d_average_weighted_score": 9.73,
         "change_vs_previous_7d_pct": -46.0,
         "pressure_score": -46.0
@@ -2144,7 +2117,7 @@
       "military": {
         "event_count": 0,
         "weighted_score": 0,
-        "activity_index": 9.0,
+        "activity_index": 8.9,
         "previous_7d_average_weighted_score": 9.91,
         "change_vs_previous_7d_pct": -100.0,
         "pressure_score": -100
@@ -2171,7 +2144,7 @@
       "military": {
         "event_count": 1,
         "weighted_score": 3.0,
-        "activity_index": 21.3,
+        "activity_index": 22.2,
         "previous_7d_average_weighted_score": 6.61,
         "change_vs_previous_7d_pct": -54.6,
         "pressure_score": -54.6
@@ -2198,7 +2171,7 @@
       "military": {
         "event_count": 1,
         "weighted_score": 3.0,
-        "activity_index": 21.3,
+        "activity_index": 22.2,
         "previous_7d_average_weighted_score": 4.28,
         "change_vs_previous_7d_pct": -29.9,
         "pressure_score": -29.9
@@ -2225,7 +2198,7 @@
       "military": {
         "event_count": 0,
         "weighted_score": 0,
-        "activity_index": 9.0,
+        "activity_index": 8.9,
         "previous_7d_average_weighted_score": 3.34,
         "change_vs_previous_7d_pct": -100.0,
         "pressure_score": -100
@@ -2252,7 +2225,7 @@
       "military": {
         "event_count": 7,
         "weighted_score": 20.25,
-        "activity_index": 84.3,
+        "activity_index": 84.4,
         "previous_7d_average_weighted_score": 2.16,
         "change_vs_previous_7d_pct": 838.7,
         "pressure_score": 100
@@ -2279,7 +2252,7 @@
       "military": {
         "event_count": 3,
         "weighted_score": 11.25,
-        "activity_index": 59.6,
+        "activity_index": 57.8,
         "previous_7d_average_weighted_score": 5.05,
         "change_vs_previous_7d_pct": 122.8,
         "pressure_score": 100
@@ -2306,7 +2279,7 @@
       "military": {
         "event_count": 4,
         "weighted_score": 10.4,
-        "activity_index": 53.9,
+        "activity_index": 52.2,
         "previous_7d_average_weighted_score": 6.11,
         "change_vs_previous_7d_pct": 70.3,
         "pressure_score": 70.3
@@ -2333,7 +2306,7 @@
       "military": {
         "event_count": 3,
         "weighted_score": 12.0,
-        "activity_index": 62.9,
+        "activity_index": 61.1,
         "previous_7d_average_weighted_score": 6.84,
         "change_vs_previous_7d_pct": 75.4,
         "pressure_score": 75.4
@@ -2360,7 +2333,7 @@
       "military": {
         "event_count": 1,
         "weighted_score": 3.0,
-        "activity_index": 21.3,
+        "activity_index": 22.2,
         "previous_7d_average_weighted_score": 8.56,
         "change_vs_previous_7d_pct": -64.9,
         "pressure_score": -64.9
@@ -2387,7 +2360,7 @@
       "military": {
         "event_count": 3,
         "weighted_score": 12.9,
-        "activity_index": 64.0,
+        "activity_index": 63.3,
         "previous_7d_average_weighted_score": 8.56,
         "change_vs_previous_7d_pct": 50.8,
         "pressure_score": 50.8
@@ -2414,7 +2387,7 @@
       "military": {
         "event_count": 2,
         "weighted_score": 8.35,
-        "activity_index": 44.9,
+        "activity_index": 44.4,
         "previous_7d_average_weighted_score": 9.97,
         "change_vs_previous_7d_pct": -16.3,
         "pressure_score": -16.3
@@ -2441,7 +2414,7 @@
       "military": {
         "event_count": 5,
         "weighted_score": 16.05,
-        "activity_index": 76.4,
+        "activity_index": 76.7,
         "previous_7d_average_weighted_score": 11.16,
         "change_vs_previous_7d_pct": 43.8,
         "pressure_score": 43.8
@@ -2456,6 +2429,33 @@
     {
       "date": "2026-12-22",
       "diplomatic": {
+        "event_count": 2,
+        "direction_index": 0.0,
+        "mean_direction_score": 0.0,
+        "positive_signal_score": 0.0,
+        "negative_signal_score": 0.0,
+        "escalation_count": 0,
+        "deescalation_count": 0,
+        "mixed_count": 2
+      },
+      "military": {
+        "event_count": 5,
+        "weighted_score": 13.45,
+        "activity_index": 65.6,
+        "previous_7d_average_weighted_score": 10.56,
+        "change_vs_previous_7d_pct": 27.3,
+        "pressure_score": 27.3
+      },
+      "gap": {
+        "divergence_score": 27.3,
+        "strength": 27.3,
+        "level": "MODERATE",
+        "pattern": "MIXED / LIMITED DIVERGENCE"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "diplomatic": {
         "event_count": 0,
         "direction_index": 0.0,
         "mean_direction_score": 0.0,
@@ -2467,16 +2467,43 @@
       },
       "military": {
         "event_count": 4,
-        "weighted_score": 8.2,
-        "activity_index": 40.4,
-        "previous_7d_average_weighted_score": 10.56,
-        "change_vs_previous_7d_pct": -22.4,
-        "pressure_score": -22.4
+        "weighted_score": 12.4,
+        "activity_index": 62.2,
+        "previous_7d_average_weighted_score": 10.88,
+        "change_vs_previous_7d_pct": 14.0,
+        "pressure_score": 14.0
       },
       "gap": {
-        "divergence_score": -22.4,
-        "strength": 22.4,
+        "divergence_score": 14.0,
+        "strength": 14.0,
         "level": "LOW",
+        "pattern": "MIXED / LIMITED DIVERGENCE"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "diplomatic": {
+        "event_count": 0,
+        "direction_index": 0.0,
+        "mean_direction_score": 0.0,
+        "positive_signal_score": 0,
+        "negative_signal_score": 0,
+        "escalation_count": 0,
+        "deescalation_count": 0,
+        "mixed_count": 0
+      },
+      "military": {
+        "event_count": 1,
+        "weighted_score": 3.0,
+        "activity_index": 22.2,
+        "previous_7d_average_weighted_score": 11.16,
+        "change_vs_previous_7d_pct": -73.1,
+        "pressure_score": -73.1
+      },
+      "gap": {
+        "divergence_score": -73.1,
+        "strength": 73.1,
+        "level": "HIGH",
         "pattern": "MIXED / LIMITED DIVERGENCE"
       }
     }
@@ -2511,31 +2538,31 @@
           "share_followed_by_activity_decrease_pct": 48.5
         },
         "24h": {
-          "signal_count": 33,
-          "excluded_edge_signals": 0,
-          "median_delta_weighted_activity": 1.2,
-          "mean_delta_weighted_activity": 0.37,
-          "median_change_pct": -3.7,
-          "share_followed_by_activity_increase_pct": 51.5,
-          "share_followed_by_activity_decrease_pct": 42.4
-        },
-        "48h": {
           "signal_count": 32,
           "excluded_edge_signals": 1,
-          "median_delta_weighted_activity": 1.6,
-          "mean_delta_weighted_activity": 2.86,
-          "median_change_pct": 12.9,
-          "share_followed_by_activity_increase_pct": 62.5,
-          "share_followed_by_activity_decrease_pct": 28.1
+          "median_delta_weighted_activity": 0.6,
+          "mean_delta_weighted_activity": 0.21,
+          "median_change_pct": -7.8,
+          "share_followed_by_activity_increase_pct": 50.0,
+          "share_followed_by_activity_decrease_pct": 43.8
+        },
+        "48h": {
+          "signal_count": 31,
+          "excluded_edge_signals": 2,
+          "median_delta_weighted_activity": 1.15,
+          "mean_delta_weighted_activity": 3.03,
+          "median_change_pct": 20.1,
+          "share_followed_by_activity_increase_pct": 61.3,
+          "share_followed_by_activity_decrease_pct": 29.0
         },
         "72h": {
           "signal_count": 30,
           "excluded_edge_signals": 3,
-          "median_delta_weighted_activity": 3.12,
-          "mean_delta_weighted_activity": 1.38,
-          "median_change_pct": 29.2,
-          "share_followed_by_activity_increase_pct": 56.7,
-          "share_followed_by_activity_decrease_pct": 43.3
+          "median_delta_weighted_activity": 5.05,
+          "mean_delta_weighted_activity": 2.6,
+          "median_change_pct": 32.0,
+          "share_followed_by_activity_increase_pct": 60.0,
+          "share_followed_by_activity_decrease_pct": 40.0
         }
       },
       "de-escalation": {
@@ -2576,19 +2603,19 @@
           "share_followed_by_activity_decrease_pct": 81.8
         },
         "72h": {
-          "signal_count": 11,
-          "excluded_edge_signals": 0,
+          "signal_count": 10,
+          "excluded_edge_signals": 1,
           "median_delta_weighted_activity": -16.15,
-          "mean_delta_weighted_activity": -13.8,
+          "mean_delta_weighted_activity": -14.04,
           "median_change_pct": -47.7,
-          "share_followed_by_activity_increase_pct": 27.3,
-          "share_followed_by_activity_decrease_pct": 72.7
+          "share_followed_by_activity_increase_pct": 30.0,
+          "share_followed_by_activity_decrease_pct": 70.0
         }
       }
     },
     "signals": [
       {
-        "event_id": "INFO-000001",
+        "event_id": "INFO-000003",
         "timestamp": "2026-12-20T10:09:33Z",
         "title": "Live: Houthis threaten to strike Saudi ports as coalition downs cruise missile - Middle East Eye",
         "direction": "escalation",
@@ -2633,27 +2660,27 @@
           "48h": {
             "available": true,
             "before_event_count": 3,
-            "after_event_count": 9,
-            "delta_event_count": 6,
+            "after_event_count": 10,
+            "delta_event_count": 7,
             "before_weighted_activity": 12.9,
-            "after_weighted_activity": 28.5,
-            "delta_weighted_activity": 15.6,
-            "weighted_activity_change_pct": 120.9
+            "after_weighted_activity": 33.75,
+            "delta_weighted_activity": 20.85,
+            "weighted_activity_change_pct": 161.6
           },
           "72h": {
-            "available": false,
-            "before_event_count": null,
-            "after_event_count": null,
-            "delta_event_count": null,
-            "before_weighted_activity": null,
-            "after_weighted_activity": null,
-            "delta_weighted_activity": null,
-            "weighted_activity_change_pct": null
+            "available": true,
+            "before_event_count": 7,
+            "after_event_count": 13,
+            "delta_event_count": 6,
+            "before_weighted_activity": 27.9,
+            "after_weighted_activity": 40.85,
+            "delta_weighted_activity": 12.95,
+            "weighted_activity_change_pct": 46.4
           }
         }
       },
       {
-        "event_id": "INFO-000003",
+        "event_id": "INFO-000005",
         "timestamp": "2026-12-18T08:02:57Z",
         "title": "Qatar continuing mediation efforts between US and Iran, prime minister says - Al Jazeera",
         "direction": "de-escalation",
@@ -2718,7 +2745,7 @@
         }
       },
       {
-        "event_id": "INFO-000014",
+        "event_id": "INFO-000016",
         "timestamp": "2026-12-14T08:00:00Z",
         "title": "Israel Halts Iran Strikes After Trump Claims Progress Toward Nuclear Talks, Officials Say - The New York Times",
         "direction": "de-escalation",
@@ -2783,7 +2810,7 @@
         }
       },
       {
-        "event_id": "INFO-000020",
+        "event_id": "INFO-000022",
         "timestamp": "2026-12-08T14:40:36Z",
         "title": "Iran reaffirms nuclear red lines amid calls for diplomacy - Al Jazeera",
         "direction": "escalation",
@@ -2848,7 +2875,7 @@
         }
       },
       {
-        "event_id": "INFO-000028",
+        "event_id": "INFO-000030",
         "timestamp": "2026-12-02T04:47:39Z",
         "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal - Al Jazeera",
         "direction": "escalation",
@@ -2913,7 +2940,7 @@
         }
       },
       {
-        "event_id": "INFO-000029",
+        "event_id": "INFO-000031",
         "timestamp": "2026-12-02T00:39:58Z",
         "title": "FBI warns Iran aspired to attack California with drones in retaliation for war: Alert - ABC News - Breaking News, Latest News and Videos",
         "direction": "escalation",
@@ -2978,7 +3005,7 @@
         }
       },
       {
-        "event_id": "INFO-000033",
+        "event_id": "INFO-000035",
         "timestamp": "2026-11-30T09:17:25Z",
         "title": "Iran threatens to target US data centers in Middle East if war resumes - Anadolu Ajansı",
         "direction": "escalation",
@@ -3043,7 +3070,7 @@
         }
       },
       {
-        "event_id": "INFO-000038",
+        "event_id": "INFO-000040",
         "timestamp": "2026-11-22T14:25:00Z",
         "title": "2 years ago, Saudi Arabia quietly canceled the ‘petrodollar’ deal with America that wired the world economy for 50 years. Then war broke out in Iran - Fortune",
         "direction": "escalation",
@@ -3108,7 +3135,7 @@
         }
       },
       {
-        "event_id": "INFO-000042",
+        "event_id": "INFO-000044",
         "timestamp": "2026-11-18T00:41:12Z",
         "title": "Emboldened by US midterm results, Iran drafts plans to escalate war - The Jerusalem Post",
         "direction": "escalation",
@@ -3173,7 +3200,7 @@
         }
       },
       {
-        "event_id": "INFO-000043",
+        "event_id": "INFO-000045",
         "timestamp": "2026-11-17T20:06:00Z",
         "title": "A 2-month lull ends with Iran’s third strike on US targets in Bahrain, and US retaliation - AP News",
         "direction": "escalation",
@@ -3238,7 +3265,7 @@
         }
       },
       {
-        "event_id": "INFO-000046",
+        "event_id": "INFO-000048",
         "timestamp": "2026-11-16T07:42:47Z",
         "title": "Can Saudi Arabia Still Achieve Vision 2030 as Middle East Conflict Threatens Its Economic Future? - Modern Diplomacy",
         "direction": "escalation",
@@ -3303,7 +3330,7 @@
         }
       },
       {
-        "event_id": "INFO-000051",
+        "event_id": "INFO-000053",
         "timestamp": "2026-11-13T17:15:13Z",
         "title": "Iran Escalates Low-Level Conflict With a Shot at Bahrain - WSJ",
         "direction": "escalation",
@@ -3368,7 +3395,7 @@
         }
       },
       {
-        "event_id": "INFO-000054",
+        "event_id": "INFO-000056",
         "timestamp": "2026-11-12T04:05:13Z",
         "title": "Iran warns of expanded retaliation as Israel reportedly readies to attack - Al Jazeera",
         "direction": "escalation",
@@ -3433,7 +3460,7 @@
         }
       },
       {
-        "event_id": "INFO-000056",
+        "event_id": "INFO-000058",
         "timestamp": "2026-11-11T17:18:37Z",
         "title": "U.S. Efforts to Tighten Blockade of Iran Rely on Reluctant Neighbors - The New York Times",
         "direction": "escalation",
@@ -3498,7 +3525,7 @@
         }
       },
       {
-        "event_id": "INFO-000060",
+        "event_id": "INFO-000062",
         "timestamp": "2026-11-11T12:33:44Z",
         "title": "Iran Threatens to Attack Europe - Middle East Forum",
         "direction": "escalation",
@@ -3563,7 +3590,7 @@
         }
       },
       {
-        "event_id": "INFO-000068",
+        "event_id": "INFO-000070",
         "timestamp": "2026-11-10T08:16:38Z",
         "title": "US moves aircraft from second UK base over ‘threat from Iran’ - Al Jazeera",
         "direction": "escalation",
@@ -3628,7 +3655,7 @@
         }
       },
       {
-        "event_id": "INFO-000071",
+        "event_id": "INFO-000073",
         "timestamp": "2026-11-08T21:22:02Z",
         "title": "Iran waiting to resume talks after US midterms ‘shock’ - Al Jazeera",
         "direction": "de-escalation",
@@ -3693,7 +3720,7 @@
         }
       },
       {
-        "event_id": "INFO-000072",
+        "event_id": "INFO-000074",
         "timestamp": "2026-11-08T20:16:12Z",
         "title": "Iran threatens to ‘rain down hell’ if US escalates war - Al Jazeera",
         "direction": "escalation",
@@ -3758,7 +3785,7 @@
         }
       },
       {
-        "event_id": "INFO-000075",
+        "event_id": "INFO-000077",
         "timestamp": "2026-11-07T12:27:35Z",
         "title": "Qeshm island and Hormuz hit, as mediators try to prevent US-Iran escalation - Al Jazeera",
         "direction": "escalation",
@@ -3823,7 +3850,7 @@
         }
       },
       {
-        "event_id": "INFO-000078",
+        "event_id": "INFO-000080",
         "timestamp": "2026-11-06T08:00:00Z",
         "title": "As diplomacy falters, US-Iran war expands: ANALYSIS - ABC News - Breaking News, Latest News and Videos",
         "direction": "escalation",
@@ -3888,7 +3915,7 @@
         }
       },
       {
-        "event_id": "INFO-000081",
+        "event_id": "INFO-000083",
         "timestamp": "2026-11-04T18:02:00Z",
         "title": "Beaten at home, Trump faces stark choice on Iran: deal or escalation - Reuters",
         "direction": "escalation",
@@ -3953,7 +3980,7 @@
         }
       },
       {
-        "event_id": "INFO-000084",
+        "event_id": "INFO-000086",
         "timestamp": "2026-11-03T18:26:50Z",
         "title": "Beijing launches diplomatic flurry amid threat of renewed U.S. war with Iran - The Washington Post",
         "direction": "escalation",
@@ -4018,7 +4045,7 @@
         }
       },
       {
-        "event_id": "INFO-000090",
+        "event_id": "INFO-000092",
         "timestamp": "2026-11-02T15:07:57Z",
         "title": "Talks are the only way out, China tells Iran as US threat hangs over Mideast - South China Morning Post",
         "direction": "escalation",
@@ -4083,7 +4110,7 @@
         }
       },
       {
-        "event_id": "INFO-000094",
+        "event_id": "INFO-000096",
         "timestamp": "2026-11-02T09:33:00Z",
         "title": "Iran says contacts over ending war continue after talks finish with no breakthrough - Reuters",
         "direction": "de-escalation",
@@ -4148,7 +4175,7 @@
         }
       },
       {
-        "event_id": "INFO-000095",
+        "event_id": "INFO-000097",
         "timestamp": "2026-11-02T06:35:00Z",
         "title": "Gulf States Fear Fiercer Iran Retaliation If US Strikes - Bloomberg",
         "direction": "escalation",
@@ -4213,7 +4240,7 @@
         }
       },
       {
-        "event_id": "INFO-000097",
+        "event_id": "INFO-000099",
         "timestamp": "2026-11-01T18:02:52Z",
         "title": "Gulf braced for escalation of war between US-Israel alliance and Iran - Financial Times",
         "direction": "escalation",
@@ -4278,7 +4305,7 @@
         }
       },
       {
-        "event_id": "INFO-000098",
+        "event_id": "INFO-000100",
         "timestamp": "2026-11-01T15:19:07Z",
         "title": "How serious are Iran's new threats of retaliation? - DW.com",
         "direction": "escalation",
@@ -4343,7 +4370,7 @@
         }
       },
       {
-        "event_id": "INFO-000100",
+        "event_id": "INFO-000102",
         "timestamp": "2026-11-01T12:24:00Z",
         "title": "Iran, Qatari mediators hold third day of talks to end US-Iran war - Reuters",
         "direction": "de-escalation",
@@ -4408,7 +4435,7 @@
         }
       },
       {
-        "event_id": "INFO-000102",
+        "event_id": "INFO-000104",
         "timestamp": "2026-11-01T11:20:08Z",
         "title": "Mediators continue US-Iran negotiations amid war rhetoric: What we know - Al Jazeera",
         "direction": "de-escalation",
@@ -4473,7 +4500,7 @@
         }
       },
       {
-        "event_id": "INFO-000106",
+        "event_id": "INFO-000108",
         "timestamp": "2026-10-31T12:15:37Z",
         "title": "Iran warns of unfettered retaliation if attacked as mediators try for peace - Al Jazeera",
         "direction": "escalation",
@@ -4538,7 +4565,7 @@
         }
       },
       {
-        "event_id": "INFO-000107",
+        "event_id": "INFO-000109",
         "timestamp": "2026-10-30T21:04:34Z",
         "title": "Pakistan army ‘cautiously optimistic’ about US-Iran mediation efforts - Al Jazeera",
         "direction": "de-escalation",
@@ -4603,7 +4630,7 @@
         }
       },
       {
-        "event_id": "INFO-000118",
+        "event_id": "INFO-000120",
         "timestamp": "2026-10-28T10:32:07Z",
         "title": "US moves Patriot missile defense system from Texas to Israel ahead of possible Iran strike - report - The Jerusalem Post",
         "direction": "escalation",
@@ -4668,7 +4695,7 @@
         }
       },
       {
-        "event_id": "INFO-000121",
+        "event_id": "INFO-000123",
         "timestamp": "2026-10-26T18:01:10Z",
         "title": "Middle East Officials Meet Discuss Deescalation Amidst Continued Houthi Attacks - Marine News Magazine",
         "direction": "de-escalation",
@@ -4733,7 +4760,7 @@
         }
       },
       {
-        "event_id": "INFO-000122",
+        "event_id": "INFO-000124",
         "timestamp": "2026-10-26T14:03:00Z",
         "title": "Middle East peace held back by US insistence that Iran is a threat, Oman’s foreign minister says - The Guardian",
         "direction": "escalation",
@@ -4798,7 +4825,7 @@
         }
       },
       {
-        "event_id": "INFO-000130",
+        "event_id": "INFO-000132",
         "timestamp": "2026-10-21T21:01:24Z",
         "title": "Iran threatens to target US political assets, infrastructure if new war erupts - Anadolu Ajansı",
         "direction": "escalation",
@@ -4863,7 +4890,7 @@
         }
       },
       {
-        "event_id": "INFO-000136",
+        "event_id": "INFO-000138",
         "timestamp": "2026-10-11T19:07:00Z",
         "title": "Iran calls U.S. response \"insufficient\" amid stalled talks to end the war - CBS News",
         "direction": "escalation",
@@ -4928,7 +4955,7 @@
         }
       },
       {
-        "event_id": "INFO-000140",
+        "event_id": "INFO-000142",
         "timestamp": "2026-10-04T21:41:47Z",
         "title": "Iran says no military solution to war as peace talks with US stall - France 24",
         "direction": "escalation",
@@ -4993,7 +5020,7 @@
         }
       },
       {
-        "event_id": "INFO-000146",
+        "event_id": "INFO-000148",
         "timestamp": "2026-10-01T22:03:33Z",
         "title": "Oil Extends Gain as Middle East Conflict Threatens to Escalate - Yahoo Finance",
         "direction": "escalation",
@@ -5058,7 +5085,7 @@
         }
       },
       {
-        "event_id": "INFO-000151",
+        "event_id": "INFO-000153",
         "timestamp": "2026-09-29T04:02:47Z",
         "title": "U.S., Iran hold separate mediator talks as Mideast oil exports hit war-time high - CNBC",
         "direction": "de-escalation",
@@ -5123,7 +5150,7 @@
         }
       },
       {
-        "event_id": "INFO-000152",
+        "event_id": "INFO-000154",
         "timestamp": "2026-09-29T02:39:46Z",
         "title": "Iran’s Araghchi meets Qatari mediators as US calls for nuclear talks - Al Jazeera",
         "direction": "de-escalation",
@@ -5188,7 +5215,7 @@
         }
       },
       {
-        "event_id": "INFO-000157",
+        "event_id": "INFO-000159",
         "timestamp": "2026-09-28T10:45:14Z",
         "title": "Trump rejected Iran's ceasefire proposal. What it means for U.S. allies in the Gulf - NPR",
         "direction": "escalation",
@@ -5241,19 +5268,19 @@
             "weighted_activity_change_pct": -61.9
           },
           "72h": {
-            "available": true,
-            "before_event_count": 13,
-            "after_event_count": 5,
-            "delta_event_count": -8,
-            "before_weighted_activity": 41.9,
-            "after_weighted_activity": 18.4,
-            "delta_weighted_activity": -23.5,
-            "weighted_activity_change_pct": -56.1
+            "available": false,
+            "before_event_count": null,
+            "after_event_count": null,
+            "delta_event_count": null,
+            "before_weighted_activity": null,
+            "after_weighted_activity": null,
+            "delta_weighted_activity": null,
+            "weighted_activity_change_pct": null
           }
         }
       },
       {
-        "event_id": "INFO-000158",
+        "event_id": "INFO-000160",
         "timestamp": "2026-09-27T21:21:00Z",
         "title": "Trump expects talks with Iran to resume this week after rejecting proposal - CBS News",
         "direction": "de-escalation",
@@ -5306,19 +5333,19 @@
             "weighted_activity_change_pct": -39.4
           },
           "72h": {
-            "available": true,
-            "before_event_count": 11,
-            "after_event_count": 7,
-            "delta_event_count": -4,
-            "before_weighted_activity": 35.9,
-            "after_weighted_activity": 24.4,
-            "delta_weighted_activity": -11.5,
-            "weighted_activity_change_pct": -32.0
+            "available": false,
+            "before_event_count": null,
+            "after_event_count": null,
+            "delta_event_count": null,
+            "before_weighted_activity": null,
+            "after_weighted_activity": null,
+            "delta_weighted_activity": null,
+            "weighted_activity_change_pct": null
           }
         }
       },
       {
-        "event_id": "INFO-000162",
+        "event_id": "INFO-000164",
         "timestamp": "2026-09-26T22:15:59Z",
         "title": "Trump rejects Iran deal to reopen Strait of Hormuz in seven days - BBC",
         "direction": "escalation",
@@ -5361,14 +5388,14 @@
             "weighted_activity_change_pct": 14.9
           },
           "48h": {
-            "available": true,
-            "before_event_count": 7,
-            "after_event_count": 8,
-            "delta_event_count": 1,
-            "before_weighted_activity": 21.65,
-            "after_weighted_activity": 24.45,
-            "delta_weighted_activity": 2.8,
-            "weighted_activity_change_pct": 12.9
+            "available": false,
+            "before_event_count": null,
+            "after_event_count": null,
+            "delta_event_count": null,
+            "before_weighted_activity": null,
+            "after_weighted_activity": null,
+            "delta_weighted_activity": null,
+            "weighted_activity_change_pct": null
           },
           "72h": {
             "available": false,
@@ -5383,7 +5410,7 @@
         }
       },
       {
-        "event_id": "INFO-000165",
+        "event_id": "INFO-000167",
         "timestamp": "2026-09-26T09:42:52Z",
         "title": "Trump ‘rejects’ Iran’s seven-day ceasefire proposal. What’s next? - Al Jazeera",
         "direction": "escalation",
@@ -5416,14 +5443,14 @@
             "weighted_activity_change_pct": 6.7
           },
           "24h": {
-            "available": true,
-            "before_event_count": 5,
-            "after_event_count": 6,
-            "delta_event_count": 1,
-            "before_weighted_activity": 15.25,
-            "after_weighted_activity": 20.65,
-            "delta_weighted_activity": 5.4,
-            "weighted_activity_change_pct": 35.4
+            "available": false,
+            "before_event_count": null,
+            "after_event_count": null,
+            "delta_event_count": null,
+            "before_weighted_activity": null,
+            "after_weighted_activity": null,
+            "delta_weighted_activity": null,
+            "weighted_activity_change_pct": null
           },
           "48h": {
             "available": false,
