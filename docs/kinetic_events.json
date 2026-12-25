@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:17:34.562870Z",
+  "generated_at": "2026-12-25T16:24:20.388821Z",
   "source_generated_at": "2026-12-25T09:02:27Z",
   "source_url": "https://raw.githubusercontent.com/mikloshetzer-sketch/me-security-monitor/main/data/iranstrike.json",
   "source_repository": "mikloshetzer-sketch/me-security-monitor",
@@ -7,15 +7,15 @@
   "window_days": 90,
   "cleaning_mode": "strict_kinetic_v2",
   "freshness": {
-    "required_today_utc": true,
+    "required_today_utc": false,
     "max_age_hours": 8.0
   },
   "source_event_count": 2349,
-  "event_count": 295,
-  "rejected_count": 2054,
+  "event_count": 294,
+  "rejected_count": 2055,
   "rejection_counts": {
     "category_not_kinetic": 922,
-    "outside_window": 783,
+    "outside_window": 784,
     "no_confirmed_action_language": 297,
     "context_or_hypothetical": 34,
     "retrospective_or_aftermath": 14,
@@ -23,14 +23,14 @@
   },
   "category_counts": {
     "missile": 120,
-    "strike": 57,
+    "strike": 56,
     "drone": 39,
     "ground": 33,
     "airstrike": 30,
     "explosion": 16
   },
   "severity_counts": {
-    "medium": 177,
+    "medium": 176,
     "high": 88,
     "low": 27,
     "critical": 3
@@ -39,7 +39,7 @@
     "Yemen": 81,
     "Unknown actor": 58,
     "Iran": 56,
-    "Israel": 52,
+    "Israel": 51,
     "United States": 27,
     "Saudi Arabia": 16,
     "Lebanon": 2,
@@ -7684,32 +7684,6 @@
       "description": "Houthis report 27 Saudi airstrikes in past 24 hours targeting civilian infrastructure including bridges and roads across multiple Yemeni governorates",
       "source_name": "CIG_telegram",
       "source_url": "https://t.me/CIG_telegram/84570",
-      "source_repository": "mikloshetzer-sketch/me-security-monitor",
-      "source_collection": "events",
-      "validation": {
-        "accepted": true,
-        "reason": "category_action_match",
-        "mode": "strict_kinetic_v2"
-      }
-    },
-    {
-      "event_id": "iranstrike-2c4xn2vv3hhc0",
-      "timestamp": "2026-09-26T15:21:40Z",
-      "event_type": "kinetic",
-      "subtype": "strike",
-      "category": "strike",
-      "severity": "medium",
-      "actor": "isr",
-      "actor_label": "Israel",
-      "actor_method": "raw_source.origin",
-      "target_country": "Lebanon",
-      "location": "Lebanon",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "description": "IDF fighter jets strike Hezbollah weapons cache in Sjoud-Jabel al-Rafiae area, southern Lebanon, in response to identified threat to Israeli forces",
-      "source_name": "abualiexpress",
-      "source_url": "https://t.me/abualiexpress/130837",
       "source_repository": "mikloshetzer-sketch/me-security-monitor",
       "source_collection": "events",
       "validation": {
