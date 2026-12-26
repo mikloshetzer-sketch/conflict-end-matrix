@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:24:21.540740+00:00",
+  "generated_at": "2026-12-26T15:36:51.490488+00:00",
   "model": "strategic_pressure_v1_2",
   "description": "Explainable strategic pressure layer for the United States-Iran conflict.",
   "scoring_formula": "final_event_score = existing_operational_component + strategic_modifier",
@@ -18,29 +18,29 @@
     "strategic_indicators": "data/strategic/strategic_indicators.json"
   },
   "statistics": {
-    "non_kinetic_events_loaded": 771,
-    "kinetic_events_loaded": 294,
+    "non_kinetic_events_loaded": 773,
+    "kinetic_events_loaded": 292,
     "unique_events_scanned": 1051,
-    "strategic_evidence_contributions": 395,
+    "strategic_evidence_contributions": 397,
     "evidence_contributions_by_actor": {
-      "usa": 138,
-      "iran": 257
+      "usa": 139,
+      "iran": 258
     },
     "scored_contributions_by_actor": {
-      "usa": 99,
-      "iran": 140
+      "usa": 100,
+      "iran": 141
     },
     "suppressed_duplicates_by_actor": {
       "usa": 39,
       "iran": 117
     },
     "contributions_by_source_layer": {
-      "non_kinetic": 389,
+      "non_kinetic": 391,
       "kinetic": 6
     },
     "evidence_indicator_counts": {
-      "iran:negotiation": 246,
-      "usa:negotiation": 114,
+      "iran:negotiation": 247,
+      "usa:negotiation": 115,
       "usa:presidential_warning": 15,
       "iran:hormuz_threat": 9,
       "usa:ceasefire_support": 9,
@@ -51,8 +51,8 @@
       "iran:strike_preparation": 1
     },
     "scored_indicator_counts": {
-      "iran:negotiation": 129,
-      "usa:negotiation": 79,
+      "iran:negotiation": 130,
+      "usa:negotiation": 80,
       "usa:presidential_warning": 15,
       "iran:hormuz_threat": 9,
       "usa:ceasefire_support": 5,
@@ -63,7 +63,7 @@
       "iran:strike_preparation": 1
     },
     "skipped_without_timestamp": 0,
-    "skipped_current_utc_day": 0,
+    "skipped_current_utc_day": 3,
     "history_day_count": 288
   },
   "configuration_warnings": [],
@@ -84,7 +84,7 @@
       "decrease_event_count": 1,
       "contributors": [
         {
-          "event_id": "INFO-000001",
+          "event_id": "INFO-000002",
           "timestamp": "2026-12-22T16:24:44+00:00",
           "date": "2026-12-22",
           "actor": "usa",
@@ -127,7 +127,7 @@
           "duplicate_daily_indicators": []
         },
         {
-          "event_id": "INFO-000002",
+          "event_id": "INFO-000003",
           "timestamp": "2026-12-22T14:43:00+00:00",
           "date": "2026-12-22",
           "actor": "usa",
@@ -170,13 +170,13 @@
           ]
         }
       ],
-      "weighted_score_7d": -6.0,
-      "pressure_index_7d": 38.0,
-      "pressure_level": "reduced",
+      "weighted_score_7d": -11.1,
+      "pressure_index_7d": 27.8,
+      "pressure_level": "low",
       "trend": "strong_decrease",
       "strongest_contributors": [
         {
-          "event_id": "INFO-000001",
+          "event_id": "INFO-000002",
           "timestamp": "2026-12-22T16:24:44+00:00",
           "date": "2026-12-22",
           "actor": "usa",
@@ -232,7 +232,7 @@
       "decrease_event_count": 1,
       "contributors": [
         {
-          "event_id": "INFO-000001",
+          "event_id": "INFO-000002",
           "timestamp": "2026-12-22T16:24:44+00:00",
           "date": "2026-12-22",
           "actor": "iran",
@@ -275,7 +275,7 @@
           "duplicate_daily_indicators": []
         },
         {
-          "event_id": "INFO-000002",
+          "event_id": "INFO-000003",
           "timestamp": "2026-12-22T14:43:00+00:00",
           "date": "2026-12-22",
           "actor": "iran",
@@ -318,13 +318,13 @@
           ]
         }
       ],
-      "weighted_score_7d": -2.45,
-      "pressure_index_7d": 45.1,
-      "pressure_level": "balanced",
+      "weighted_score_7d": -7.55,
+      "pressure_index_7d": 34.9,
+      "pressure_level": "reduced",
       "trend": "strong_decrease",
       "strongest_contributors": [
         {
-          "event_id": "INFO-000001",
+          "event_id": "INFO-000002",
           "timestamp": "2026-12-22T16:24:44+00:00",
           "date": "2026-12-22",
           "actor": "iran",
@@ -369,7 +369,7 @@
       ]
     },
     "overall": {
-      "pressure_index_7d": 41.55,
+      "pressure_index_7d": 31.35,
       "pressure_level": "reduced",
       "trend": "strong_decrease",
       "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"

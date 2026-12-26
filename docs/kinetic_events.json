@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-26T11:43:37.455542Z",
-  "source_generated_at": "2026-12-26T08:40:49Z",
+  "generated_at": "2026-12-26T15:36:50.611019Z",
+  "source_generated_at": "2026-12-26T15:18:31Z",
   "source_url": "https://raw.githubusercontent.com/mikloshetzer-sketch/me-security-monitor/main/data/iranstrike.json",
   "source_repository": "mikloshetzer-sketch/me-security-monitor",
   "source_dataset": "data/iranstrike.json",
   "window_days": 90,
   "cleaning_mode": "strict_kinetic_v2",
   "freshness": {
-    "required_today_utc": true,
+    "required_today_utc": false,
     "max_age_hours": 8.0
   },
-  "source_event_count": 2364,
-  "event_count": 291,
-  "rejected_count": 2073,
+  "source_event_count": 2370,
+  "event_count": 292,
+  "rejected_count": 2078,
   "rejection_counts": {
-    "category_not_kinetic": 932,
+    "category_not_kinetic": 937,
     "outside_window": 789,
     "no_confirmed_action_language": 300,
     "context_or_hypothetical": 34,
@@ -23,7 +23,7 @@
   },
   "category_counts": {
     "missile": 119,
-    "strike": 54,
+    "strike": 55,
     "drone": 40,
     "ground": 33,
     "airstrike": 29,
@@ -31,14 +31,14 @@
   },
   "severity_counts": {
     "medium": 173,
-    "high": 87,
+    "high": 88,
     "low": 28,
     "critical": 3
   },
   "actor_counts": {
     "Yemen": 82,
+    "Iran": 57,
     "Unknown actor": 57,
-    "Iran": 56,
     "Israel": 49,
     "United States": 27,
     "Saudi Arabia": 15,
@@ -48,6 +48,32 @@
     "Syria": 1
   },
   "events": [
+    {
+      "event_id": "iranstrike-1z6w73vy3ha80",
+      "timestamp": "2026-12-26T09:18:01Z",
+      "event_type": "kinetic",
+      "subtype": "strike",
+      "category": "strike",
+      "severity": "high",
+      "actor": "irn",
+      "actor_label": "Iran",
+      "actor_method": "raw_source.origin",
+      "target_country": "Persian Gulf",
+      "location": "Persian Gulf",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "description": "Iran has attacked three Qatari LNG tankers in the Strait of Hormuz and Persian Gulf since December 7, including the tanker Al-Shamal; Qatar condemned the attacks at the UN",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/135897",
+      "source_repository": "mikloshetzer-sketch/me-security-monitor",
+      "source_collection": "events",
+      "validation": {
+        "accepted": true,
+        "reason": "category_action_match",
+        "mode": "strict_kinetic_v2"
+      }
+    },
     {
       "event_id": "iranstrike-ve6fukixxk00",
       "timestamp": "2026-12-26T02:34:48Z",
