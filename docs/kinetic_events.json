@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:50:49.246417Z",
+  "generated_at": "2026-12-27T15:58:50.328049Z",
   "source_generated_at": "2026-12-27T09:28:17Z",
   "source_url": "https://raw.githubusercontent.com/mikloshetzer-sketch/me-security-monitor/main/data/iranstrike.json",
   "source_repository": "mikloshetzer-sketch/me-security-monitor",
@@ -7,15 +7,15 @@
   "window_days": 90,
   "cleaning_mode": "strict_kinetic_v2",
   "freshness": {
-    "required_today_utc": true,
+    "required_today_utc": false,
     "max_age_hours": 8.0
   },
   "source_event_count": 2414,
-  "event_count": 301,
-  "rejected_count": 2113,
+  "event_count": 300,
+  "rejected_count": 2114,
   "rejection_counts": {
     "category_not_kinetic": 959,
-    "outside_window": 792,
+    "outside_window": 793,
     "no_confirmed_action_language": 309,
     "context_or_hypothetical": 35,
     "retrospective_or_aftermath": 14,
@@ -24,7 +24,7 @@
   "category_counts": {
     "missile": 119,
     "strike": 59,
-    "drone": 42,
+    "drone": 41,
     "ground": 33,
     "airstrike": 32,
     "explosion": 16
@@ -32,7 +32,7 @@
   "severity_counts": {
     "medium": 181,
     "high": 89,
-    "low": 28,
+    "low": 27,
     "critical": 3
   },
   "actor_counts": {
@@ -44,7 +44,6 @@
     "Saudi Arabia": 16,
     "Iraq": 2,
     "Lebanon": 2,
-    "Jordan": 1,
     "Syria": 1
   },
   "events": [
@@ -7840,32 +7839,6 @@
       "description": "Iranian cruise missile strikes U.S.-contracted vessel St. Helena in Strait of Hormuz, injuring 8 U.S. Marines aboard",
       "source_name": "CIG_telegram",
       "source_url": "https://t.me/CIG_telegram/84688",
-      "source_repository": "mikloshetzer-sketch/me-security-monitor",
-      "source_collection": "events",
-      "validation": {
-        "accepted": true,
-        "reason": "category_action_match",
-        "mode": "strict_kinetic_v2"
-      }
-    },
-    {
-      "event_id": "iranstrike-k4wairj2ecg0",
-      "timestamp": "2026-09-28T15:48:53Z",
-      "event_type": "kinetic",
-      "subtype": "drone",
-      "category": "drone",
-      "severity": "low",
-      "actor": "jor",
-      "actor_label": "Jordan",
-      "actor_method": "raw_source.origin",
-      "target_country": "Jordan",
-      "location": "Jordan",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "description": "IDF intercepts drone crossing from east (Jordan border) attempting to smuggle weapons into Israel, 9 Kalashnikov rifles and ammunition recovered",
-      "source_name": "abualiexpress",
-      "source_url": "https://t.me/abualiexpress/130968",
       "source_repository": "mikloshetzer-sketch/me-security-monitor",
       "source_collection": "events",
       "validation": {

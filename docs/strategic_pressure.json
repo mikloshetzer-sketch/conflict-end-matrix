@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:36:51.490488+00:00",
+  "generated_at": "2026-12-27T15:58:51.000956+00:00",
   "model": "strategic_pressure_v1_2",
   "description": "Explainable strategic pressure layer for the United States-Iran conflict.",
   "scoring_formula": "final_event_score = existing_operational_component + strategic_modifier",
@@ -19,8 +19,8 @@
   },
   "statistics": {
     "non_kinetic_events_loaded": 773,
-    "kinetic_events_loaded": 292,
-    "unique_events_scanned": 1051,
+    "kinetic_events_loaded": 300,
+    "unique_events_scanned": 1058,
     "strategic_evidence_contributions": 397,
     "evidence_contributions_by_actor": {
       "usa": 139,
@@ -63,33 +63,33 @@
       "iran:strike_preparation": 1
     },
     "skipped_without_timestamp": 0,
-    "skipped_current_utc_day": 3,
-    "history_day_count": 288
+    "skipped_current_utc_day": 6,
+    "history_day_count": 291
   },
   "configuration_warnings": [],
   "status": "ok",
-  "latest_complete_utc_day": "2026-12-22",
+  "latest_complete_utc_day": "2026-12-25",
   "current": {
-    "date": "2026-12-22",
+    "date": "2026-12-25",
     "calculation_mode": "live",
     "usa": {
       "raw_score": -6.0,
       "positive_score": 0.0,
       "negative_score": -6.0,
-      "event_count": 2,
+      "event_count": 1,
       "scored_event_count": 1,
-      "evidence_event_count": 2,
-      "suppressed_duplicate_count": 1,
+      "evidence_event_count": 1,
+      "suppressed_duplicate_count": 0,
       "increase_event_count": 0,
       "decrease_event_count": 1,
       "contributors": [
         {
           "event_id": "INFO-000002",
-          "timestamp": "2026-12-22T16:24:44+00:00",
-          "date": "2026-12-22",
+          "timestamp": "2026-12-25T03:39:55+00:00",
+          "date": "2026-12-25",
           "actor": "usa",
           "bilateral_event": true,
-          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source_layer": "non_kinetic",
           "event_type": "diplomatic",
           "event_direction": "mixed",
@@ -116,72 +116,29 @@
               "recognition_rule_count": 2
             }
           ],
-          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbk9lSEVVSVgzdUtVQ2NQTC1kMVVTOXE2T2gtWjFXQjNFNEZ4cE1QMHJZV1RiSEhhb01aeDZkUzlROHFUdXBGT1FHb3NqZ2lNRXJ4T2FSeVhSMlFidXZLMVAtSFVZU3F6UXJSLVozN3FBSFRsaW5PRDVsSUpCd1IwTlNjOFBxbWkxemdpMnF0Vi1qMUtuMnlKdW45OG5WcmhXUnk0aGNCVVFMMDlrdW9CMmxvQl95N2tjTUJTSnJHenB1dWxUNnlhM1ZB?oc=5",
-          "existing_event_score": 2.0,
-          "existing_direction_score": 0.0,
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3pick5FZVhrc1dGYUptUjZWbl84MVJmREJSN3J4Wm9PVmVmR3JmZ2d3VFhwMVE5THlFd0poeTgzT3V3TkF3UlF4Q1N0Z1NNdno4Z19ZXzFtenBBSUJFX0JNRUF1RXdUd1NpMENpSXJ3QV82bDh4bmRtTE9KbDlndlgzVG5oMEJHaEFYVG4zVERQY01pR3U1LW1uc9IBoAFBVV95cUxNdjQ4WUJTYUkyNUZ6ZlNOcFRqMzVSbWpQSVpmOE1vVVczODVseER2Tmg1ejlfdlVuQmh2aDZBUDVHcF9QTnVfbzFjTU1VdlZSSkFhUXhZSVNoTUlDOEtkdXZka2swUkc1eGFLV2Nxd28weVFqZVFTTUR4WjdWNS1UdFlKWUtDeVZqVVVzbzFINlJ6ckw4MzltVEdNRTFxd0Jy?oc=5",
+          "existing_event_score": 4.0,
+          "existing_direction_score": 1.0,
           "winning_daily_indicators": [
             "negotiation"
           ],
           "duplicate_daily_indicators": []
-        },
-        {
-          "event_id": "INFO-000003",
-          "timestamp": "2026-12-22T14:43:00+00:00",
-          "date": "2026-12-22",
-          "actor": "usa",
-          "bilateral_event": true,
-          "title": "US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
-          "source_layer": "non_kinetic",
-          "event_type": "ceasefire",
-          "event_direction": "mixed",
-          "operational_component": 0.0,
-          "strategic_modifier": -6.0,
-          "context_multiplier": 1.0,
-          "original_final_score": -6.0,
-          "final_score": 0.0,
-          "duplicate_indicator_evidence": true,
-          "daily_score_suppressed": true,
-          "suppression_reason": "Another event was selected as the strongest evidence for the same actor, UTC date and strategic indicator.",
-          "primary_daily_indicator": null,
-          "indicators": [
-            {
-              "id": "negotiation",
-              "name": "Negotiation",
-              "score": -6.0,
-              "direction": "decrease",
-              "interest": {
-                "id": "avoid_full_scale_war",
-                "name": "Avoid full-scale regional war",
-                "weight": 10.0
-              },
-              "recognition_rule_count": 2
-            }
-          ],
-          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
-          "source": "\"middle east conflict when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUnpOd3Rsc1o2U09UeV8zd1JnU0tySU5PcERETUZtNFFOMWZDLUhLMENEalNLWWhaSDY3TXZVZHN2em9sbnJWeFotNktsc0t3QVRGYzExeDdFRGdBa2pXczFzRjNTNmduaXRyNGNuajR3T05WWE4wUDBHY0tBQUcyLWNyaw?oc=5",
-          "existing_event_score": 0.0,
-          "existing_direction_score": 0.0,
-          "winning_daily_indicators": [],
-          "duplicate_daily_indicators": [
-            "negotiation"
-          ]
         }
       ],
-      "weighted_score_7d": -11.1,
-      "pressure_index_7d": 27.8,
+      "weighted_score_7d": -11.7,
+      "pressure_index_7d": 26.6,
       "pressure_level": "low",
       "trend": "strong_decrease",
       "strongest_contributors": [
         {
           "event_id": "INFO-000002",
-          "timestamp": "2026-12-22T16:24:44+00:00",
-          "date": "2026-12-22",
+          "timestamp": "2026-12-25T03:39:55+00:00",
+          "date": "2026-12-25",
           "actor": "usa",
           "bilateral_event": true,
-          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source_layer": "non_kinetic",
           "event_type": "diplomatic",
           "event_direction": "mixed",
@@ -208,11 +165,11 @@
               "recognition_rule_count": 2
             }
           ],
-          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbk9lSEVVSVgzdUtVQ2NQTC1kMVVTOXE2T2gtWjFXQjNFNEZ4cE1QMHJZV1RiSEhhb01aeDZkUzlROHFUdXBGT1FHb3NqZ2lNRXJ4T2FSeVhSMlFidXZLMVAtSFVZU3F6UXJSLVozN3FBSFRsaW5PRDVsSUpCd1IwTlNjOFBxbWkxemdpMnF0Vi1qMUtuMnlKdW45OG5WcmhXUnk0aGNCVVFMMDlrdW9CMmxvQl95N2tjTUJTSnJHenB1dWxUNnlhM1ZB?oc=5",
-          "existing_event_score": 2.0,
-          "existing_direction_score": 0.0,
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3pick5FZVhrc1dGYUptUjZWbl84MVJmREJSN3J4Wm9PVmVmR3JmZ2d3VFhwMVE5THlFd0poeTgzT3V3TkF3UlF4Q1N0Z1NNdno4Z19ZXzFtenBBSUJFX0JNRUF1RXdUd1NpMENpSXJ3QV82bDh4bmRtTE9KbDlndlgzVG5oMEJHaEFYVG4zVERQY01pR3U1LW1uc9IBoAFBVV95cUxNdjQ4WUJTYUkyNUZ6ZlNOcFRqMzVSbWpQSVpmOE1vVVczODVseER2Tmg1ejlfdlVuQmh2aDZBUDVHcF9QTnVfbzFjTU1VdlZSSkFhUXhZSVNoTUlDOEtkdXZka2swUkc1eGFLV2Nxd28weVFqZVFTTUR4WjdWNS1UdFlKWUtDeVZqVVVzbzFINlJ6ckw4MzltVEdNRTFxd0Jy?oc=5",
+          "existing_event_score": 4.0,
+          "existing_direction_score": 1.0,
           "winning_daily_indicators": [
             "negotiation"
           ],
@@ -224,20 +181,20 @@
       "raw_score": -6.0,
       "positive_score": 0.0,
       "negative_score": -6.0,
-      "event_count": 2,
+      "event_count": 1,
       "scored_event_count": 1,
-      "evidence_event_count": 2,
-      "suppressed_duplicate_count": 1,
+      "evidence_event_count": 1,
+      "suppressed_duplicate_count": 0,
       "increase_event_count": 0,
       "decrease_event_count": 1,
       "contributors": [
         {
           "event_id": "INFO-000002",
-          "timestamp": "2026-12-22T16:24:44+00:00",
-          "date": "2026-12-22",
+          "timestamp": "2026-12-25T03:39:55+00:00",
+          "date": "2026-12-25",
           "actor": "iran",
           "bilateral_event": true,
-          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source_layer": "non_kinetic",
           "event_type": "diplomatic",
           "event_direction": "mixed",
@@ -264,72 +221,29 @@
               "recognition_rule_count": 2
             }
           ],
-          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbk9lSEVVSVgzdUtVQ2NQTC1kMVVTOXE2T2gtWjFXQjNFNEZ4cE1QMHJZV1RiSEhhb01aeDZkUzlROHFUdXBGT1FHb3NqZ2lNRXJ4T2FSeVhSMlFidXZLMVAtSFVZU3F6UXJSLVozN3FBSFRsaW5PRDVsSUpCd1IwTlNjOFBxbWkxemdpMnF0Vi1qMUtuMnlKdW45OG5WcmhXUnk0aGNCVVFMMDlrdW9CMmxvQl95N2tjTUJTSnJHenB1dWxUNnlhM1ZB?oc=5",
-          "existing_event_score": 2.0,
-          "existing_direction_score": 0.0,
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3pick5FZVhrc1dGYUptUjZWbl84MVJmREJSN3J4Wm9PVmVmR3JmZ2d3VFhwMVE5THlFd0poeTgzT3V3TkF3UlF4Q1N0Z1NNdno4Z19ZXzFtenBBSUJFX0JNRUF1RXdUd1NpMENpSXJ3QV82bDh4bmRtTE9KbDlndlgzVG5oMEJHaEFYVG4zVERQY01pR3U1LW1uc9IBoAFBVV95cUxNdjQ4WUJTYUkyNUZ6ZlNOcFRqMzVSbWpQSVpmOE1vVVczODVseER2Tmg1ejlfdlVuQmh2aDZBUDVHcF9QTnVfbzFjTU1VdlZSSkFhUXhZSVNoTUlDOEtkdXZka2swUkc1eGFLV2Nxd28weVFqZVFTTUR4WjdWNS1UdFlKWUtDeVZqVVVzbzFINlJ6ckw4MzltVEdNRTFxd0Jy?oc=5",
+          "existing_event_score": 4.0,
+          "existing_direction_score": 1.0,
           "winning_daily_indicators": [
             "negotiation"
           ],
           "duplicate_daily_indicators": []
-        },
-        {
-          "event_id": "INFO-000003",
-          "timestamp": "2026-12-22T14:43:00+00:00",
-          "date": "2026-12-22",
-          "actor": "iran",
-          "bilateral_event": true,
-          "title": "US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
-          "source_layer": "non_kinetic",
-          "event_type": "ceasefire",
-          "event_direction": "mixed",
-          "operational_component": 0.0,
-          "strategic_modifier": -6.0,
-          "context_multiplier": 1.0,
-          "original_final_score": -6.0,
-          "final_score": 0.0,
-          "duplicate_indicator_evidence": true,
-          "daily_score_suppressed": true,
-          "suppression_reason": "Another event was selected as the strongest evidence for the same actor, UTC date and strategic indicator.",
-          "primary_daily_indicator": null,
-          "indicators": [
-            {
-              "id": "negotiation",
-              "name": "Negotiation",
-              "score": -6.0,
-              "direction": "decrease",
-              "interest": {
-                "id": "avoid_regime_destroying_war",
-                "name": "Avoid regime-destroying war",
-                "weight": 10.0
-              },
-              "recognition_rule_count": 2
-            }
-          ],
-          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
-          "source": "\"middle east conflict when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUnpOd3Rsc1o2U09UeV8zd1JnU0tySU5PcERETUZtNFFOMWZDLUhLMENEalNLWWhaSDY3TXZVZHN2em9sbnJWeFotNktsc0t3QVRGYzExeDdFRGdBa2pXczFzRjNTNmduaXRyNGNuajR3T05WWE4wUDBHY0tBQUcyLWNyaw?oc=5",
-          "existing_event_score": 0.0,
-          "existing_direction_score": 0.0,
-          "winning_daily_indicators": [],
-          "duplicate_daily_indicators": [
-            "negotiation"
-          ]
         }
       ],
-      "weighted_score_7d": -7.55,
-      "pressure_index_7d": 34.9,
+      "weighted_score_7d": -8.9,
+      "pressure_index_7d": 32.2,
       "pressure_level": "reduced",
       "trend": "strong_decrease",
       "strongest_contributors": [
         {
           "event_id": "INFO-000002",
-          "timestamp": "2026-12-22T16:24:44+00:00",
-          "date": "2026-12-22",
+          "timestamp": "2026-12-25T03:39:55+00:00",
+          "date": "2026-12-25",
           "actor": "iran",
           "bilateral_event": true,
-          "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "title": "Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source_layer": "non_kinetic",
           "event_type": "diplomatic",
           "event_direction": "mixed",
@@ -356,11 +270,11 @@
               "recognition_rule_count": 2
             }
           ],
-          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - PBS",
+          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says he hasn't made a final decision on Iran, 'not happy' with current negotiations - ABC News - Breaking News, Latest News and Videos",
           "source": "\"iran israel usa war when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbk9lSEVVSVgzdUtVQ2NQTC1kMVVTOXE2T2gtWjFXQjNFNEZ4cE1QMHJZV1RiSEhhb01aeDZkUzlROHFUdXBGT1FHb3NqZ2lNRXJ4T2FSeVhSMlFidXZLMVAtSFVZU3F6UXJSLVozN3FBSFRsaW5PRDVsSUpCd1IwTlNjOFBxbWkxemdpMnF0Vi1qMUtuMnlKdW45OG5WcmhXUnk0aGNCVVFMMDlrdW9CMmxvQl95N2tjTUJTSnJHenB1dWxUNnlhM1ZB?oc=5",
-          "existing_event_score": 2.0,
-          "existing_direction_score": 0.0,
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3pick5FZVhrc1dGYUptUjZWbl84MVJmREJSN3J4Wm9PVmVmR3JmZ2d3VFhwMVE5THlFd0poeTgzT3V3TkF3UlF4Q1N0Z1NNdno4Z19ZXzFtenBBSUJFX0JNRUF1RXdUd1NpMENpSXJ3QV82bDh4bmRtTE9KbDlndlgzVG5oMEJHaEFYVG4zVERQY01pR3U1LW1uc9IBoAFBVV95cUxNdjQ4WUJTYUkyNUZ6ZlNOcFRqMzVSbWpQSVpmOE1vVVczODVseER2Tmg1ejlfdlVuQmh2aDZBUDVHcF9QTnVfbzFjTU1VdlZSSkFhUXhZSVNoTUlDOEtkdXZka2swUkc1eGFLV2Nxd28weVFqZVFTTUR4WjdWNS1UdFlKWUtDeVZqVVVzbzFINlJ6ckw4MzltVEdNRTFxd0Jy?oc=5",
+          "existing_event_score": 4.0,
+          "existing_direction_score": 1.0,
           "winning_daily_indicators": [
             "negotiation"
           ],
@@ -369,8 +283,8 @@
       ]
     },
     "overall": {
-      "pressure_index_7d": 31.35,
-      "pressure_level": "reduced",
+      "pressure_index_7d": 29.4,
+      "pressure_level": "low",
       "trend": "strong_decrease",
       "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
     }
