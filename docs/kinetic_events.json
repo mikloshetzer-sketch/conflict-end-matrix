@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:36:25.307201Z",
+  "generated_at": "2026-12-29T17:03:05.369917Z",
   "source_generated_at": "2026-12-29T10:02:59Z",
   "source_url": "https://raw.githubusercontent.com/mikloshetzer-sketch/me-security-monitor/main/data/iranstrike.json",
   "source_repository": "mikloshetzer-sketch/me-security-monitor",
@@ -7,22 +7,22 @@
   "window_days": 90,
   "cleaning_mode": "strict_kinetic_v2",
   "freshness": {
-    "required_today_utc": true,
+    "required_today_utc": false,
     "max_age_hours": 8.0
   },
   "source_event_count": 2440,
-  "event_count": 308,
-  "rejected_count": 2132,
+  "event_count": 307,
+  "rejected_count": 2133,
   "rejection_counts": {
     "category_not_kinetic": 972,
-    "outside_window": 795,
+    "outside_window": 796,
     "no_confirmed_action_language": 311,
     "context_or_hypothetical": 36,
     "retrospective_or_aftermath": 14,
     "alert_only": 4
   },
   "category_counts": {
-    "missile": 119,
+    "missile": 118,
     "strike": 59,
     "drone": 43,
     "airstrike": 34,
@@ -30,13 +30,13 @@
     "explosion": 19
   },
   "severity_counts": {
-    "medium": 189,
+    "medium": 188,
     "high": 88,
     "low": 28,
     "critical": 3
   },
   "actor_counts": {
-    "Yemen": 85,
+    "Yemen": 84,
     "Israel": 63,
     "Unknown actor": 58,
     "Iran": 55,
@@ -8021,32 +8021,6 @@
       "description": "Yemeni ballistic missiles strike Saudi Aramco's North Ghawar production facility in eastern Saudi Arabia, causing fires and damage to world's largest oilfield",
       "source_name": "CIG_telegram",
       "source_url": "https://t.me/CIG_telegram/84762",
-      "source_repository": "mikloshetzer-sketch/me-security-monitor",
-      "source_collection": "events",
-      "validation": {
-        "accepted": true,
-        "reason": "category_action_match",
-        "mode": "strict_kinetic_v2"
-      }
-    },
-    {
-      "event_id": "iranstrike-1rpddxxi2xuo0",
-      "timestamp": "2026-09-30T15:51:32Z",
-      "event_type": "kinetic",
-      "subtype": "missile",
-      "category": "missile",
-      "severity": "medium",
-      "actor": "yem",
-      "actor_label": "Yemen",
-      "actor_method": "raw_source.origin",
-      "target_country": "",
-      "location": "",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "description": "Yemeni ballistic missiles target Saudi Arabia, smoke seen rising from East-West Pipeline or nearby facility",
-      "source_name": "CIG_telegram",
-      "source_url": "https://t.me/CIG_telegram/84758",
       "source_repository": "mikloshetzer-sketch/me-security-monitor",
       "source_collection": "events",
       "validation": {
