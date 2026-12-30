@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-29T17:03:05.369917Z",
-  "source_generated_at": "2026-12-29T10:02:59Z",
+  "generated_at": "2026-12-30T12:53:32.711245Z",
+  "source_generated_at": "2026-12-30T11:20:01Z",
   "source_url": "https://raw.githubusercontent.com/mikloshetzer-sketch/me-security-monitor/main/data/iranstrike.json",
   "source_repository": "mikloshetzer-sketch/me-security-monitor",
   "source_dataset": "data/iranstrike.json",
   "window_days": 90,
   "cleaning_mode": "strict_kinetic_v2",
   "freshness": {
-    "required_today_utc": false,
+    "required_today_utc": true,
     "max_age_hours": 8.0
   },
-  "source_event_count": 2440,
+  "source_event_count": 2452,
   "event_count": 307,
-  "rejected_count": 2133,
+  "rejected_count": 2145,
   "rejection_counts": {
-    "category_not_kinetic": 972,
-    "outside_window": 796,
-    "no_confirmed_action_language": 311,
-    "context_or_hypothetical": 36,
+    "category_not_kinetic": 979,
+    "outside_window": 797,
+    "no_confirmed_action_language": 313,
+    "context_or_hypothetical": 38,
     "retrospective_or_aftermath": 14,
     "alert_only": 4
   },
   "category_counts": {
-    "missile": 118,
-    "strike": 59,
+    "missile": 117,
+    "strike": 60,
     "drone": 43,
     "airstrike": 34,
     "ground": 34,
     "explosion": 19
   },
   "severity_counts": {
-    "medium": 188,
-    "high": 88,
+    "medium": 189,
+    "high": 87,
     "low": 28,
     "critical": 3
   },
   "actor_counts": {
-    "Yemen": 84,
-    "Israel": 63,
+    "Yemen": 83,
+    "Israel": 64,
     "Unknown actor": 58,
     "Iran": 55,
     "United States": 27,
@@ -47,6 +47,32 @@
     "Syria": 1
   },
   "events": [
+    {
+      "event_id": "iranstrike-1vjlbf8a1twg0",
+      "timestamp": "2026-12-29T13:13:58Z",
+      "event_type": "kinetic",
+      "subtype": "strike",
+      "category": "strike",
+      "severity": "medium",
+      "actor": "isr",
+      "actor_label": "Israel",
+      "actor_method": "raw_source.origin",
+      "target_country": "Lebanon",
+      "location": "Lebanon",
+      "latitude": null,
+      "longitude": null,
+      "map_visualizable": false,
+      "description": "IDF fighter jets strike the village of Mahibib in southern Lebanon after 53 hours without strikes in Lebanon",
+      "source_name": "abualiexpress",
+      "source_url": "https://t.me/abualiexpress/136114",
+      "source_repository": "mikloshetzer-sketch/me-security-monitor",
+      "source_collection": "events",
+      "validation": {
+        "accepted": true,
+        "reason": "category_action_match",
+        "mode": "strict_kinetic_v2"
+      }
+    },
     {
       "event_id": "iranstrike-2qtdn21fl6600",
       "timestamp": "2026-12-28T18:01:44Z",
@@ -7995,32 +8021,6 @@
       "description": "Ansarullah launches major offensives across Taiz front including Habashi mountain, Jurdad heights, retakes Jabal Qurfan and Wadi AlAjram, advances toward Darahah with heavy clashes continuing",
       "source_name": "CIG_telegram",
       "source_url": "https://t.me/CIG_telegram/84872",
-      "source_repository": "mikloshetzer-sketch/me-security-monitor",
-      "source_collection": "events",
-      "validation": {
-        "accepted": true,
-        "reason": "category_action_match",
-        "mode": "strict_kinetic_v2"
-      }
-    },
-    {
-      "event_id": "iranstrike-3actoxj0lzy00",
-      "timestamp": "2026-09-30T17:32:34Z",
-      "event_type": "kinetic",
-      "subtype": "missile",
-      "category": "missile",
-      "severity": "high",
-      "actor": "yem",
-      "actor_label": "Yemen",
-      "actor_method": "raw_source.origin",
-      "target_country": "",
-      "location": "",
-      "latitude": null,
-      "longitude": null,
-      "map_visualizable": false,
-      "description": "Yemeni ballistic missiles strike Saudi Aramco's North Ghawar production facility in eastern Saudi Arabia, causing fires and damage to world's largest oilfield",
-      "source_name": "CIG_telegram",
-      "source_url": "https://t.me/CIG_telegram/84762",
       "source_repository": "mikloshetzer-sketch/me-security-monitor",
       "source_collection": "events",
       "validation": {
