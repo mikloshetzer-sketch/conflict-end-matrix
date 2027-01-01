@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:04:08.762635+00:00",
+  "generated_at": "2027-01-01T17:14:26.046360+00:00",
   "model": "strategic_pressure_v1_2",
   "description": "Explainable strategic pressure layer for the United States-Iran conflict.",
   "scoring_formula": "final_event_score = existing_operational_component + strategic_modifier",
@@ -18,29 +18,29 @@
     "strategic_indicators": "data/strategic/strategic_indicators.json"
   },
   "statistics": {
-    "non_kinetic_events_loaded": 780,
+    "non_kinetic_events_loaded": 784,
     "kinetic_events_loaded": 311,
-    "unique_events_scanned": 1076,
-    "strategic_evidence_contributions": 400,
+    "unique_events_scanned": 1080,
+    "strategic_evidence_contributions": 402,
     "evidence_contributions_by_actor": {
-      "usa": 139,
-      "iran": 261
+      "usa": 140,
+      "iran": 262
     },
     "scored_contributions_by_actor": {
-      "usa": 100,
-      "iran": 143
+      "usa": 101,
+      "iran": 144
     },
     "suppressed_duplicates_by_actor": {
       "usa": 39,
       "iran": 118
     },
     "contributions_by_source_layer": {
-      "non_kinetic": 394,
+      "non_kinetic": 396,
       "kinetic": 6
     },
     "evidence_indicator_counts": {
-      "iran:negotiation": 250,
-      "usa:negotiation": 115,
+      "iran:negotiation": 251,
+      "usa:negotiation": 116,
       "usa:presidential_warning": 15,
       "iran:hormuz_threat": 9,
       "usa:ceasefire_support": 9,
@@ -51,8 +51,8 @@
       "iran:strike_preparation": 1
     },
     "scored_indicator_counts": {
-      "iran:negotiation": 132,
-      "usa:negotiation": 80,
+      "iran:negotiation": 133,
+      "usa:negotiation": 81,
       "usa:presidential_warning": 15,
       "iran:hormuz_threat": 9,
       "usa:ceasefire_support": 5,
@@ -63,36 +63,19 @@
       "iran:strike_preparation": 1
     },
     "skipped_without_timestamp": 0,
-    "skipped_current_utc_day": 2,
-    "history_day_count": 294
+    "skipped_current_utc_day": 1,
+    "history_day_count": 297
   },
   "configuration_warnings": [],
   "status": "ok",
-  "latest_complete_utc_day": "2026-12-28",
+  "latest_complete_utc_day": "2026-12-31",
   "current": {
-    "date": "2026-12-28",
+    "date": "2026-12-31",
     "calculation_mode": "live",
     "usa": {
-      "raw_score": 0.0,
+      "raw_score": -6.0,
       "positive_score": 0.0,
-      "negative_score": 0.0,
-      "event_count": 0,
-      "scored_event_count": 0,
-      "evidence_event_count": 0,
-      "suppressed_duplicate_count": 0,
-      "increase_event_count": 0,
-      "decrease_event_count": 0,
-      "contributors": [],
-      "weighted_score_7d": -4.2,
-      "pressure_index_7d": 41.6,
-      "pressure_level": "reduced",
-      "trend": "increase",
-      "strongest_contributors": []
-    },
-    "iran": {
-      "raw_score": -2.0,
-      "positive_score": 0.0,
-      "negative_score": -2.0,
+      "negative_score": -6.0,
       "event_count": 1,
       "scored_event_count": 1,
       "evidence_event_count": 1,
@@ -102,19 +85,124 @@
       "contributors": [
         {
           "event_id": "INFO-000004",
-          "timestamp": "2026-12-28T17:03:00+00:00",
-          "date": "2026-12-28",
-          "actor": "iran",
+          "timestamp": "2026-12-31T08:52:00+00:00",
+          "date": "2026-12-31",
+          "actor": "usa",
           "bilateral_event": true,
-          "title": "Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
+          "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
           "source_layer": "non_kinetic",
           "event_type": "diplomatic",
-          "event_direction": "escalation",
-          "operational_component": 4.0,
+          "event_direction": "mixed",
+          "operational_component": 0.0,
           "strategic_modifier": -6.0,
           "context_multiplier": 1.0,
-          "original_final_score": -2.0,
-          "final_score": -2.0,
+          "original_final_score": -6.0,
+          "final_score": -6.0,
+          "duplicate_indicator_evidence": false,
+          "daily_score_suppressed": false,
+          "suppression_reason": null,
+          "primary_daily_indicator": "negotiation",
+          "indicators": [
+            {
+              "id": "negotiation",
+              "name": "Negotiation",
+              "score": -6.0,
+              "direction": "decrease",
+              "interest": {
+                "id": "avoid_full_scale_war",
+                "name": "Avoid full-scale regional war",
+                "weight": 10.0
+              },
+              "recognition_rule_count": 2
+            }
+          ],
+          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+          "source": "\"middle east conflict when:7d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+          "existing_event_score": -2.0,
+          "existing_direction_score": 0.0,
+          "winning_daily_indicators": [
+            "negotiation"
+          ],
+          "duplicate_daily_indicators": []
+        }
+      ],
+      "weighted_score_7d": -6.9,
+      "pressure_index_7d": 36.2,
+      "pressure_level": "reduced",
+      "trend": "strong_decrease",
+      "strongest_contributors": [
+        {
+          "event_id": "INFO-000004",
+          "timestamp": "2026-12-31T08:52:00+00:00",
+          "date": "2026-12-31",
+          "actor": "usa",
+          "bilateral_event": true,
+          "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+          "source_layer": "non_kinetic",
+          "event_type": "diplomatic",
+          "event_direction": "mixed",
+          "operational_component": 0.0,
+          "strategic_modifier": -6.0,
+          "context_multiplier": 1.0,
+          "original_final_score": -6.0,
+          "final_score": -6.0,
+          "duplicate_indicator_evidence": false,
+          "daily_score_suppressed": false,
+          "suppression_reason": null,
+          "primary_daily_indicator": "negotiation",
+          "indicators": [
+            {
+              "id": "negotiation",
+              "name": "Negotiation",
+              "score": -6.0,
+              "direction": "decrease",
+              "interest": {
+                "id": "avoid_full_scale_war",
+                "name": "Avoid full-scale regional war",
+                "weight": 10.0
+              },
+              "recognition_rule_count": 2
+            }
+          ],
+          "reason": "United States: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+          "source": "\"middle east conflict when:7d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+          "existing_event_score": -2.0,
+          "existing_direction_score": 0.0,
+          "winning_daily_indicators": [
+            "negotiation"
+          ],
+          "duplicate_daily_indicators": []
+        }
+      ]
+    },
+    "iran": {
+      "raw_score": -6.0,
+      "positive_score": 0.0,
+      "negative_score": -6.0,
+      "event_count": 1,
+      "scored_event_count": 1,
+      "evidence_event_count": 1,
+      "suppressed_duplicate_count": 0,
+      "increase_event_count": 0,
+      "decrease_event_count": 1,
+      "contributors": [
+        {
+          "event_id": "INFO-000004",
+          "timestamp": "2026-12-31T08:52:00+00:00",
+          "date": "2026-12-31",
+          "actor": "iran",
+          "bilateral_event": true,
+          "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+          "source_layer": "non_kinetic",
+          "event_type": "diplomatic",
+          "event_direction": "mixed",
+          "operational_component": 0.0,
+          "strategic_modifier": -6.0,
+          "context_multiplier": 1.0,
+          "original_final_score": -6.0,
+          "final_score": -6.0,
           "duplicate_indicator_evidence": false,
           "daily_score_suppressed": false,
           "suppression_reason": null,
@@ -133,11 +221,11 @@
               "recognition_rule_count": 2
             }
           ],
-          "reason": "Iran: Negotiation. Operational component: +4.00; strategic modifier: -6.00; final contribution before daily deduplication: -2.00. Event: Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
+          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
           "source": "\"middle east conflict when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGo2MmlqZ1pDSEJFdGE3LUhsREtTYmdWdE1RTDcwbHpSQVVWYWdJaWllWS1oQndBN3liUWtDVjZYZ1pYU01HSWU5WUpIVm81WVBjZWthQWsxNk5BZ2E1a2tJUmlZT3dTYUhVUWR1Zm9uQ1FUVlZ1aElOVXEtN3ZPRVFWX2E5bU1xeWZDYS1rYmYydkp4Y2R1ZW5CdkJEWnVab3pr?oc=5",
-          "existing_event_score": 3.0,
-          "existing_direction_score": -4.0,
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+          "existing_event_score": -2.0,
+          "existing_direction_score": 0.0,
           "winning_daily_indicators": [
             "negotiation"
           ],
@@ -147,23 +235,23 @@
       "weighted_score_7d": -9.6,
       "pressure_index_7d": 30.8,
       "pressure_level": "reduced",
-      "trend": "stable",
+      "trend": "strong_decrease",
       "strongest_contributors": [
         {
           "event_id": "INFO-000004",
-          "timestamp": "2026-12-28T17:03:00+00:00",
-          "date": "2026-12-28",
+          "timestamp": "2026-12-31T08:52:00+00:00",
+          "date": "2026-12-31",
           "actor": "iran",
           "bilateral_event": true,
-          "title": "Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
+          "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
           "source_layer": "non_kinetic",
           "event_type": "diplomatic",
-          "event_direction": "escalation",
-          "operational_component": 4.0,
+          "event_direction": "mixed",
+          "operational_component": 0.0,
           "strategic_modifier": -6.0,
           "context_multiplier": 1.0,
-          "original_final_score": -2.0,
-          "final_score": -2.0,
+          "original_final_score": -6.0,
+          "final_score": -6.0,
           "duplicate_indicator_evidence": false,
           "daily_score_suppressed": false,
           "suppression_reason": null,
@@ -182,11 +270,11 @@
               "recognition_rule_count": 2
             }
           ],
-          "reason": "Iran: Negotiation. Operational component: +4.00; strategic modifier: -6.00; final contribution before daily deduplication: -2.00. Event: Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
+          "reason": "Iran: Negotiation. Operational component: +0.00; strategic modifier: -6.00; final contribution before daily deduplication: -6.00. Event: Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
           "source": "\"middle east conflict when:7d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGo2MmlqZ1pDSEJFdGE3LUhsREtTYmdWdE1RTDcwbHpSQVVWYWdJaWllWS1oQndBN3liUWtDVjZYZ1pYU01HSWU5WUpIVm81WVBjZWthQWsxNk5BZ2E1a2tJUmlZT3dTYUhVUWR1Zm9uQ1FUVlZ1aElOVXEtN3ZPRVFWX2E5bU1xeWZDYS1rYmYydkp4Y2R1ZW5CdkJEWnVab3pr?oc=5",
-          "existing_event_score": 3.0,
-          "existing_direction_score": -4.0,
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+          "existing_event_score": -2.0,
+          "existing_direction_score": 0.0,
           "winning_daily_indicators": [
             "negotiation"
           ],
@@ -195,9 +283,9 @@
       ]
     },
     "overall": {
-      "pressure_index_7d": 36.2,
+      "pressure_index_7d": 33.5,
       "pressure_level": "reduced",
-      "trend": "increase",
+      "trend": "strong_decrease",
       "calculation": "Arithmetic mean of USA and Iran seven-day pressure indices"
     }
   }
