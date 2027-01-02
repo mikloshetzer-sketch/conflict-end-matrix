@@ -1,55 +1,55 @@
 {
-  "report_date": "2026-12-31",
-  "created_at": "2026-12-31T14:23:47.959236",
+  "report_date": "2027-01-01",
+  "created_at": "2027-01-01T14:52:32.619153",
   "article_count": 50,
-  "total_score": -63,
-  "conflict_index": -1.26,
+  "total_score": -85,
+  "conflict_index": -1.7,
   "assessment": "moderate escalation",
-  "escalation_pressure": -79,
-  "diplomatic_pressure": 16,
-  "net_signal": -63,
+  "escalation_pressure": -102,
+  "diplomatic_pressure": 17,
+  "net_signal": -85,
   "top_drivers": [
     {
       "driver": "war",
       "category": "Military escalation",
-      "count": 27,
+      "count": 28,
       "weight": -1,
-      "impact": -27
+      "impact": -28
     },
     {
       "driver": "strikes",
       "category": "Military escalation",
-      "count": 8,
+      "count": 12,
       "weight": -2,
-      "impact": -16
+      "impact": -24
     },
     {
       "driver": "strike",
       "category": "Military escalation",
-      "count": 8,
+      "count": 12,
       "weight": -2,
-      "impact": -16
+      "impact": -24
     },
     {
       "driver": "attack",
       "category": "Military escalation",
-      "count": 4,
+      "count": 5,
       "weight": -2,
-      "impact": -8
+      "impact": -10
     },
     {
-      "driver": "offensive",
+      "driver": "talks",
+      "category": "Diplomacy / negotiation",
+      "count": 4,
+      "weight": 2,
+      "impact": 8
+    },
+    {
+      "driver": "attacks",
       "category": "Military escalation",
       "count": 2,
       "weight": -2,
       "impact": -4
-    },
-    {
-      "driver": "ceasefire",
-      "category": "Ceasefire / settlement",
-      "count": 1,
-      "weight": 3,
-      "impact": 3
     },
     {
       "driver": "threatens",
@@ -66,18 +66,18 @@
       "impact": -2
     },
     {
-      "driver": "talks",
+      "driver": "peace",
       "category": "Diplomacy / negotiation",
       "count": 1,
       "weight": 2,
       "impact": 2
     },
     {
-      "driver": "peace",
-      "category": "Diplomacy / negotiation",
+      "driver": "offensive",
+      "category": "Military escalation",
       "count": 1,
-      "weight": 2,
-      "impact": 2
+      "weight": -2,
+      "impact": -2
     },
     {
       "driver": "negotiations",
@@ -101,18 +101,18 @@
       "impact": -2
     },
     {
-      "driver": "diplomatic",
+      "driver": "diplomacy",
       "category": "Diplomacy / negotiation",
       "count": 1,
       "weight": 2,
       "impact": 2
     },
     {
-      "driver": "diplomacy",
-      "category": "Diplomacy / negotiation",
+      "driver": "dead",
+      "category": "Casualties",
       "count": 1,
-      "weight": 2,
-      "impact": 2
+      "weight": -2,
+      "impact": -2
     },
     {
       "driver": "drones",
@@ -139,10 +139,11 @@
   "categories": [
     {
       "category": "Military escalation",
-      "score": -73,
-      "count": 51,
+      "score": -94,
+      "count": 62,
       "keywords": [
         "attack",
+        "attacks",
         "drone",
         "drones",
         "offensive",
@@ -153,11 +154,10 @@
     },
     {
       "category": "Diplomacy / negotiation",
-      "score": 12,
-      "count": 6,
+      "score": 16,
+      "count": 8,
       "keywords": [
         "diplomacy",
-        "diplomatic",
         "negotiation",
         "negotiations",
         "peace",
@@ -175,16 +175,38 @@
       ]
     },
     {
-      "category": "Ceasefire / settlement",
-      "score": 4,
-      "count": 2,
+      "category": "Casualties",
+      "score": -2,
+      "count": 1,
       "keywords": [
-        "ceasefire",
+        "dead"
+      ]
+    },
+    {
+      "category": "Ceasefire / settlement",
+      "score": 1,
+      "count": 1,
+      "keywords": [
         "deal"
       ]
     }
   ],
   "key_signals": [
+    {
+      "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran - CNN",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S2h5dXJuREgtZGdyNWV5emQySUxZaEhNTUhfNmE4RkItUFlNcGd1U0hqNTRBT1VHTnlUTlNiSV9vd3A5Q3g1Y25lV1Z5bTNUR1BRNGtFcVo2dFJjWnBYRjNpS2FkZ2lnMkJmRVFVek5UeWYxMkFmcUwzbw?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Thu, 31 Dec 2026 19:21:37 GMT",
+      "score": -8,
+      "tags": [
+        "strike",
+        "strikes",
+        "attack",
+        "attacks",
+        "dead",
+        "talks"
+      ]
+    },
     {
       "title": "Iran threatens ‘painful’ Middle East war as Trump mulls new strikes - CNN",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13RGpuX21xcEpobDk0VlZwUU9DRUpDWklJakZmWnlfcFEzMVFpNVdtUlc2NTkxQ3E0d19hODE2MnRlX2NtUncxUXpCaXhaMU9KQ3VCQTBTZXJRUHVJWnhFeld4M1I2STNFZS1lRUhNX1FTOWlB?oc=5",
@@ -226,10 +248,46 @@
       ]
     },
     {
-      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMkNrRC1jOWtrQUFIVHRHX0xnUWt1d05NU2JhWk9RZUZaNjlGTndZMUJBMkpydFktWGY0RGEyblpqeTNVX0hPQzhjdjNkWU5OTGpudUY0by05cndhcm4teUQ2b1NVLVVwRWFMRldvNGtJN014ZFRoSUhsZEI0NkZJMDEtUVljYkNLam1lLXB6a1R6bDlwYk9B?oc=5",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rR3E5c0kzdkhHZWlFaG4zYVBVVWp4ZnZPTEpnUnV0NmhIUGNhNnJEbzJLUVpQQXIzdjRZM0RkMW04YldVNm1SZHVvTkdNd0hTQXVIdU9ESl9hR28?oc=5",
+      "source": "\"iran israel usa war when:7d\" - Google News",
+      "published": "Thu, 31 Dec 2026 12:33:17 GMT",
+      "score": -5,
+      "tags": [
+        "strike",
+        "strikes",
+        "war"
+      ]
+    },
+    {
+      "title": "Middle East war risk spikes on speculation over new Iran strikes - Stars and Stripes",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOC1mbnE3UHB3V0pKR0JHYmVFZXFYclpCcFdQTXhQNDRtTVNlU0J4c1FSMC1qQ01VV24zY2Y3QjJnTkxhRGM3QjFmeEJWQVNZVm9JOWkzSmxCdElJV011X2hJMFI2Skd3bjlTX2JTNjR2WDRqazBYYzNvX2lQbHlRU05ScUgzT2pwalV2S3YxRGphTzdRcmg1RVIwdWhBMWhTbGE5Vnl4OHdzNHotUHFr?oc=5",
       "source": "\"middle east conflict when:7d\" - Google News",
-      "published": "Thu, 31 Dec 2026 10:23:26 GMT",
+      "published": "Thu, 31 Dec 2026 23:53:04 GMT",
+      "score": -5,
+      "tags": [
+        "strike",
+        "strikes",
+        "war"
+      ]
+    },
+    {
+      "title": "Latest news on the war in the Middle East. Trump is considering a new wave of attacks against Iran - Il Sole 24 ORE",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSFFaR1N1eXVwZWZNM210NHNEbk1pYUZ3OHhoS1hyczhZai1ISDlqbWQxNWlFMF9JaW9HUWg2NXRFM3hvSXVxT1NxZVktdWlUbU5hY25JTTc1V2tTN2hTc3MtYTVMNmZ4RnRBRWJmZHFWWnRWZUR1aWwzN0pzSWpzVzVEVjE2aU1TUXpTSmFGcFZkS1lfdS1SenhOckM5NThhSV84UXBjdExteXJVYnVEc0JtZnVPNTBNdnVtYnhVdGY?oc=5",
+      "source": "\"middle east conflict when:7d\" - Google News",
+      "published": "Fri, 01 Jan 2027 01:31:28 GMT",
+      "score": -5,
+      "tags": [
+        "attack",
+        "attacks",
+        "war"
+      ]
+    },
+    {
+      "title": "Mideast war risk spikes on speculation over new Iran strikes - AFR",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS2FKSEtuN25MTm9OSnVqb1BidWo5aDlSeW91NkNGd0xybDJRbzNhN3l6MTdsS2U0bU4yU0lPRE5yTVlqN1pDVmdGMnYzbW56aHpoZ3pmYmFobENGUUltbFBPN2poNjlOWi02ZG9SYkZtRkdBT3UtdWgxUkVMOU5VVEcxejB4dWEyZ3lGUGdWX3M4TWpaN1B6NGxuRThoSGctaUUyYnQ3aF9SWjZMaFA1TzlUNS0?oc=5",
+      "source": "\"middle east conflict when:7d\" - Google News",
+      "published": "Thu, 31 Dec 2026 19:30:00 GMT",
       "score": -5,
       "tags": [
         "strike",
@@ -260,10 +318,10 @@
       ]
     },
     {
-      "title": "As Iran is 'pummeled' by US-Israeli strikes, observers say Tehran's determination appears unwavering - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdk9EMVdMbEltSk80SVFOb05sT3JBdUVqQ0RqWjc2NnVfYm5BbE9CS2JDTzRiZEw1YVpYaHlJcFlFQjk5SVdKNWY1NFh1RXdJSGtrNGUyWC16a3d2cTgyQkNvdTBWdDVRVFBZdlM5X1Jkb0hyaG9tWDMzM0RCR1JnemVKM1dkV1Jva1ZlSnFoSDl0TXY0LWJqUFZzOVhjZTVBaGVFUkRQZ2ttQmRnSTEzdEtPY1NVMVFh0gG-AUFVX3lxTE85dUVPTVI4RmZSTGdrQ0tvVXJxUXZzMWx0VTExZzhwdUtFSEdYM085eTRGT0piS1FFdm9mU1R0OUEyei1DYXllY054YXZINDUybFZMTHJiZFJkRURCMmN3cmhOMWJPUGYxdlBrWnJucEFwa3p4cjItS0NhU0N1TDdteW9BN0JzN001MVBqblZQMVcxNkd6Vm95NzRNUTZDRGJfZHdCeHR3dC0zZWZERHphelpOS3Fobi1WenRSaWc?oc=5",
+      "title": "Trump Says 'Nothing Imminent' on Iran Strikes, but Tehran Is 'Misbehaving' - Haaretz",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG43bG1BSU1vM3JQTThydU9ZRnlNRU9Wa3piY3NERXZEaF8tQVdyWUJFZGxRUWhnamZkNDRGSFBuZXZNY3lobEdrSE9seU95Vm1MQ0YtZ1hONklKdENTbUJuUHl3RmdXVmhQY0d5RmRWa1RjSUlYNFljNkt5SVBaRlBoZFBNS2dYeWNuRWpFdFFFblFXY1VEMy1GSURVNk9GZzQ4STlCMlFwUnRRY01BT3NGTENnTXJlbHo3aTRiMXVlZjdJMzdzY2U1TkNBX0QxX3ZBa2E3VWlaVjQycVJqOG4zcjR4emNjR0tJUXhLUQ?oc=5",
       "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Fri, 25 Dec 2026 19:01:37 GMT",
+      "published": "Thu, 31 Dec 2026 19:58:00 GMT",
       "score": -4,
       "tags": [
         "strike",
@@ -271,63 +329,20 @@
       ]
     },
     {
-      "title": "A Guide to Trump’s Second-Term Military Strikes and Actions - Council on Foreign Relations",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGY4eGZ4Y3pBa2dsTlNGLTFaOEdwX1VGaFVZVGdNeThaQkQ4SDlLSHZ0NzZKWFFvLWVKQ3hyMTNnWEp4YnFicWd3ZjFzbURVSkdheTdUbWVBVkVENUEzTlM2eHYzd05MR3QyNXc2TklET3AzQVduXzdxWU5KM0JfSXA5ZnNQXzJjQmc?oc=5",
+      "title": "Oil prices spike after reports Trump considering new strikes on Iran - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlVBTDZfUmlRdjZoNk1KajYzYURlTE55NUdpc0pSWUhTb0VBZnRRN0NiU0JJTGhKUnloNlBPeVF6N0p1X2RCb0hxdy1FcDRlWGt5Nkc1QjF0Z0VQc2RhNV9pUEpieXAzWThySkVNOS1pZ0tCdW9mZWhfMm1OemxoWG9IaTdHTkFldGMycmk4V3F5WUhPU0RYYjdyd2oxSWlZYzVHVU9BMWRneWo3NjY1OE93UdIBuAFBVV95cUxPeW1qOHdQVGtrQjZwbGZMd2dEYm1GRGl1V292OTdRbzZsWmI5SnJGUHBTV0FacmtHdGRxeGNudTFydWtkOGpsT1dud2ZwNUFOR20wdnp3U1pIQ09KOTI5VFNNMklKMXRIaDlXd3lFWmNiR0JpbG8tSUxpR0xvNHRFVUNOdGVIRG5EQkdGb0I5Vlc5ektNUzFhVFJuNlp4RFc5OVgwMXZheHkxR3dlMVRQS3pla2RkNXBk?oc=5",
       "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Tue, 29 Dec 2026 21:35:47 GMT",
+      "published": "Thu, 31 Dec 2026 08:58:38 GMT",
       "score": -4,
       "tags": [
         "strike",
         "strikes"
-      ]
-    },
-    {
-      "title": "'Another illegal war': US military attack on Cuba draws global condemnation - Middle East Eye",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQVpYSTY2S2czSnhjV2hmcUluMnVuVDVNMHVCR1hpTzNQd1QxR0FmUE1OaVRYcDlDNmx0b09wVHpPNy0yWjNZYTFPR3o1V05GSmtvamx2anY5Vzh5NWxCaTlDbExLT3ZNcDFNY1lCXzFmTDRPTmVRWnU0M29EMTNERUtUcVlvR0hHSFhUbXUzaW1JUUV2SmVaSC1Wc2Y2eW54MTROQUpiUXNuX2I2?oc=5",
-      "source": "\"middle east conflict when:7d\" - Google News",
-      "published": "Mon, 28 Dec 2026 12:24:00 GMT",
-      "score": -3,
-      "tags": [
-        "attack",
-        "war"
-      ]
-    },
-    {
-      "title": "Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGo2MmlqZ1pDSEJFdGE3LUhsREtTYmdWdE1RTDcwbHpSQVVWYWdJaWllWS1oQndBN3liUWtDVjZYZ1pYU01HSWU5WUpIVm81WVBjZWthQWsxNk5BZ2E1a2tJUmlZT3dTYUhVUWR1Zm9uQ1FUVlZ1aElOVXEtN3ZPRVFWX2E5bU1xeWZDYS1rYmYydkp4Y2R1ZW5CdkJEWnVab3pr?oc=5",
-      "source": "\"middle east conflict when:7d\" - Google News",
-      "published": "Mon, 28 Dec 2026 17:03:00 GMT",
-      "score": 3,
-      "tags": [
-        "war",
-        "negotiation",
-        "negotiations"
-      ]
-    },
-    {
-      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5",
-      "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Thu, 31 Dec 2026 02:29:00 GMT",
-      "score": -2,
-      "tags": [
-        "attack"
-      ]
-    },
-    {
-      "title": "Analysis • Israel on alert as signs point to possible renewed U.S. offensive in Iran - Haaretz",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeDUxZC1CSGF5dU9NanZ3UXNyc0V4aGszT0tIQ216UXpsd0duTi15NC1yQ2JjcEwzWmZpN1cwMXFYWjk0SExwNDRfTkVndEFtZ1V4bjVaVkZWWl96Y2gzVklqVFlma3Y1enI4YW5pRXgycmZVQl9seU5GZlRrQnczX0ZRenNMcVMyR0xRZ1pwalY1M2VqaG05MFVXd25qMEZYbFRZUmx6WEZXWGVaZzRtbHp6MWZSOWVVSXA4cGNRUXZPY0V3bDU5cEFBa2padFpPdkVsRUU2djVaT0lZV0J4bkt3OVRsZkcyaExfejM5UVY1U1VRNHJJUWJVZVNleXVnVmNUQzBxWkc?oc=5",
-      "source": "\"iran israel usa war when:7d\" - Google News",
-      "published": "Wed, 30 Dec 2026 21:14:00 GMT",
-      "score": -2,
-      "tags": [
-        "offensive"
       ]
     }
   ],
   "integrity": {
     "driver_net_equals_total_score": true,
-    "driver_net": -63,
-    "source_total_score": -63
+    "driver_net": -85,
+    "source_total_score": -85
   }
 }
